@@ -1841,6 +1841,7 @@ Object.assign(zh, {
   "Price varies by finish.": "价格因涂装而异。",
   "Made to order.": "下单后生产。",
   "Listed in stock.": "店铺标示有货。",
+  "Availability not confirmed.": "库存情况未确认。",
   "Shipping and duties depend on your country.": "运费和关税取决于收货国家。",
   "We may earn a commission from purchases through this link. It does not affect our comparisons.": "通过此链接购买，我们可能获得佣金；这不影响我们的比较。",
   "The store lists three T10 Pro - 2rd builds; the retained price on this profile is not matched to one of them.": "该店列出三种 T10 Pro - 2rd 配置；本资料保留的价格未对应其中任何一种。",

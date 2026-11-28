@@ -4,9 +4,10 @@ import { isCalendarDate } from './calendar-date.mjs';
 // Store links that may earn a commission are a separate buying route. They are
 // never source citations, price evidence, sort keys, filters or ranking inputs.
 export const SHOPPING_DISCLOSURE = 'We may earn a commission from purchases through this link. It does not affect our comparisons.';
-const RECORD_TYPES = new Set(['variant', 'candidate', 'groupset']);
+const RECORD_TYPES = new Set(['variant', 'candidate', 'groupset', 'wheelset']);
+const COMPONENT_TYPES = new Set(['groupset', 'wheelset']);
 const MATCHES = new Set(['exact-build', 'model']);
-const AVAILABILITY = { 'made-to-order': 'Made to order.', 'in-stock': 'Listed in stock.' };
+const AVAILABILITY = { 'made-to-order': 'Made to order.', 'in-stock': 'Listed in stock.', unconfirmed: 'Availability not confirmed.' };
 const CURRENCY_SYMBOLS = { USD: 'US$', CAD: 'CA$', EUR: '€', GBP: '£' };
 
 export function shoppingLinksFor(data, recordType, recordId) {
@@ -16,7 +17,9 @@ export function shoppingLinksFor(data, recordType, recordId) {
 }
 
 function priceLabel(merchant, link) {
-  const number = (value) => new Intl.NumberFormat('en-US').format(value);
+  const number = (value) => new Intl.NumberFormat('en-US', {
+    minimumFractionDigits: Number.isInteger(value) ? 0 : 2
+  }).format(value);
   const symbol = CURRENCY_SYMBOLS[merchant.currency];
   if (link.match === 'model') return `from ${symbol}${number(link.price_low)}`;
   return link.price_low === link.price_high ? `${symbol}${number(link.price_low)}` : `${symbol}${number(link.price_low)}–${number(link.price_high)}`;
@@ -52,6 +55,7 @@ export function validateShoppingLinks(data, today = new Date().toISOString().sli
   const platforms = new Map(data.platforms.map((item) => [item.id, item]));
   const candidates = new Map(data.candidates.map((item) => [item.id, item]));
   const groupsets = new Map((data.groupsets ?? []).map((item) => [item.id, item]));
+  const wheelsets = new Map((data.wheelsets ?? []).map((item) => [item.id, item]));
   const seen = new Set();
   for (const merchant of data.shoppingLinks ?? []) {
     const label = `shopping links ${merchant.id ?? '(missing id)'}`;
@@ -85,10 +89,15 @@ export function validateShoppingLinks(data, today = new Date().toISOString().sli
         if (!groupset) errors.push(`${name}: missing groupset`);
         else if (!groupset.variants?.some((item) => item.name === link.record_variant)) errors.push(`${name}: record_variant must name an exact groupset variant`);
       } else if (link.record_variant !== undefined) errors.push(`${name}: record_variant applies only to groupsets`);
+      if (link.record_type === 'wheelset') {
+        const wheelset = wheelsets.get(link.record_id);
+        if (!wheelset) errors.push(`${name}: missing wheelset`);
+        else if (wheelset.status !== 'current') errors.push(`${name}: only current wheelsets get a store link`);
+      }
       if (!MATCHES.has(link.match)) errors.push(`${name}: unsupported match`);
       // A bike build names the store option to choose; a model-level or component link explains its scope.
-      if (link.record_type !== 'groupset' && link.match === 'exact-build' && !(typeof link.store_option === 'string' && link.store_option.trim())) errors.push(`${name}: exact builds need the store option`);
-      if ((link.match === 'model' || link.record_type === 'groupset') && !(typeof link.note === 'string' && link.note.trim())) errors.push(`${name}: needs a scope note`);
+      if (!COMPONENT_TYPES.has(link.record_type) && link.match === 'exact-build' && !(typeof link.store_option === 'string' && link.store_option.trim())) errors.push(`${name}: exact builds need the store option`);
+      if ((link.match === 'model' || COMPONENT_TYPES.has(link.record_type)) && !(typeof link.note === 'string' && link.note.trim())) errors.push(`${name}: needs a scope note`);
       const product = parseHttps(link.product_url);
       if (!product || product.hostname !== website?.hostname || !product.pathname.startsWith('/products/') || product.search || product.hash) {
         errors.push(`${name}: product_url must be the store's canonical https product page`);
@@ -97,7 +106,7 @@ export function validateShoppingLinks(data, today = new Date().toISOString().sli
       const target = parseHttps(link.url);
       const params = target ? [...target.searchParams.entries()] : [];
       const referral = params[0]?.[0] === merchant.referral_parameter ? params[0][1] : '';
-      if (!target || !product || `${target.origin}${target.pathname}` !== link.product_url || target.hash || params.length !== 1 || !/^[A-Za-z0-9_-]{4,64}$/.test(referral)) {
+      if (!target || !product || `${target.origin}${target.pathname}` !== link.product_url || target.hash || params.length !== 1 || !/^[A-Za-z0-9_-]{1,64}$/.test(referral)) {
         errors.push(`${name}: url must be product_url with only the referral parameter`);
       } else referralValues.add(referral);
       if (![link.price_low, link.price_high].every((value) => Number.isFinite(value) && value > 0) || link.price_low > link.price_high) errors.push(`${name}: invalid price range`);
