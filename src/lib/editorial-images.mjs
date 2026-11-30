@@ -7,8 +7,7 @@ const manifest = JSON.parse(fs.readFileSync(new URL('../../content/blog-images.j
 export const editorialImages = manifest.images;
 export const blogPhotos = manifest.model_photos;
 
-// The one remote guide photo admitted after review of its maker page, bytes, terms and privacy on 2026-11-08.
-// Any other remote record, or any change to this one, fails until it is reviewed again.
+// Each maker-hosted guide photo is pinned to its own reviewed source, bytes and metadata.
 const ADMITTED_REMOTE_PHOTOS = new Map([['elves-mori-aerox-official-embed', {
   model_ids: ['elves-mori-aerox-frameset'],
   platform_id: 'elves-mori-aerox',
@@ -20,6 +19,16 @@ const ADMITTED_REMOTE_PHOTOS = new Map([['elves-mori-aerox-official-embed', {
   height: 667,
   // Editor and document ids only, nothing personal; accepted for these exact bytes alone.
   embedded_metadata: 'reviewed-nonpersonal-editor-ids',
+}], ['elves-mori-aerox-complete-build', {
+  model_ids: ['elves-mori-aerox-frameset'],
+  platform_id: 'elves-mori-aerox',
+  source_url: 'https://elvesbike.com/more.php?id=188&lm=47',
+  remote_url: 'https://elvesbike.com/attach/202412/1734983957871297597.jpg',
+  source_media_sha256: '89d4bd7f63cf52b2051feea8e7dd927096164debdc8faf3b4e1fcc4de798f5e2',
+  source_media_bytes: 579040,
+  width: 3178,
+  height: 1449,
+  embedded_metadata: 'reviewed-numeric-resolution-fields',
 }]]);
 
 function parseHttps(value, { query = false } = {}) {
