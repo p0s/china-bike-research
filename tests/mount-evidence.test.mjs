@@ -33,11 +33,14 @@ test('unknown loads stay unknown and every approval or positive load has a linke
 });
 test('guide preserves photos, dates and useful earlier analysis while adding paired reasoning and worksheet',()=>{
  assert.equal(post.datePublished,'2026-10-04');
- assert.equal(post.dateModified,'2026-10-11');
+ assert.equal(post.dateModified,'2026-11-30');
+ assert.equal(products.find(p=>p.variant.id===ids[1]).platform.mount_approval.reviewed_at,'2026-10-11');
  assert.deepEqual(post.mount_matrix.model_ids,ids);
  for(const locale of ['en','zh-Hans','de']){
   const html=renderPost({...ctx,locale},post,[post]);
   assert.match(html,/id="verified-50mm-framesets"/);assert.match(html,/id="choose"/);
+  const limits=post.translations[locale].sections.find(s=>s.id==='verified-50mm-framesets').paragraphs.join(' ');
+  assert.match(limits,/HBR08/);assert.match(limits,/_p170\.html/);assert.match(limits,/_p171\.html/);
   assert.match(html,/article-table-mounts/);assert.match(html,/article-table-worksheet/);
   assert.match(html,/ican-graro/);assert.match(html,/lightcarbon-lcg071s-pro/);
   assert.ok(post.translations[locale].sections.find(s=>s.id==='map').worksheet.rows.length===4);
