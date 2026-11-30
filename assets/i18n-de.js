@@ -2543,6 +2543,7 @@ Object.assign(de, {
   "Price varies by finish.": "Preis je nach Lackierung.",
   "Made to order.": "Wird auf Bestellung gefertigt.",
   "Listed in stock.": "Laut Shop vorrätig.",
+  "Availability not confirmed.": "Verfügbarkeit nicht bestätigt.",
   "Shipping and duties depend on your country.": "Versand und Zölle hängen vom Zielland ab.",
   "We may earn a commission from purchases through this link. It does not affect our comparisons.": "Bei Käufen über diesen Link erhalten wir möglicherweise eine Provision. Unsere Vergleiche bleiben davon unberührt.",
   "The store lists three T10 Pro - 2rd builds; the retained price on this profile is not matched to one of them.": "Der Shop führt drei Aufbauten des T10 Pro - 2rd; der gespeicherte Preis dieses Profils ist keinem davon zugeordnet.",
