@@ -1,5 +1,6 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { blogPhotos, resolveBlogPhoto } from '../src/lib/editorial-images.mjs';
 import { loadDataset } from '../src/lib/data.mjs';
 import { remoteImageResources } from '../src/lib/image-health.mjs';
 
@@ -13,19 +14,20 @@ export function classifyImageResponse({ status, contentType = '' }) {
 }
 
 export function isBlockingImageResult(result) {
+  if (result.id?.startsWith('guide:')) return result.classification !== 'healthy';
   let projectOperated = false;
   try { projectOperated = new URL(result.url).hostname === 'china-bike-media.161-97-123-19.sslip.io'; } catch { /* malformed URLs are handled by data validation */ }
   return ['broken', 'wrong-content-type'].includes(result.classification)
     || (projectOperated && result.classification !== 'healthy');
 }
 
-async function requestImage(url, method = 'HEAD') {
+async function requestImage(url, method = 'HEAD', redirect = 'follow') {
   const headers = { 'user-agent': 'china-bike-research-image-health/1.0' };
   if (method === 'GET') headers.range = 'bytes=0-2047';
   const response = await fetch(url, {
     method,
     headers,
-    redirect: 'follow',
+    redirect,
     signal: AbortSignal.timeout(timeoutMs)
   });
   const result = {
@@ -40,9 +42,9 @@ async function requestImage(url, method = 'HEAD') {
 async function inspect(target) {
   const { id, url } = target;
   try {
-    let response = await requestImage(url, 'HEAD');
-    let classification = classifyImageResponse(response);
-    if (!['healthy', 'host-blocked'].includes(classification)) {
+    let response = await requestImage(url, 'HEAD', target.guidePhoto ? 'manual' : 'follow');
+    let classification = target.guidePhoto && response.status >= 300 && response.status < 400 ? 'broken' : classifyImageResponse(response);
+    if (!target.guidePhoto && !['healthy', 'host-blocked'].includes(classification)) {
       response = await requestImage(url, 'GET');
       classification = classifyImageResponse(response);
     }
@@ -115,7 +117,17 @@ function requestedImageIds(args) {
 
 async function main() {
   const args = process.argv.slice(2);
-  const targets = filterImageHealthTargets(imageHealthTargets(), requestedImageIds(args));
+  const ids = requestedImageIds(args);
+  const data = loadDataset();
+  const candidates = imageHealthTargets(data);
+  // Guide photos are checked one at a time on request. Keep their reviewed host and never follow a redirect.
+  if (ids.some((id) => id.startsWith('guide:'))) {
+    if (ids.length !== 1) throw new Error('A guide photo check requires one exact ID.');
+    const photo = blogPhotos.find((item) => `guide:${item.id}` === ids[0]);
+    if (!photo || resolveBlogPhoto({ data }, photo.id).image.hosting.mode !== 'remote') throw new Error('Unknown maker-hosted guide photo.');
+    candidates.push({ id: ids[0], url: photo.external.image.hosting.remote_url, guidePhoto: true });
+  }
+  const targets = filterImageHealthTargets(candidates, ids);
   const results = await inspectBatch(targets);
   const checkedAt = new Date().toISOString().slice(0, 10);
   if (args.includes('--json')) {

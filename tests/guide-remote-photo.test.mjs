@@ -12,6 +12,7 @@ const data = loadDataset();
 const posts = loadPosts();
 const ctx = { data, products: joinProducts(data), catalogCandidates: joinCatalogCandidates(data), posts, base: '', siteUrl: 'https://chinesebikes.xyz', repositoryUrl: 'https://github.com/p0s/china-bike-research', siteLastmod: '2026-09-05' };
 const id = 'elves-mori-aerox-official-embed';
+const buildId = 'elves-mori-aerox-complete-build';
 const photo = blogPhotos.find((item) => item.id === id);
 const remoteUrl = 'https://elvesbike.com/attach/202412/1734998874937741323.jpg';
 const changed = (change) => {
@@ -20,9 +21,9 @@ const changed = (change) => {
   return next;
 };
 
-test('only the reviewed Mori AeroX record passes the remote guide photo contract', () => {
+test('only the two reviewed Mori AeroX photos pass the remote guide photo contract', () => {
   assert.doesNotThrow(() => validateRemoteBlogPhoto(photo));
-  assert.deepEqual(blogPhotos.filter((item) => item.external?.image?.hosting?.mode === 'remote').map((item) => item.id), [id]);
+  assert.deepEqual(blogPhotos.filter((item) => item.external?.image?.hosting?.mode === 'remote').map((item) => item.id), [id, buildId]);
   const invalid = {
     'not admitted': (p) => { p.id = 'elves-vanyar-remote'; },
     'local path beside remote': (p) => { p.external.image.hosting.local_path = '/assets/images/sourced/x.avif'; },
@@ -68,7 +69,7 @@ test('the remote guide photo resolves only with its page and terms records on th
 
 test('the remote guide photo renders from the maker host with its reviewed size, no referrer and no srcset', () => {
   const post = posts.find((item) => item.slug === 'buy-elves-bike');
-  assert.deepEqual(postPhotos(post).map((item) => item.id), ['elves-falath-evo', id]);
+  assert.deepEqual(postPhotos(post).map((item) => item.id), ['elves-falath-evo', id, buildId]);
   assert.deepEqual(post.photo_sections.find((placement) => placement.ids.includes(id)).section_id, 'choose');
   for (const locale of ['en', 'zh-Hans', 'de']) {
     const html = renderPostPhotos({ ...ctx, locale }, post);
@@ -81,6 +82,14 @@ test('the remote guide photo renders from the maker host with its reviewed size,
     assert.ok(!image.includes('srcset'), locale);
     assert.ok(figure.includes(escapeHtml(photo.note[locale])), locale);
     assert.ok(figure.includes('href="https://elvesbike.com/more.php?id=188&amp;lm=47"'), locale);
+    const complete = resolveBlogPhoto(ctx, buildId);
+    const buildFigure = html.match(new RegExp(`<figure[^>]*data-blog-photo="${buildId}"[\\s\\S]*?</figure>`))[0];
+    const buildImage = buildFigure.match(/<img class="blog-bike-photo"[^>]*>/)[0];
+    assert.equal(post.photo_sections.find((placement) => placement.ids.includes(buildId)).section_id, 'order');
+    for (const attribute of [`src="${complete.image.hosting.remote_url}"`, 'width="3178"', 'height="1449"', 'referrerpolicy="no-referrer"', 'loading="lazy"', 'decoding="async"']) {
+      assert.ok(buildImage.includes(attribute), attribute);
+    }
+    assert.ok(!buildImage.includes('srcset') && buildFigure.includes(escapeHtml(complete.note[locale])), locale);
     const local = html.match(/<figure[^>]*data-blog-photo="elves-falath-evo"[\s\S]*?<\/figure>/)[0];
     assert.ok(local.includes('srcset=') && !local.includes('data-blog-remote') && !local.includes('elvesbike.com/attach'), locale);
   }
