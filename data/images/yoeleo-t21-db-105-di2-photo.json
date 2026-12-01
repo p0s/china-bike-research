@@ -1,0 +1,63 @@
+{
+  "id": "yoeleo-t21-db-105-di2-photo",
+  "platform_id": "yoeleo-t21-db",
+  "variant_ids": [
+    "yoeleo-t21-db-105-di2"
+  ],
+  "role": "primary",
+  "subject_accuracy": "exact-platform",
+  "media_type": "retailer-product-photo",
+  "hosting": {
+    "mode": "local",
+    "local_path": "/assets/images/sourced/retailer/yoeleo-t21-db-105-di2-photo/53e561403c211dcd-detail-w1200.avif",
+    "variants": [
+      {
+        "purpose": "card",
+        "url": "/assets/images/sourced/retailer/yoeleo-t21-db-105-di2-photo/ec4919433a18e9e3-card-w480.avif",
+        "width": 480,
+        "height": 270,
+        "bytes": 5932,
+        "sha256": "ec4919433a18e9e3909b8e9cfbef4d52840731f1edd01e3761cf38b95f7bb8de",
+        "format": "image/avif",
+        "quality": 60
+      },
+      {
+        "purpose": "detail",
+        "url": "/assets/images/sourced/retailer/yoeleo-t21-db-105-di2-photo/53e561403c211dcd-detail-w1200.avif",
+        "width": 1200,
+        "height": 674,
+        "bytes": 23700,
+        "sha256": "53e561403c211dcd660a671cf31ff613b2e63a07d5b02ccec019e869dfca28f8",
+        "format": "image/avif",
+        "quality": 60
+      }
+    ]
+  },
+  "source_id": "yoeleo-t21-store-2026-12-01",
+  "rights": {
+    "status": "source-attributed-rehost",
+    "copyright_holder": "YOELEO",
+    "usage_note": "Two optimized sizes of one product photograph for editorial identification. Copyright remains with its owner."
+  },
+  "credit": "Product image © YOELEO · YOELEO Canada",
+  "alt": "Turquoise T21 triathlon bicycle with aero extensions and deep-section wheels",
+  "reviewed_at": "2026-12-01",
+  "source_media_page_url": "https://www.yoeleocanada.com/products/t21-di2-tt-triathlon-bike-disc-brake",
+  "source_media_url": "https://www.yoeleocanada.com/cdn/shop/products/Chameleon1_1_10365019-0b2f-498c-bd66-d5f340abbd5d.jpg?v=1622181889",
+  "source_media_sha256": "16f147e2e24dcb96203f6f93d5bda4bf9c272e739083d8ad829b2def068d33a5",
+  "editorial_quotation": {
+    "purpose": "editorial-identification-and-commentary",
+    "scope": "one-compressed-product-photo",
+    "source_link_required": true,
+    "no_license_asserted": true,
+    "removal_route": "https://github.com/p0s/china-bike-research/issues"
+  },
+  "privacy_review": {
+    "reviewed_at": "2026-12-01",
+    "embedded_metadata": "stripped",
+    "faces": "none-visible",
+    "vehicle_registration": "none-visible",
+    "account_identifiers": "none-visible",
+    "location_identifiers": "none-visible"
+  }
+}

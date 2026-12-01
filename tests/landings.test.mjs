@@ -22,7 +22,7 @@ const context = {
 };
 
 test('landing generation is bounded, deterministic, and anti-thin', () => {
-  assert.equal(landings.pages.length, 16);
+  assert.equal(landings.pages.length, 17);
   assert.equal(new Set(landings.pages.map((entry) => entry.route)).size, landings.pages.length);
   assert.equal(new Set(landings.pages.map((entry) => entry.title)).size, landings.pages.length);
   assert.equal(new Set(landings.pages.map((entry) => entry.description)).size, landings.pages.length);

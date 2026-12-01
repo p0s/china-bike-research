@@ -1,0 +1,107 @@
+{
+  "id": "yoeleo-r12-db",
+  "brand_id": "yoeleo",
+  "name": "R12 Aero DB",
+  "category": "road-aero",
+  "handlebar": "drop",
+  "status": "current",
+  "summary": "Aero road frame with a BB386 shell, flat-mount brakes and 700×32C tire clearance.",
+  "frame": {
+    "material": "carbon",
+    "fork_material": "carbon",
+    "claimed_fiber": "Toray T800",
+    "construction": "Unidirectional carbon layup.",
+    "bottom_bracket": "BB386",
+    "derailleur_hanger": "replaceable",
+    "claimed_frame_weight_g": 1020,
+    "claimed_frame_weight_basis": "Hemidium paint, 47 cm, ±50 g.",
+    "claimed_raw_frame_weight_g": 970,
+    "claimed_raw_frame_weight_basis": "Raw frame, 47 cm, ±50 g.",
+    "geometry": {
+      "basis": "YOELEO frameset geometry chart",
+      "source_id": "yoeleo-r12-f-store-2026-12-01",
+      "units": {
+        "length": "mm",
+        "angle": "degrees"
+      },
+      "sizes": [
+        {
+          "size": "43",
+          "seat_tube_mm": 430,
+          "top_tube_mm": 505,
+          "reach_mm": 370.6,
+          "stack_mm": 501.6,
+          "head_tube_mm": 100,
+          "wheelbase_mm": 977
+        },
+        {
+          "size": "47",
+          "seat_tube_mm": 450,
+          "top_tube_mm": 516,
+          "reach_mm": 375.9,
+          "stack_mm": 505,
+          "head_tube_mm": 100,
+          "wheelbase_mm": 974.8
+        },
+        {
+          "size": "50",
+          "seat_tube_mm": 470,
+          "top_tube_mm": 528,
+          "reach_mm": 378.6,
+          "stack_mm": 520.9,
+          "head_tube_mm": 115,
+          "wheelbase_mm": 978.3
+        },
+        {
+          "size": "52",
+          "seat_tube_mm": 490,
+          "top_tube_mm": 540,
+          "reach_mm": 381,
+          "stack_mm": 536.9,
+          "head_tube_mm": 130,
+          "wheelbase_mm": 981.3
+        },
+        {
+          "size": "54",
+          "seat_tube_mm": 510,
+          "top_tube_mm": 552,
+          "reach_mm": 386,
+          "stack_mm": 550,
+          "head_tube_mm": 145.7,
+          "wheelbase_mm": 987.6
+        },
+        {
+          "size": "56",
+          "seat_tube_mm": 530,
+          "top_tube_mm": 567,
+          "reach_mm": 388.2,
+          "stack_mm": 567.2,
+          "head_tube_mm": 160,
+          "wheelbase_mm": 993.2
+        },
+        {
+          "size": "59",
+          "seat_tube_mm": 560,
+          "top_tube_mm": 582,
+          "reach_mm": 393,
+          "stack_mm": 581.6,
+          "head_tube_mm": 175,
+          "wheelbase_mm": 1002.4
+        }
+      ]
+    }
+  },
+  "tire_clearance": {
+    "wheel_size": "700c",
+    "published_max_mm": 32,
+    "eligibility": "pass",
+    "evidence": "official",
+    "note": "YOELEO specifies 700×32C compatibility for this disc frameset."
+  },
+  "china_availability": "direct-brand",
+  "source_ids": [
+    "yoeleo-r12-f-store-2026-12-01",
+    "yoeleo-r12-105-12-store-2026-12-01"
+  ],
+  "last_reviewed": "2026-12-01"
+}

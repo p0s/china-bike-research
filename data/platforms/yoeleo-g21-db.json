@@ -1,0 +1,36 @@
+{
+  "id": "yoeleo-g21-db",
+  "brand_id": "yoeleo",
+  "name": "G21 DB",
+  "category": "gravel",
+  "handlebar": "drop",
+  "status": "current",
+  "summary": "Original G21 gravel platform offered in Arctic Ice and Desert Brown. The PRO uses 11-speed GRX and offset C35 wheels.",
+  "frame": {
+    "material": "carbon",
+    "fork_material": "carbon",
+    "claimed_fiber": "Toray T800",
+    "bottom_bracket": "T47",
+    "derailleur_hanger": "replaceable",
+    "claimed_frame_weight_g": 1150,
+    "claimed_frame_weight_basis": "Arctic Ice paint, 49 cm, ±50 g, per the original frameset specification.",
+    "claimed_raw_frame_weight_g": 1050,
+    "claimed_raw_frame_weight_basis": "Raw frame, 49 cm, ±50 g.",
+    "stiffness_evidence": "The road.cc tester found the lower frame firm under load on the medium PRO. No numerical deflection or test protocol was reported."
+  },
+  "tire_clearance": {
+    "wheel_size": "700c",
+    "eligibility": "unverified",
+    "stock_nominal_mm": 45,
+    "evidence": "official",
+    "note": "The tested PRO used 45 mm Kenda tires. The reviewer reports room for up to 53 mm but tested 45 mm. YOELEO’s US page mixes original and Altera copy, leaving an original-generation manufacturer maximum unresolved."
+  },
+  "china_availability": "direct-brand",
+  "source_ids": [
+    "yoeleo-old-f-store-2026-12-01",
+    "yoeleo-old-pro-store-2026-12-01",
+    "yoeleo-old-std-store-2026-12-01",
+    "yoeleo-g21-pro-roadcc-test-2026-12-01"
+  ],
+  "last_reviewed": "2026-12-01"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "yoeleo-r12-db-105-r7100-photo",
+  "platform_id": "yoeleo-r12-db",
+  "variant_ids": [
+    "yoeleo-r12-db-105-r7100"
+  ],
+  "role": "primary",
+  "subject_accuracy": "exact-platform",
+  "media_type": "official-product-photo",
+  "hosting": {
+    "mode": "local",
+    "local_path": "/assets/images/sourced/official/yoeleo-r12-db-105-r7100-photo/a1634779bd09babc-detail-w1200.avif",
+    "variants": [
+      {
+        "purpose": "card",
+        "url": "/assets/images/sourced/official/yoeleo-r12-db-105-r7100-photo/5c3d8dae8218b9f4-card-w480.avif",
+        "width": 480,
+        "height": 480,
+        "bytes": 13067,
+        "sha256": "5c3d8dae8218b9f4cb5f0f6791dcfdf270d4a38e700db4d14e8a49395e32a8f9",
+        "format": "image/avif",
+        "quality": 60
+      },
+      {
+        "purpose": "detail",
+        "url": "/assets/images/sourced/official/yoeleo-r12-db-105-r7100-photo/a1634779bd09babc-detail-w1200.avif",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 48675,
+        "sha256": "a1634779bd09babc548b37b7919cdfd50cec85ce4c81090bc303789d82b7a76a",
+        "format": "image/avif",
+        "quality": 60
+      }
+    ]
+  },
+  "source_id": "yoeleo-r12-105-12-store-2026-12-01",
+  "rights": {
+    "status": "source-attributed-rehost",
+    "copyright_holder": "YOELEO",
+    "usage_note": "Two optimized sizes of one product photograph for editorial identification. Copyright remains with its owner."
+  },
+  "credit": "Product image © YOELEO",
+  "alt": "Green R12 aero disc road bicycle from the global STD build listing",
+  "reviewed_at": "2026-12-01",
+  "source_media_page_url": "https://www.yoeleobike.com/products/r12-db-std-aero-disc-brake-carbon-road-bike",
+  "source_media_url": "https://www.yoeleobike.com/cdn/shop/files/R12_fbb72646-9baf-4178-89b8-2d706da65281.png?v=1682411538",
+  "source_media_sha256": "bc3cd44c97a63fa34666b3b3c56ce1b1e84b3e3919e97a69da20d7e62c8c1ebd",
+  "editorial_quotation": {
+    "purpose": "editorial-identification-and-commentary",
+    "scope": "one-compressed-product-photo",
+    "source_link_required": true,
+    "no_license_asserted": true,
+    "removal_route": "https://github.com/p0s/china-bike-research/issues"
+  },
+  "privacy_review": {
+    "reviewed_at": "2026-12-01",
+    "embedded_metadata": "stripped",
+    "faces": "none-visible",
+    "vehicle_registration": "none-visible",
+    "account_identifiers": "none-visible",
+    "location_identifiers": "none-visible"
+  }
+}

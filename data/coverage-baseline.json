@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-01",
   "catalog_metrics": {
     "records": {
       "brands": 43,
-      "platforms": 39,
-      "variants": 42,
-      "prices": 84,
-      "exchangeRates": 2,
-      "sources": 2291,
-      "images": 916,
+      "platforms": 43,
+      "variants": 69,
+      "prices": 139,
+      "exchangeRates": 3,
+      "sources": 2334,
+      "images": 924,
       "videos": 276,
       "opinions": 13,
       "groupsets": 11,
@@ -18,25 +18,25 @@
       "tires": 184,
       "tireCoverage": 1,
       "recommendations": 6,
-      "candidates": 289,
+      "candidates": 298,
       "exclusions": 16,
       "research": 1,
       "researchAttempts": 1853
     },
     "image_accuracy": {
-      "exact-platform": 620,
-      "exact-variant": 105,
+      "exact-platform": 625,
+      "exact-variant": 108,
       "illustrative": 47,
       "same-model-different-color": 18,
       "same-model-different-market-build": 54,
       "same-platform": 72
     },
     "image_hosting": {
-      "local": 907,
+      "local": 915,
       "remote": 9
     },
     "candidate_prices": {
-      "official": 86,
+      "official": 95,
       "observed": 189
     }
   },
@@ -125,7 +125,11 @@
       "winspace-g3",
       "winspace-g5",
       "xmcarbonspeed-cs-gr01",
-      "yoeleo-altera-g21"
+      "yoeleo-altera-g21",
+      "yoeleo-g21-db",
+      "yoeleo-r11-db",
+      "yoeleo-r12-db",
+      "yoeleo-t21-db"
     ],
     "variants": [
       "af01-frameset",
@@ -169,7 +173,34 @@
       "winspace-g3-frameset",
       "winspace-g5-frameset",
       "xmcarbonspeed-cs-gr01-frameset",
-      "yoeleo-altera-g21-frameset"
+      "yoeleo-altera-g21-apex-xplr-axs",
+      "yoeleo-altera-g21-force-xplr-axs-e1",
+      "yoeleo-altera-g21-frameset",
+      "yoeleo-altera-g21-grx717-di2",
+      "yoeleo-altera-g21-grx820-1x12",
+      "yoeleo-altera-g21-grx820-2x12",
+      "yoeleo-altera-g21-grx827-di2",
+      "yoeleo-altera-g21-ltwoo-egr",
+      "yoeleo-altera-g21-rival-xplr-axs-e1",
+      "yoeleo-g21-db-grx810",
+      "yoeleo-r11-db-105-di2",
+      "yoeleo-r11-db-105-r7000",
+      "yoeleo-r11-db-105-r7100",
+      "yoeleo-r11-db-force-axs-e1",
+      "yoeleo-r11-db-frameset",
+      "yoeleo-r11-db-ltwoo-er9",
+      "yoeleo-r11-db-rival-axs-e1",
+      "yoeleo-r11-db-ultegra-di2",
+      "yoeleo-r11-db-ultegra-r8000",
+      "yoeleo-r12-db-105-di2",
+      "yoeleo-r12-db-105-r7100",
+      "yoeleo-r12-db-force-axs-e1",
+      "yoeleo-r12-db-frameset",
+      "yoeleo-r12-db-ltwoo-er9",
+      "yoeleo-r12-db-rival-axs-e1",
+      "yoeleo-r12-db-ultegra-di2",
+      "yoeleo-r12-db-ultegra-r8000",
+      "yoeleo-t21-db-105-di2"
     ],
     "prices": [
       "af01-2026-08",
@@ -257,12 +288,68 @@
       "xm-gr01-2026-08",
       "xmcarbonspeed-cs-gr01-official-2026-09-01",
       "yoeleo-altera-2026-08",
+      "yoeleo-altera-g21-apex-xplr-axs-ca-offer-2026-12-01",
+      "yoeleo-altera-g21-apex-xplr-axs-ca-reference-2026-12-01",
+      "yoeleo-altera-g21-force-xplr-axs-e1-ca-offer-2026-12-01",
+      "yoeleo-altera-g21-force-xplr-axs-e1-ca-reference-2026-12-01",
       "yoeleo-altera-g21-global-official-2026-09-01",
-      "yoeleo-altera-g21-global-official-2026-09-25"
+      "yoeleo-altera-g21-global-official-2026-09-25",
+      "yoeleo-altera-g21-grx717-di2-ca-offer-2026-12-01",
+      "yoeleo-altera-g21-grx717-di2-ca-reference-2026-12-01",
+      "yoeleo-altera-g21-grx820-1x12-ca-offer-2026-12-01",
+      "yoeleo-altera-g21-grx820-1x12-ca-reference-2026-12-01",
+      "yoeleo-altera-g21-grx820-2x12-ww-offer-2026-12-01",
+      "yoeleo-altera-g21-grx820-2x12-ww-reference-2026-12-01",
+      "yoeleo-altera-g21-grx827-di2-ca-offer-2026-12-01",
+      "yoeleo-altera-g21-grx827-di2-ca-reference-2026-12-01",
+      "yoeleo-altera-g21-ltwoo-egr-ca-offer-2026-12-01",
+      "yoeleo-altera-g21-ltwoo-egr-ca-reference-2026-12-01",
+      "yoeleo-altera-g21-rival-xplr-axs-e1-ca-offer-2026-12-01",
+      "yoeleo-altera-g21-rival-xplr-axs-e1-ca-reference-2026-12-01",
+      "yoeleo-g21-db-grx810-ww-offer-2026-12-01",
+      "yoeleo-g21-db-grx810-ww-reference-2026-12-01",
+      "yoeleo-r11-db-105-di2-ca-offer-2026-12-01",
+      "yoeleo-r11-db-105-di2-ca-reference-2026-12-01",
+      "yoeleo-r11-db-105-r7000-ww-offer-2026-12-01",
+      "yoeleo-r11-db-105-r7000-ww-reference-2026-12-01",
+      "yoeleo-r11-db-105-r7100-ca-offer-2026-12-01",
+      "yoeleo-r11-db-105-r7100-ca-reference-2026-12-01",
+      "yoeleo-r11-db-force-axs-e1-ca-offer-2026-12-01",
+      "yoeleo-r11-db-force-axs-e1-ca-reference-2026-12-01",
+      "yoeleo-r11-db-frameset-ww-offer-2026-12-01",
+      "yoeleo-r11-db-frameset-ww-reference-2026-12-01",
+      "yoeleo-r11-db-ltwoo-er9-ca-offer-2026-12-01",
+      "yoeleo-r11-db-ltwoo-er9-ca-reference-2026-12-01",
+      "yoeleo-r11-db-rival-axs-e1-ca-offer-2026-12-01",
+      "yoeleo-r11-db-rival-axs-e1-ca-reference-2026-12-01",
+      "yoeleo-r11-db-ultegra-di2-ww-offer-2026-12-01",
+      "yoeleo-r11-db-ultegra-di2-ww-reference-2026-12-01",
+      "yoeleo-r11-db-ultegra-r8000-ww-offer-2026-12-01",
+      "yoeleo-r11-db-ultegra-r8000-ww-reference-2026-12-01",
+      "yoeleo-r12-db-105-di2-ww-offer-2026-12-01",
+      "yoeleo-r12-db-105-di2-ww-reference-2026-12-01",
+      "yoeleo-r12-db-105-r7100-ww-offer-2026-12-01",
+      "yoeleo-r12-db-105-r7100-ww-reference-2026-12-01",
+      "yoeleo-r12-db-force-axs-e1-ca-offer-2026-12-01",
+      "yoeleo-r12-db-force-axs-e1-ca-reference-2026-12-01",
+      "yoeleo-r12-db-frameset-ww-offer-2026-12-01",
+      "yoeleo-r12-db-frameset-ww-reference-2026-12-01",
+      "yoeleo-r12-db-ltwoo-er9-ca-offer-2026-12-01",
+      "yoeleo-r12-db-ltwoo-er9-ca-reference-2026-12-01",
+      "yoeleo-r12-db-rival-axs-e1-ca-offer-2026-12-01",
+      "yoeleo-r12-db-rival-axs-e1-ca-reference-2026-12-01",
+      "yoeleo-r12-db-ultegra-di2-us-cs50-offer-2026-12-01",
+      "yoeleo-r12-db-ultegra-di2-ww-offer-2026-12-01",
+      "yoeleo-r12-db-ultegra-di2-ww-reference-2026-12-01",
+      "yoeleo-r12-db-ultegra-r8000-ww-offer-2026-12-01",
+      "yoeleo-r12-db-ultegra-r8000-ww-reference-2026-12-01",
+      "yoeleo-t21-db-105-di2-ca-offer-2026-12-01",
+      "yoeleo-t21-db-105-di2-ca-reference-2026-12-01"
     ],
     "exchangeRates": [
       "ecb-2026-10-01",
-      "ecb-2026-11-12"
+      "ecb-2026-11-12",
+      "ecb-2026-11-30"
     ],
     "sources": [
       "99bikes-innova-story-2026-11-01",
@@ -624,6 +711,7 @@
       "ecb-reference-rates-2026-09-23",
       "ecb-reference-rates-2026-10-01",
       "ecb-reference-rates-2026-11-12",
+      "ecb-reference-rates-2026-11-30",
       "elitewheels-drive-50d-ii-official-2026-10-20",
       "elitewheels-drive-50d-ii-official-2026-10-26",
       "elitewheels-drive-g36-official-2026-10-20",
@@ -2538,6 +2626,11 @@
       "xmcarbonspeed-cs-gr01-store-2026-09-01",
       "xmcarbonspeed-cs-gr01-store-stale-recheck-2026-09-25",
       "xmcarbonspeed-gr01-official",
+      "yoeleo-altera-717-store-2026-12-01",
+      "yoeleo-altera-827-store-2026-12-01",
+      "yoeleo-altera-apex-store-2026-12-01",
+      "yoeleo-altera-egr-store-2026-12-01",
+      "yoeleo-altera-force-store-2026-12-01",
       "yoeleo-altera-g21-artisan-black-current-2026-09-25",
       "yoeleo-altera-g21-cn-2026-08-28",
       "yoeleo-altera-g21-cn-recheck-2026-09-23",
@@ -2551,10 +2644,47 @@
       "yoeleo-altera-g21-official-2026-08-16",
       "yoeleo-altera-g21-official-recheck-2026-09-23",
       "yoeleo-altera-g21-official-recheck-2026-10-27",
+      "yoeleo-altera-grx-1-store-2026-12-01",
+      "yoeleo-altera-grx-2-store-2026-12-01",
+      "yoeleo-altera-rival-store-2026-12-01",
+      "yoeleo-canada-shipping-2026-12-01",
+      "yoeleo-g21-pro-roadcc-test-2026-12-01",
+      "yoeleo-old-f-store-2026-12-01",
+      "yoeleo-old-pro-store-2026-12-01",
+      "yoeleo-old-std-store-2026-12-01",
+      "yoeleo-r11-105-11-store-2026-12-01",
+      "yoeleo-r11-105-12-store-2026-12-01",
+      "yoeleo-r11-105-di2-store-2026-12-01",
+      "yoeleo-r11-er9-store-2026-12-01",
+      "yoeleo-r11-f-store-2026-12-01",
+      "yoeleo-r11-force-store-2026-12-01",
+      "yoeleo-r11-rival-store-2026-12-01",
+      "yoeleo-r11-ultegra-11-store-2026-12-01",
+      "yoeleo-r11-ultegra-di2-store-2026-12-01",
+      "yoeleo-r11-vb-105-store-2026-12-01",
+      "yoeleo-r11-vb-f-store-2026-12-01",
+      "yoeleo-r12-105-12-store-2026-12-01",
+      "yoeleo-r12-105-di2-store-2026-12-01",
+      "yoeleo-r12-di2-11-store-2026-12-01",
+      "yoeleo-r12-er9-store-2026-12-01",
+      "yoeleo-r12-f-store-2026-12-01",
+      "yoeleo-r12-force-store-2026-12-01",
+      "yoeleo-r12-rival-store-2026-12-01",
+      "yoeleo-r12-ultegra-11-store-2026-12-01",
+      "yoeleo-r12-ultegra-di2-store-2026-12-01",
+      "yoeleo-r12-us-q-store-2026-12-01",
+      "yoeleo-r21-store-2026-12-01",
+      "yoeleo-r9-store-2026-12-01",
       "yoeleo-sat-c35-db-pro-nxt-sl2-official-2026-10-26",
       "yoeleo-sat-c45-db-pro-nxt-gravel-official-2026-10-20",
       "yoeleo-sat-c45-db-pro-nxt-gravel-official-2026-10-26",
       "yoeleo-shipping-delivery-2026-10-22",
+      "yoeleo-t21-store-2026-12-01",
+      "yoeleo-usa-shipping-2026-12-01",
+      "yoeleo-worldwide-shipping-2026-12-01",
+      "yoeleo-zen-ca-store-2026-12-01",
+      "yoeleo-zen-sl-store-2026-12-01",
+      "yoeleo-zen-standard-store-2026-12-01",
       "zipp-tire-pressure-inputs-2026-10-22"
     ],
     "images": [
@@ -3486,8 +3616,16 @@
       "xlab-rt9-official-1-2026-11-03",
       "xlab-rt9-official-2-2026-11-03",
       "xmcarbonspeed-cs-gr01-primary-image",
+      "yoeleo-altera-g21-grx820-2x12-photo",
       "yoeleo-altera-g21-legacy-136-gallery",
-      "yoeleo-altera-g21-primary-image"
+      "yoeleo-altera-g21-primary-image",
+      "yoeleo-g21-db-frameset-photo",
+      "yoeleo-g21-db-grx810-photo",
+      "yoeleo-r11-db-105-r7000-photo",
+      "yoeleo-r11-db-frameset-photo",
+      "yoeleo-r12-db-105-r7100-photo",
+      "yoeleo-r12-db-frameset-photo",
+      "yoeleo-t21-db-105-di2-photo"
     ],
     "videos": [
       "5am-bicycle-studio-pardus-super-al-105-india",
@@ -4310,7 +4448,16 @@
       "xlab-rs8",
       "xlab-rs9",
       "xlab-rt8",
-      "xlab-rt9"
+      "xlab-rt9",
+      "yoeleo-g21-db-frameset",
+      "yoeleo-g21-db-grx600",
+      "yoeleo-r11-vb-105-r7000",
+      "yoeleo-r11-vb-frameset",
+      "yoeleo-r12-db-ultegra-di2-r8070",
+      "yoeleo-r21-db-frameset",
+      "yoeleo-r9-db-frameset",
+      "yoeleo-zen-rs-sl-frameset",
+      "yoeleo-zen-rs-standard-frameset"
     ],
     "exclusions": [
       "avenger-ambiguous",
@@ -8366,6 +8513,121 @@
         "tire_clearance.prior_observations",
         "tire_clearance.published_max_mm",
         "tire_clearance.wheel_size"
+      ],
+      "yoeleo-g21-db": [
+        "brand_id",
+        "category",
+        "china_availability",
+        "frame.bottom_bracket",
+        "frame.claimed_fiber",
+        "frame.claimed_frame_weight_basis",
+        "frame.claimed_frame_weight_g",
+        "frame.claimed_raw_frame_weight_basis",
+        "frame.claimed_raw_frame_weight_g",
+        "frame.derailleur_hanger",
+        "frame.fork_material",
+        "frame.material",
+        "frame.stiffness_evidence",
+        "handlebar",
+        "last_reviewed",
+        "name",
+        "source_ids",
+        "status",
+        "summary",
+        "tire_clearance.eligibility",
+        "tire_clearance.evidence",
+        "tire_clearance.note",
+        "tire_clearance.stock_nominal_mm",
+        "tire_clearance.wheel_size"
+      ],
+      "yoeleo-r11-db": [
+        "brand_id",
+        "category",
+        "china_availability",
+        "frame.bottom_bracket",
+        "frame.claimed_fiber",
+        "frame.claimed_frame_weight_basis",
+        "frame.claimed_frame_weight_g",
+        "frame.claimed_raw_frame_weight_basis",
+        "frame.claimed_raw_frame_weight_g",
+        "frame.construction",
+        "frame.derailleur_hanger",
+        "frame.fork_material",
+        "frame.geometry.basis",
+        "frame.geometry.sizes",
+        "frame.geometry.source_id",
+        "frame.geometry.units.angle",
+        "frame.geometry.units.length",
+        "frame.material",
+        "handlebar",
+        "last_reviewed",
+        "name",
+        "source_ids",
+        "status",
+        "summary",
+        "tire_clearance.eligibility",
+        "tire_clearance.evidence",
+        "tire_clearance.note",
+        "tire_clearance.published_max_mm",
+        "tire_clearance.wheel_size"
+      ],
+      "yoeleo-r12-db": [
+        "brand_id",
+        "category",
+        "china_availability",
+        "frame.bottom_bracket",
+        "frame.claimed_fiber",
+        "frame.claimed_frame_weight_basis",
+        "frame.claimed_frame_weight_g",
+        "frame.claimed_raw_frame_weight_basis",
+        "frame.claimed_raw_frame_weight_g",
+        "frame.construction",
+        "frame.derailleur_hanger",
+        "frame.fork_material",
+        "frame.geometry.basis",
+        "frame.geometry.sizes",
+        "frame.geometry.source_id",
+        "frame.geometry.units.angle",
+        "frame.geometry.units.length",
+        "frame.material",
+        "handlebar",
+        "last_reviewed",
+        "name",
+        "source_ids",
+        "status",
+        "summary",
+        "tire_clearance.eligibility",
+        "tire_clearance.evidence",
+        "tire_clearance.note",
+        "tire_clearance.published_max_mm",
+        "tire_clearance.wheel_size"
+      ],
+      "yoeleo-t21-db": [
+        "brand_id",
+        "category",
+        "category_details.aero_bars",
+        "category_details.discipline",
+        "china_availability",
+        "frame.claimed_fiber",
+        "frame.geometry.basis",
+        "frame.geometry.evidence_review.derived_fit_eligible",
+        "frame.geometry.evidence_review.note",
+        "frame.geometry.sizes",
+        "frame.geometry.source_id",
+        "frame.geometry.units.angle",
+        "frame.geometry.units.length",
+        "frame.material",
+        "handlebar",
+        "last_reviewed",
+        "name",
+        "source_ids",
+        "status",
+        "summary",
+        "tire_clearance.eligibility",
+        "tire_clearance.evidence",
+        "tire_clearance.note",
+        "tire_clearance.stock_nominal_mm",
+        "tire_clearance.wheel_size"
       ]
     },
     "variants": {
@@ -9342,6 +9604,52 @@
         "source_ids",
         "source_note"
       ],
+      "yoeleo-altera-g21-apex-xplr-axs": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-altera-g21-force-xplr-axs-e1": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
       "yoeleo-altera-g21-frameset": [
         "editorial.best_for",
         "editorial.caveats",
@@ -9358,6 +9666,560 @@
         "platform_id",
         "purchase_route",
         "source_ids"
+      ],
+      "yoeleo-altera-g21-grx717-di2": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-altera-g21-grx820-1x12": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-altera-g21-grx820-2x12": [
+        "brakes.actuation",
+        "brakes.type",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-altera-g21-grx827-di2": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-altera-g21-ltwoo-egr": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-altera-g21-rival-xplr-axs-e1": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-g21-db-grx810": [
+        "brakes.actuation",
+        "brakes.type",
+        "claimed_complete_weight_basis",
+        "claimed_complete_weight_g",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-105-di2": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-105-r7000": [
+        "brakes.actuation",
+        "brakes.type",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-105-r7100": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-force-axs-e1": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-frameset": [
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "included",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids"
+      ],
+      "yoeleo-r11-db-ltwoo-er9": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-rival-axs-e1": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-ultegra-di2": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r11-db-ultegra-r8000": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r12-db-105-di2": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r12-db-105-r7100": [
+        "brakes.actuation",
+        "brakes.type",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r12-db-force-axs-e1": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r12-db-frameset": [
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "included",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids"
+      ],
+      "yoeleo-r12-db-ltwoo-er9": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r12-db-rival-axs-e1": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r12-db-ultegra-di2": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-r12-db-ultegra-r8000": [
+        "brakes.actuation",
+        "brakes.type",
+        "catalog_reference_id",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
+      ],
+      "yoeleo-t21-db-105-di2": [
+        "brakes.actuation",
+        "brakes.type",
+        "drivetrain.brand",
+        "drivetrain.layout",
+        "drivetrain.model",
+        "drivetrain.shifting",
+        "drivetrain.speeds",
+        "editorial.best_for",
+        "editorial.caveats",
+        "editorial.strengths",
+        "editorial.verdict",
+        "kind",
+        "last_reviewed",
+        "market",
+        "name",
+        "platform_id",
+        "purchase_route",
+        "source_ids",
+        "tires",
+        "wheels"
       ]
     },
     "prices": {
@@ -10480,6 +11342,64 @@
         "status",
         "variant_id"
       ],
+      "yoeleo-altera-g21-apex-xplr-axs-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-apex-xplr-axs-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-force-xplr-axs-e1-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-force-xplr-axs-e1-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
       "yoeleo-altera-g21-global-official-2026-09-01": [
         "amount_cny",
         "channel",
@@ -10496,6 +11416,745 @@
         "variant_id"
       ],
       "yoeleo-altera-g21-global-official-2026-09-25": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx717-di2-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx717-di2-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx820-1x12-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx820-1x12-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx820-2x12-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx820-2x12-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx827-di2-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-grx827-di2-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-ltwoo-egr-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-ltwoo-egr-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-rival-xplr-axs-e1-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-altera-g21-rival-xplr-axs-e1-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-g21-db-grx810-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-g21-db-grx810-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-105-di2-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-105-di2-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-105-r7000-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-105-r7000-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-105-r7100-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-105-r7100-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-force-axs-e1-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-force-axs-e1-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-frameset-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-frameset-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-ltwoo-er9-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-ltwoo-er9-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-rival-axs-e1-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-rival-axs-e1-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-ultegra-di2-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-ultegra-di2-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-ultegra-r8000-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r11-db-ultegra-r8000-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-105-di2-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-105-di2-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-105-r7100-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-105-r7100-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-force-axs-e1-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-force-axs-e1-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-frameset-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-frameset-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-ltwoo-er9-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-ltwoo-er9-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-rival-axs-e1-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-rival-axs-e1-ca-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-ultegra-di2-us-cs50-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-ultegra-di2-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-ultegra-di2-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-ultegra-r8000-ww-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-r12-db-ultegra-r8000-ww-reference-2026-12-01": [
+        "amount_cny",
+        "channel",
+        "conditions",
+        "conversion_rate_cny_per_original_unit",
+        "conversion_rate_date",
+        "currency",
+        "observed_at",
+        "original_amount",
+        "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-t21-db-105-di2-ca-offer-2026-12-01": [
+        "amount",
+        "channel",
+        "conditions",
+        "currency",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "yoeleo-t21-db-105-di2-ca-reference-2026-12-01": [
         "amount_cny",
         "channel",
         "conditions",
@@ -10529,6 +12188,18 @@
         "per_eur.CNY",
         "per_eur.EUR",
         "per_eur.GBP",
+        "per_eur.MXN",
+        "per_eur.USD",
+        "rate_date",
+        "source_id"
+      ],
+      "ecb-2026-11-30": [
+        "accessed_at",
+        "per_eur.CAD",
+        "per_eur.CNY",
+        "per_eur.EUR",
+        "per_eur.GBP",
+        "per_eur.IDR",
         "per_eur.MXN",
         "per_eur.USD",
         "rate_date",
@@ -14877,6 +16548,16 @@
         "notes",
         "publisher",
         "reliability.identity",
+        "reliability.price",
+        "title",
+        "type",
+        "url"
+      ],
+      "ecb-reference-rates-2026-11-30": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
         "reliability.price",
         "title",
         "type",
@@ -39119,6 +40800,71 @@
         "type",
         "url"
       ],
+      "yoeleo-altera-717-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-altera-827-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-altera-apex-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-altera-egr-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-altera-force-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
       "yoeleo-altera-g21-artisan-black-current-2026-09-25": [
         "accessed_at",
         "language",
@@ -39276,6 +41022,407 @@
         "type",
         "url"
       ],
+      "yoeleo-altera-grx-1-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-altera-grx-2-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-altera-rival-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-canada-shipping-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-g21-pro-roadcc-test-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-old-f-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-old-pro-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-old-std-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-105-11-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-105-12-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-105-di2-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-er9-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-f-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-force-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-rival-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-ultegra-11-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-ultegra-di2-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-vb-105-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r11-vb-f-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-105-12-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-105-di2-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-di2-11-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-er9-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-f-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-force-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-rival-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-ultegra-11-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-ultegra-di2-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r12-us-q-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r21-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r9-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
       "yoeleo-sat-c35-db-pro-nxt-sl2-official-2026-10-26": [
         "accessed_at",
         "language",
@@ -39320,6 +41467,81 @@
         "reliability.identity",
         "reliability.policy",
         "reliability.price",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-t21-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-usa-shipping-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.route",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-worldwide-shipping-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-zen-ca-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-zen-sl-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-zen-standard-store-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.route",
+        "reliability.specification",
         "title",
         "type",
         "url"
@@ -70635,6 +72857,37 @@
         "subject_accuracy",
         "variant_ids"
       ],
+      "yoeleo-altera-g21-grx820-2x12-photo": [
+        "alt",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "platform_id",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy",
+        "variant_ids"
+      ],
       "yoeleo-altera-g21-legacy-136-gallery": [
         "alt",
         "credit",
@@ -70695,6 +72948,222 @@
         "rights.usage_note",
         "role",
         "source_id",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy",
+        "variant_ids"
+      ],
+      "yoeleo-g21-db-frameset-photo": [
+        "alt",
+        "candidate_id",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy"
+      ],
+      "yoeleo-g21-db-grx810-photo": [
+        "alt",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "platform_id",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy",
+        "variant_ids"
+      ],
+      "yoeleo-r11-db-105-r7000-photo": [
+        "alt",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "platform_id",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy",
+        "variant_ids"
+      ],
+      "yoeleo-r11-db-frameset-photo": [
+        "alt",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "platform_id",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy",
+        "variant_ids"
+      ],
+      "yoeleo-r12-db-105-r7100-photo": [
+        "alt",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "platform_id",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy",
+        "variant_ids"
+      ],
+      "yoeleo-r12-db-frameset-photo": [
+        "alt",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "platform_id",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
+        "source_media_sha256",
+        "source_media_url",
+        "subject_accuracy",
+        "variant_ids"
+      ],
+      "yoeleo-t21-db-105-di2-photo": [
+        "alt",
+        "credit",
+        "editorial_quotation.no_license_asserted",
+        "editorial_quotation.purpose",
+        "editorial_quotation.removal_route",
+        "editorial_quotation.scope",
+        "editorial_quotation.source_link_required",
+        "hosting.local_path",
+        "hosting.mode",
+        "hosting.variants",
+        "media_type",
+        "platform_id",
+        "privacy_review.account_identifiers",
+        "privacy_review.embedded_metadata",
+        "privacy_review.faces",
+        "privacy_review.location_identifiers",
+        "privacy_review.reviewed_at",
+        "privacy_review.vehicle_registration",
+        "reviewed_at",
+        "rights.copyright_holder",
+        "rights.status",
+        "rights.usage_note",
+        "role",
+        "source_id",
+        "source_media_page_url",
         "source_media_sha256",
         "source_media_url",
         "subject_accuracy",
@@ -96509,6 +98978,322 @@
         "status",
         "type",
         "video_ids",
+        "why_interesting"
+      ],
+      "yoeleo-g21-db-frameset": [
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.bottom_bracket",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.included_package",
+        "last_reviewed",
+        "list_related_builds",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-g21-db-grx600": [
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.bottom_bracket",
+        "facts.drivetrain",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.tires",
+        "facts.wheels",
+        "last_reviewed",
+        "list_related_builds",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-r11-vb-105-r7000": [
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.brakes",
+        "facts.drivetrain",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.tires",
+        "facts.wheels",
+        "last_reviewed",
+        "list_related_builds",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-r11-vb-frameset": [
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.bottom_bracket",
+        "facts.brakes",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
+        "last_reviewed",
+        "list_related_builds",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-r12-db-ultegra-di2-r8070": [
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.brakes",
+        "facts.drivetrain",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.tires",
+        "facts.wheels",
+        "last_reviewed",
+        "list_related_builds",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-r21-db-frameset": [
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.bottom_bracket",
+        "facts.brakes",
+        "facts.frame_construction",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
+        "last_reviewed",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-r9-db-frameset": [
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.bottom_bracket",
+        "facts.brakes",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.tires",
+        "last_reviewed",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-zen-rs-sl-frameset": [
+        "additional_categories",
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.bottom_bracket",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.included_package",
+        "facts.package_options",
+        "facts.sizes",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
+        "last_reviewed",
+        "list_related_builds",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
+        "why_interesting"
+      ],
+      "yoeleo-zen-rs-standard-frameset": [
+        "additional_categories",
+        "category",
+        "comparison_eligibility.builder_base",
+        "comparison_eligibility.note",
+        "comparison_eligibility.reviewed_at",
+        "facts.bottom_bracket",
+        "facts.frame_material",
+        "facts.frame_weight_basis",
+        "facts.frame_weight_g",
+        "facts.included_package",
+        "facts.package_options",
+        "facts.sizes",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
+        "last_reviewed",
+        "list_related_builds",
+        "model_id",
+        "model_identity",
+        "name",
+        "official_price.amount_cny",
+        "official_price.conversion_rate_cny_per_original_unit",
+        "official_price.conversion_rate_date",
+        "official_price.currency",
+        "official_price.observed_at",
+        "official_price.original_amount",
+        "official_price.original_currency",
+        "official_price.price_basis",
+        "official_price.price_type",
+        "purchase_route",
+        "research_priority",
+        "source_ids",
+        "source_note",
+        "source_url",
+        "status",
+        "type",
         "why_interesting"
       ]
     },
@@ -133981,6 +136766,30 @@
         "source_ids=yoeleo-altera-g21-official",
         "source_ids=yoeleo-altera-g21-official-2026-08-16",
         "source_ids=yoeleo-altera-g21-official-recheck-2026-09-23"
+      ],
+      "yoeleo-g21-db": [
+        "brand_id=yoeleo",
+        "source_ids=yoeleo-g21-pro-roadcc-test-2026-12-01",
+        "source_ids=yoeleo-old-f-store-2026-12-01",
+        "source_ids=yoeleo-old-pro-store-2026-12-01",
+        "source_ids=yoeleo-old-std-store-2026-12-01"
+      ],
+      "yoeleo-r11-db": [
+        "brand_id=yoeleo",
+        "frame.geometry.source_id=yoeleo-r11-f-store-2026-12-01",
+        "source_ids=yoeleo-r11-105-11-store-2026-12-01",
+        "source_ids=yoeleo-r11-f-store-2026-12-01"
+      ],
+      "yoeleo-r12-db": [
+        "brand_id=yoeleo",
+        "frame.geometry.source_id=yoeleo-r12-f-store-2026-12-01",
+        "source_ids=yoeleo-r12-105-12-store-2026-12-01",
+        "source_ids=yoeleo-r12-f-store-2026-12-01"
+      ],
+      "yoeleo-t21-db": [
+        "brand_id=yoeleo",
+        "frame.geometry.source_id=yoeleo-t21-store-2026-12-01",
+        "source_ids=yoeleo-t21-store-2026-12-01"
       ]
     },
     "variants": {
@@ -134405,6 +137214,16 @@
         "source_ids=xmcarbonspeed-cs-gr01-store-stale-recheck-2026-09-25",
         "source_ids=xmcarbonspeed-gr01-official"
       ],
+      "yoeleo-altera-g21-apex-xplr-axs": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-apex-store-2026-12-01",
+        "source_ids=yoeleo-canada-shipping-2026-12-01"
+      ],
+      "yoeleo-altera-g21-force-xplr-axs-e1": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-force-store-2026-12-01",
+        "source_ids=yoeleo-canada-shipping-2026-12-01"
+      ],
       "yoeleo-altera-g21-frameset": [
         "platform_id=yoeleo-altera-g21",
         "source_ids=yoeleo-altera-g21-artisan-black-current-2026-09-25",
@@ -134414,6 +137233,133 @@
         "source_ids=yoeleo-altera-g21-current-2026-08-27",
         "source_ids=yoeleo-altera-g21-official",
         "source_ids=yoeleo-altera-g21-official-2026-08-16"
+      ],
+      "yoeleo-altera-g21-grx717-di2": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-717-store-2026-12-01",
+        "source_ids=yoeleo-canada-shipping-2026-12-01"
+      ],
+      "yoeleo-altera-g21-grx820-1x12": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-grx-1-store-2026-12-01",
+        "source_ids=yoeleo-canada-shipping-2026-12-01"
+      ],
+      "yoeleo-altera-g21-grx820-2x12": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-grx-2-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-altera-g21-grx827-di2": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-827-store-2026-12-01",
+        "source_ids=yoeleo-canada-shipping-2026-12-01"
+      ],
+      "yoeleo-altera-g21-ltwoo-egr": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-egr-store-2026-12-01",
+        "source_ids=yoeleo-canada-shipping-2026-12-01"
+      ],
+      "yoeleo-altera-g21-rival-xplr-axs-e1": [
+        "platform_id=yoeleo-altera-g21",
+        "source_ids=yoeleo-altera-rival-store-2026-12-01",
+        "source_ids=yoeleo-canada-shipping-2026-12-01"
+      ],
+      "yoeleo-g21-db-grx810": [
+        "platform_id=yoeleo-g21-db",
+        "source_ids=yoeleo-g21-pro-roadcc-test-2026-12-01",
+        "source_ids=yoeleo-old-pro-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r11-db-105-di2": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r11-105-di2-store-2026-12-01"
+      ],
+      "yoeleo-r11-db-105-r7000": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-r11-105-11-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r11-db-105-r7100": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r11-105-12-store-2026-12-01"
+      ],
+      "yoeleo-r11-db-force-axs-e1": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r11-force-store-2026-12-01"
+      ],
+      "yoeleo-r11-db-frameset": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-r11-f-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r11-db-ltwoo-er9": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r11-er9-store-2026-12-01"
+      ],
+      "yoeleo-r11-db-rival-axs-e1": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r11-rival-store-2026-12-01"
+      ],
+      "yoeleo-r11-db-ultegra-di2": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-r11-ultegra-di2-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r11-db-ultegra-r8000": [
+        "platform_id=yoeleo-r11-db",
+        "source_ids=yoeleo-r11-ultegra-11-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r12-db-105-di2": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-r12-105-di2-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r12-db-105-r7100": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-r12-105-12-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r12-db-force-axs-e1": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r12-force-store-2026-12-01"
+      ],
+      "yoeleo-r12-db-frameset": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-r12-f-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r12-db-ltwoo-er9": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r12-er9-store-2026-12-01"
+      ],
+      "yoeleo-r12-db-rival-axs-e1": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-r12-rival-store-2026-12-01"
+      ],
+      "yoeleo-r12-db-ultegra-di2": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-r12-ultegra-di2-store-2026-12-01",
+        "source_ids=yoeleo-r12-us-q-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r12-db-ultegra-r8000": [
+        "platform_id=yoeleo-r12-db",
+        "source_ids=yoeleo-r12-ultegra-11-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-t21-db-105-di2": [
+        "platform_id=yoeleo-t21-db",
+        "source_ids=yoeleo-canada-shipping-2026-12-01",
+        "source_ids=yoeleo-t21-store-2026-12-01"
       ]
     },
     "prices": {
@@ -134813,6 +137759,24 @@
         "source_ids=yoeleo-altera-g21-official",
         "variant_id=yoeleo-altera-g21-frameset"
       ],
+      "yoeleo-altera-g21-apex-xplr-axs-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-apex-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-apex-xplr-axs"
+      ],
+      "yoeleo-altera-g21-apex-xplr-axs-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-apex-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-apex-xplr-axs"
+      ],
+      "yoeleo-altera-g21-force-xplr-axs-e1-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-force-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-force-xplr-axs-e1"
+      ],
+      "yoeleo-altera-g21-force-xplr-axs-e1-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-force-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-force-xplr-axs-e1"
+      ],
       "yoeleo-altera-g21-global-official-2026-09-01": [
         "source_ids=ecb-reference-rates-2026-08-31",
         "source_ids=yoeleo-altera-g21-collection-current-2026-09-01",
@@ -134823,6 +137787,235 @@
         "source_ids=yoeleo-altera-g21-artisan-black-current-2026-09-25",
         "source_ids=yoeleo-altera-g21-collection-current-2026-09-25",
         "variant_id=yoeleo-altera-g21-frameset"
+      ],
+      "yoeleo-altera-g21-grx717-di2-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-717-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx717-di2"
+      ],
+      "yoeleo-altera-g21-grx717-di2-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-717-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx717-di2"
+      ],
+      "yoeleo-altera-g21-grx820-1x12-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-grx-1-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx820-1x12"
+      ],
+      "yoeleo-altera-g21-grx820-1x12-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-grx-1-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx820-1x12"
+      ],
+      "yoeleo-altera-g21-grx820-2x12-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-grx-2-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx820-2x12"
+      ],
+      "yoeleo-altera-g21-grx820-2x12-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-grx-2-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx820-2x12"
+      ],
+      "yoeleo-altera-g21-grx827-di2-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-827-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx827-di2"
+      ],
+      "yoeleo-altera-g21-grx827-di2-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-827-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-grx827-di2"
+      ],
+      "yoeleo-altera-g21-ltwoo-egr-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-egr-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-ltwoo-egr"
+      ],
+      "yoeleo-altera-g21-ltwoo-egr-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-egr-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-ltwoo-egr"
+      ],
+      "yoeleo-altera-g21-rival-xplr-axs-e1-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-altera-rival-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-rival-xplr-axs-e1"
+      ],
+      "yoeleo-altera-g21-rival-xplr-axs-e1-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-altera-rival-store-2026-12-01",
+        "variant_id=yoeleo-altera-g21-rival-xplr-axs-e1"
+      ],
+      "yoeleo-g21-db-grx810-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-old-pro-store-2026-12-01",
+        "variant_id=yoeleo-g21-db-grx810"
+      ],
+      "yoeleo-g21-db-grx810-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-old-pro-store-2026-12-01",
+        "variant_id=yoeleo-g21-db-grx810"
+      ],
+      "yoeleo-r11-db-105-di2-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-105-di2-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-105-di2"
+      ],
+      "yoeleo-r11-db-105-di2-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-105-di2-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-105-di2"
+      ],
+      "yoeleo-r11-db-105-r7000-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-105-11-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-105-r7000"
+      ],
+      "yoeleo-r11-db-105-r7000-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-105-11-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-105-r7000"
+      ],
+      "yoeleo-r11-db-105-r7100-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-105-12-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-105-r7100"
+      ],
+      "yoeleo-r11-db-105-r7100-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-105-12-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-105-r7100"
+      ],
+      "yoeleo-r11-db-force-axs-e1-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-force-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-force-axs-e1"
+      ],
+      "yoeleo-r11-db-force-axs-e1-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-force-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-force-axs-e1"
+      ],
+      "yoeleo-r11-db-frameset-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-f-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-frameset"
+      ],
+      "yoeleo-r11-db-frameset-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-f-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-frameset"
+      ],
+      "yoeleo-r11-db-ltwoo-er9-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-er9-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-ltwoo-er9"
+      ],
+      "yoeleo-r11-db-ltwoo-er9-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-er9-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-ltwoo-er9"
+      ],
+      "yoeleo-r11-db-rival-axs-e1-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-rival-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-rival-axs-e1"
+      ],
+      "yoeleo-r11-db-rival-axs-e1-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-rival-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-rival-axs-e1"
+      ],
+      "yoeleo-r11-db-ultegra-di2-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-ultegra-di2-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-ultegra-di2"
+      ],
+      "yoeleo-r11-db-ultegra-di2-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-ultegra-di2-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-ultegra-di2"
+      ],
+      "yoeleo-r11-db-ultegra-r8000-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r11-ultegra-11-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-ultegra-r8000"
+      ],
+      "yoeleo-r11-db-ultegra-r8000-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-ultegra-11-store-2026-12-01",
+        "variant_id=yoeleo-r11-db-ultegra-r8000"
+      ],
+      "yoeleo-r12-db-105-di2-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-105-di2-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-105-di2"
+      ],
+      "yoeleo-r12-db-105-di2-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-105-di2-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-105-di2"
+      ],
+      "yoeleo-r12-db-105-r7100-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-105-12-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-105-r7100"
+      ],
+      "yoeleo-r12-db-105-r7100-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-105-12-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-105-r7100"
+      ],
+      "yoeleo-r12-db-force-axs-e1-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-force-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-force-axs-e1"
+      ],
+      "yoeleo-r12-db-force-axs-e1-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-force-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-force-axs-e1"
+      ],
+      "yoeleo-r12-db-frameset-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-f-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-frameset"
+      ],
+      "yoeleo-r12-db-frameset-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-f-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-frameset"
+      ],
+      "yoeleo-r12-db-ltwoo-er9-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-er9-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-ltwoo-er9"
+      ],
+      "yoeleo-r12-db-ltwoo-er9-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-er9-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-ltwoo-er9"
+      ],
+      "yoeleo-r12-db-rival-axs-e1-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-rival-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-rival-axs-e1"
+      ],
+      "yoeleo-r12-db-rival-axs-e1-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-rival-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-rival-axs-e1"
+      ],
+      "yoeleo-r12-db-ultegra-di2-us-cs50-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-us-q-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-ultegra-di2"
+      ],
+      "yoeleo-r12-db-ultegra-di2-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-ultegra-di2-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-ultegra-di2"
+      ],
+      "yoeleo-r12-db-ultegra-di2-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-ultegra-di2-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-ultegra-di2"
+      ],
+      "yoeleo-r12-db-ultegra-r8000-ww-offer-2026-12-01": [
+        "source_ids=yoeleo-r12-ultegra-11-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-ultegra-r8000"
+      ],
+      "yoeleo-r12-db-ultegra-r8000-ww-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-ultegra-11-store-2026-12-01",
+        "variant_id=yoeleo-r12-db-ultegra-r8000"
+      ],
+      "yoeleo-t21-db-105-di2-ca-offer-2026-12-01": [
+        "source_ids=yoeleo-t21-store-2026-12-01",
+        "variant_id=yoeleo-t21-db-105-di2"
+      ],
+      "yoeleo-t21-db-105-di2-ca-reference-2026-12-01": [
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-t21-store-2026-12-01",
+        "variant_id=yoeleo-t21-db-105-di2"
       ]
     },
     "exchangeRates": {
@@ -134831,6 +138024,9 @@
       ],
       "ecb-2026-11-12": [
         "source_id=ecb-reference-rates-2026-11-12"
+      ],
+      "ecb-2026-11-30": [
+        "source_id=ecb-reference-rates-2026-11-30"
       ]
     },
     "sources": {
@@ -135193,6 +138389,7 @@
       "ecb-reference-rates-2026-09-23": [],
       "ecb-reference-rates-2026-10-01": [],
       "ecb-reference-rates-2026-11-12": [],
+      "ecb-reference-rates-2026-11-30": [],
       "elitewheels-drive-50d-ii-official-2026-10-20": [],
       "elitewheels-drive-50d-ii-official-2026-10-26": [],
       "elitewheels-drive-g36-official-2026-10-20": [],
@@ -137155,6 +140352,11 @@
       "xmcarbonspeed-cs-gr01-store-2026-09-01": [],
       "xmcarbonspeed-cs-gr01-store-stale-recheck-2026-09-25": [],
       "xmcarbonspeed-gr01-official": [],
+      "yoeleo-altera-717-store-2026-12-01": [],
+      "yoeleo-altera-827-store-2026-12-01": [],
+      "yoeleo-altera-apex-store-2026-12-01": [],
+      "yoeleo-altera-egr-store-2026-12-01": [],
+      "yoeleo-altera-force-store-2026-12-01": [],
       "yoeleo-altera-g21-artisan-black-current-2026-09-25": [],
       "yoeleo-altera-g21-cn-2026-08-28": [],
       "yoeleo-altera-g21-cn-recheck-2026-09-23": [],
@@ -137168,10 +140370,47 @@
       "yoeleo-altera-g21-official-2026-08-16": [],
       "yoeleo-altera-g21-official-recheck-2026-09-23": [],
       "yoeleo-altera-g21-official-recheck-2026-10-27": [],
+      "yoeleo-altera-grx-1-store-2026-12-01": [],
+      "yoeleo-altera-grx-2-store-2026-12-01": [],
+      "yoeleo-altera-rival-store-2026-12-01": [],
+      "yoeleo-canada-shipping-2026-12-01": [],
+      "yoeleo-g21-pro-roadcc-test-2026-12-01": [],
+      "yoeleo-old-f-store-2026-12-01": [],
+      "yoeleo-old-pro-store-2026-12-01": [],
+      "yoeleo-old-std-store-2026-12-01": [],
+      "yoeleo-r11-105-11-store-2026-12-01": [],
+      "yoeleo-r11-105-12-store-2026-12-01": [],
+      "yoeleo-r11-105-di2-store-2026-12-01": [],
+      "yoeleo-r11-er9-store-2026-12-01": [],
+      "yoeleo-r11-f-store-2026-12-01": [],
+      "yoeleo-r11-force-store-2026-12-01": [],
+      "yoeleo-r11-rival-store-2026-12-01": [],
+      "yoeleo-r11-ultegra-11-store-2026-12-01": [],
+      "yoeleo-r11-ultegra-di2-store-2026-12-01": [],
+      "yoeleo-r11-vb-105-store-2026-12-01": [],
+      "yoeleo-r11-vb-f-store-2026-12-01": [],
+      "yoeleo-r12-105-12-store-2026-12-01": [],
+      "yoeleo-r12-105-di2-store-2026-12-01": [],
+      "yoeleo-r12-di2-11-store-2026-12-01": [],
+      "yoeleo-r12-er9-store-2026-12-01": [],
+      "yoeleo-r12-f-store-2026-12-01": [],
+      "yoeleo-r12-force-store-2026-12-01": [],
+      "yoeleo-r12-rival-store-2026-12-01": [],
+      "yoeleo-r12-ultegra-11-store-2026-12-01": [],
+      "yoeleo-r12-ultegra-di2-store-2026-12-01": [],
+      "yoeleo-r12-us-q-store-2026-12-01": [],
+      "yoeleo-r21-store-2026-12-01": [],
+      "yoeleo-r9-store-2026-12-01": [],
       "yoeleo-sat-c35-db-pro-nxt-sl2-official-2026-10-26": [],
       "yoeleo-sat-c45-db-pro-nxt-gravel-official-2026-10-20": [],
       "yoeleo-sat-c45-db-pro-nxt-gravel-official-2026-10-26": [],
       "yoeleo-shipping-delivery-2026-10-22": [],
+      "yoeleo-t21-store-2026-12-01": [],
+      "yoeleo-usa-shipping-2026-12-01": [],
+      "yoeleo-worldwide-shipping-2026-12-01": [],
+      "yoeleo-zen-ca-store-2026-12-01": [],
+      "yoeleo-zen-sl-store-2026-12-01": [],
+      "yoeleo-zen-standard-store-2026-12-01": [],
       "zipp-tire-pressure-inputs-2026-10-22": []
     },
     "images": {
@@ -141498,6 +144737,11 @@
         "source_id=xmcarbonspeed-gr01-official",
         "variant_ids=xmcarbonspeed-cs-gr01-frameset"
       ],
+      "yoeleo-altera-g21-grx820-2x12-photo": [
+        "platform_id=yoeleo-altera-g21",
+        "source_id=yoeleo-altera-grx-2-store-2026-12-01",
+        "variant_ids=yoeleo-altera-g21-grx820-2x12"
+      ],
       "yoeleo-altera-g21-legacy-136-gallery": [
         "platform_id=yoeleo-altera-g21",
         "source_id=public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29"
@@ -141506,6 +144750,40 @@
         "platform_id=yoeleo-altera-g21",
         "source_id=yoeleo-altera-g21-official",
         "variant_ids=yoeleo-altera-g21-frameset"
+      ],
+      "yoeleo-g21-db-frameset-photo": [
+        "candidate_id=yoeleo-g21-db-frameset",
+        "source_id=yoeleo-old-f-store-2026-12-01"
+      ],
+      "yoeleo-g21-db-grx810-photo": [
+        "platform_id=yoeleo-g21-db",
+        "source_id=yoeleo-old-pro-store-2026-12-01",
+        "variant_ids=yoeleo-g21-db-grx810"
+      ],
+      "yoeleo-r11-db-105-r7000-photo": [
+        "platform_id=yoeleo-r11-db",
+        "source_id=yoeleo-r11-105-11-store-2026-12-01",
+        "variant_ids=yoeleo-r11-db-105-r7000"
+      ],
+      "yoeleo-r11-db-frameset-photo": [
+        "platform_id=yoeleo-r11-db",
+        "source_id=yoeleo-r11-f-store-2026-12-01",
+        "variant_ids=yoeleo-r11-db-frameset"
+      ],
+      "yoeleo-r12-db-105-r7100-photo": [
+        "platform_id=yoeleo-r12-db",
+        "source_id=yoeleo-r12-105-12-store-2026-12-01",
+        "variant_ids=yoeleo-r12-db-105-r7100"
+      ],
+      "yoeleo-r12-db-frameset-photo": [
+        "platform_id=yoeleo-r12-db",
+        "source_id=yoeleo-r12-f-store-2026-12-01",
+        "variant_ids=yoeleo-r12-db-frameset"
+      ],
+      "yoeleo-t21-db-105-di2-photo": [
+        "platform_id=yoeleo-t21-db",
+        "source_id=yoeleo-t21-store-2026-12-01",
+        "variant_ids=yoeleo-t21-db-105-di2"
       ]
     },
     "videos": {
@@ -146691,6 +149969,55 @@
         "source_ids=xlab-rt9-frameset-official-cn-2026-10-27",
         "source_ids=xlab-rt9-official-global-2026-10-27",
         "video_ids=cade-media-xlab-rt9-first-look"
+      ],
+      "yoeleo-g21-db-frameset": [
+        "model_id=yoeleo-g21-db",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-old-f-store-2026-12-01",
+        "source_ids=yoeleo-usa-shipping-2026-12-01"
+      ],
+      "yoeleo-g21-db-grx600": [
+        "model_id=yoeleo-g21-db",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-old-std-store-2026-12-01",
+        "source_ids=yoeleo-worldwide-shipping-2026-12-01"
+      ],
+      "yoeleo-r11-vb-105-r7000": [
+        "model_id=yoeleo-r11-vb",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-vb-105-store-2026-12-01"
+      ],
+      "yoeleo-r11-vb-frameset": [
+        "model_id=yoeleo-r11-vb",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r11-vb-f-store-2026-12-01"
+      ],
+      "yoeleo-r12-db-ultegra-di2-r8070": [
+        "model_id=yoeleo-r12-db",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r12-di2-11-store-2026-12-01"
+      ],
+      "yoeleo-r21-db-frameset": [
+        "model_id=yoeleo-r21-db-frameset",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r21-store-2026-12-01"
+      ],
+      "yoeleo-r9-db-frameset": [
+        "model_id=yoeleo-r9-db-frameset",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r9-store-2026-12-01"
+      ],
+      "yoeleo-zen-rs-sl-frameset": [
+        "model_id=yoeleo-zen-rs",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-zen-ca-store-2026-12-01",
+        "source_ids=yoeleo-zen-sl-store-2026-12-01"
+      ],
+      "yoeleo-zen-rs-standard-frameset": [
+        "model_id=yoeleo-zen-rs",
+        "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-zen-ca-store-2026-12-01",
+        "source_ids=yoeleo-zen-standard-store-2026-12-01"
       ]
     },
     "exclusions": {
@@ -157136,6 +160463,12 @@
       "minimum_type_tier": 3,
       "minimum_reliability": {
         "identity": 3,
+        "price": 3
+      }
+    },
+    "ecb-reference-rates-2026-11-30": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
         "price": 3
       }
     },
@@ -172626,6 +175959,51 @@
         "specification": 2
       }
     },
+    "yoeleo-altera-717-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-altera-827-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-altera-apex-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-altera-egr-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-altera-force-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
     "yoeleo-altera-g21-artisan-black-current-2026-09-25": {
       "minimum_type_tier": 3,
       "minimum_reliability": {
@@ -172731,6 +176109,283 @@
         "specification": 3
       }
     },
+    "yoeleo-altera-grx-1-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-altera-grx-2-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-altera-rival-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-canada-shipping-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-g21-pro-roadcc-test-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "specification": 3
+      }
+    },
+    "yoeleo-old-f-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-old-pro-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-old-std-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r11-105-11-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r11-105-12-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r11-105-di2-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r11-er9-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r11-f-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r11-force-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r11-rival-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r11-ultegra-11-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r11-ultegra-di2-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r11-vb-105-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r11-vb-f-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r12-105-12-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r12-105-di2-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r12-di2-11-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r12-er9-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r12-f-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r12-force-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r12-rival-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r12-ultegra-11-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r12-ultegra-di2-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-r12-us-q-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r21-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r9-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
     "yoeleo-sat-c35-db-pro-nxt-sl2-official-2026-10-26": {
       "minimum_type_tier": 3,
       "minimum_reliability": {
@@ -172761,6 +176416,57 @@
         "identity": 3,
         "policy": 3,
         "price": -1
+      }
+    },
+    "yoeleo-t21-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-usa-shipping-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "route": 1
+      }
+    },
+    "yoeleo-worldwide-shipping-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-zen-ca-store-2026-12-01": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-zen-sl-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-zen-standard-store-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "route": 1,
+        "specification": 3
       }
     },
     "zipp-tire-pressure-inputs-2026-10-22": {
@@ -254813,6 +258519,13 @@
       "remote_required": true,
       "primary_required": true
     },
+    "yoeleo-altera-g21-grx820-2x12-photo": {
+      "target": "platforms:yoeleo-altera-g21",
+      "minimum_accuracy_rank": 3,
+      "minimum_source_tier": 2,
+      "remote_required": false,
+      "primary_required": true
+    },
     "yoeleo-altera-g21-legacy-136-gallery": {
       "target": "platforms:yoeleo-altera-g21",
       "minimum_accuracy_rank": 3,
@@ -254825,6 +258538,55 @@
       "minimum_accuracy_rank": 4,
       "minimum_source_tier": 2,
       "remote_required": true,
+      "primary_required": true
+    },
+    "yoeleo-g21-db-frameset-photo": {
+      "target": "candidates:yoeleo-g21-db-frameset",
+      "minimum_accuracy_rank": 4,
+      "minimum_source_tier": 1,
+      "remote_required": false,
+      "primary_required": true
+    },
+    "yoeleo-g21-db-grx810-photo": {
+      "target": "platforms:yoeleo-g21-db",
+      "minimum_accuracy_rank": 3,
+      "minimum_source_tier": 2,
+      "remote_required": false,
+      "primary_required": true
+    },
+    "yoeleo-r11-db-105-r7000-photo": {
+      "target": "platforms:yoeleo-r11-db",
+      "minimum_accuracy_rank": 3,
+      "minimum_source_tier": 2,
+      "remote_required": false,
+      "primary_required": true
+    },
+    "yoeleo-r11-db-frameset-photo": {
+      "target": "platforms:yoeleo-r11-db",
+      "minimum_accuracy_rank": 4,
+      "minimum_source_tier": 2,
+      "remote_required": false,
+      "primary_required": true
+    },
+    "yoeleo-r12-db-105-r7100-photo": {
+      "target": "platforms:yoeleo-r12-db",
+      "minimum_accuracy_rank": 3,
+      "minimum_source_tier": 2,
+      "remote_required": false,
+      "primary_required": true
+    },
+    "yoeleo-r12-db-frameset-photo": {
+      "target": "platforms:yoeleo-r12-db",
+      "minimum_accuracy_rank": 4,
+      "minimum_source_tier": 2,
+      "remote_required": false,
+      "primary_required": true
+    },
+    "yoeleo-t21-db-105-di2-photo": {
+      "target": "platforms:yoeleo-t21-db",
+      "minimum_accuracy_rank": 3,
+      "minimum_source_tier": 1,
+      "remote_required": false,
       "primary_required": true
     }
   },
@@ -255934,6 +259696,11 @@
       "minimum_source_tier": 2,
       "remote_required": false
     },
+    "candidates:yoeleo-g21-db-frameset": {
+      "minimum_accuracy_rank": 4,
+      "minimum_source_tier": 1,
+      "remote_required": false
+    },
     "platforms:af01": {
       "minimum_accuracy_rank": 4,
       "minimum_source_tier": 2,
@@ -256128,6 +259895,26 @@
       "minimum_accuracy_rank": 4,
       "minimum_source_tier": 2,
       "remote_required": true
+    },
+    "platforms:yoeleo-g21-db": {
+      "minimum_accuracy_rank": 3,
+      "minimum_source_tier": 2,
+      "remote_required": false
+    },
+    "platforms:yoeleo-r11-db": {
+      "minimum_accuracy_rank": 4,
+      "minimum_source_tier": 2,
+      "remote_required": false
+    },
+    "platforms:yoeleo-r12-db": {
+      "minimum_accuracy_rank": 4,
+      "minimum_source_tier": 2,
+      "remote_required": false
+    },
+    "platforms:yoeleo-t21-db": {
+      "minimum_accuracy_rank": 3,
+      "minimum_source_tier": 1,
+      "remote_required": false
     }
   },
   "price_targets": {
@@ -256173,7 +259960,34 @@
       "incolor-speedster-sr-frameset": true,
       "incolor-speedster-sr-plus-frameset": true,
       "incolor-ssr-frameset": true,
-      "kung-mach-frameset": true
+      "kung-mach-frameset": true,
+      "yoeleo-altera-g21-apex-xplr-axs": true,
+      "yoeleo-altera-g21-force-xplr-axs-e1": true,
+      "yoeleo-altera-g21-grx717-di2": true,
+      "yoeleo-altera-g21-grx820-1x12": true,
+      "yoeleo-altera-g21-grx820-2x12": true,
+      "yoeleo-altera-g21-grx827-di2": true,
+      "yoeleo-altera-g21-ltwoo-egr": true,
+      "yoeleo-altera-g21-rival-xplr-axs-e1": true,
+      "yoeleo-g21-db-grx810": true,
+      "yoeleo-r11-db-105-di2": true,
+      "yoeleo-r11-db-105-r7000": true,
+      "yoeleo-r11-db-105-r7100": true,
+      "yoeleo-r11-db-force-axs-e1": true,
+      "yoeleo-r11-db-frameset": true,
+      "yoeleo-r11-db-ltwoo-er9": true,
+      "yoeleo-r11-db-rival-axs-e1": true,
+      "yoeleo-r11-db-ultegra-di2": true,
+      "yoeleo-r11-db-ultegra-r8000": true,
+      "yoeleo-r12-db-105-di2": true,
+      "yoeleo-r12-db-105-r7100": true,
+      "yoeleo-r12-db-force-axs-e1": true,
+      "yoeleo-r12-db-frameset": true,
+      "yoeleo-r12-db-ltwoo-er9": true,
+      "yoeleo-r12-db-rival-axs-e1": true,
+      "yoeleo-r12-db-ultegra-di2": true,
+      "yoeleo-r12-db-ultegra-r8000": true,
+      "yoeleo-t21-db-105-di2": true
     },
     "candidates": {
       "airwolf-yf-r003": [
@@ -256957,6 +260771,33 @@
         "official_price"
       ],
       "xlab-rt9": [
+        "official_price"
+      ],
+      "yoeleo-g21-db-frameset": [
+        "official_price"
+      ],
+      "yoeleo-g21-db-grx600": [
+        "official_price"
+      ],
+      "yoeleo-r11-vb-105-r7000": [
+        "official_price"
+      ],
+      "yoeleo-r11-vb-frameset": [
+        "official_price"
+      ],
+      "yoeleo-r12-db-ultegra-di2-r8070": [
+        "official_price"
+      ],
+      "yoeleo-r21-db-frameset": [
+        "official_price"
+      ],
+      "yoeleo-r9-db-frameset": [
+        "official_price"
+      ],
+      "yoeleo-zen-rs-sl-frameset": [
+        "official_price"
+      ],
+      "yoeleo-zen-rs-standard-frameset": [
         "official_price"
       ]
     }

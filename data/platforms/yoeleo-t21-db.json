@@ -1,0 +1,87 @@
+{
+  "id": "yoeleo-t21-db",
+  "brand_id": "yoeleo",
+  "name": "T21 DB",
+  "category": "triathlon",
+  "handlebar": "aero",
+  "status": "current",
+  "summary": "Triathlon and time-trial bike built around an aero cockpit and 105 Di2 derailleurs. The Canadian offer specifies 54 cm.",
+  "frame": {
+    "material": "carbon",
+    "claimed_fiber": "Toray T700",
+    "geometry": {
+      "basis": "YOELEO Canada T21 geometry chart",
+      "source_id": "yoeleo-t21-store-2026-12-01",
+      "units": {
+        "length": "mm",
+        "angle": "degrees"
+      },
+      "sizes": [
+        {
+          "size": "50",
+          "seat_tube_mm": 500,
+          "top_tube_mm": 490,
+          "front_center_mm": 550.4,
+          "head_tube_mm": 70,
+          "wheelbase_mm": 931.1,
+          "head_angle_deg": 72.5,
+          "bb_drop_mm": 65,
+          "chainstay_mm": 390
+        },
+        {
+          "size": "52",
+          "seat_tube_mm": 520,
+          "top_tube_mm": 517,
+          "front_center_mm": 578.5,
+          "head_tube_mm": 82.8,
+          "wheelbase_mm": 959.4,
+          "head_angle_deg": 72.5,
+          "bb_drop_mm": 65,
+          "chainstay_mm": 390
+        },
+        {
+          "size": "54",
+          "seat_tube_mm": 540,
+          "top_tube_mm": 550,
+          "front_center_mm": 608.1,
+          "head_tube_mm": 97.8,
+          "wheelbase_mm": 989.2,
+          "head_angle_deg": 73,
+          "bb_drop_mm": 65,
+          "chainstay_mm": 390
+        },
+        {
+          "size": "56",
+          "seat_tube_mm": 560,
+          "top_tube_mm": 570,
+          "front_center_mm": 629.1,
+          "head_tube_mm": 115.4,
+          "wheelbase_mm": 1010.3,
+          "head_angle_deg": 73,
+          "bb_drop_mm": 65,
+          "chainstay_mm": 390
+        }
+      ],
+      "evidence_review": {
+        "derived_fit_eligible": false,
+        "note": "The Canadian table supplies eight dimensions for four frame sizes. Stack and reach are absent, so fit matching is unavailable."
+      }
+    }
+  },
+  "tire_clearance": {
+    "wheel_size": "700c",
+    "eligibility": "unverified",
+    "stock_nominal_mm": 28,
+    "evidence": "retailer",
+    "note": "The 54 cm complete build comes with 28 mm tires. Maximum clearance is unconfirmed."
+  },
+  "china_availability": "regional-import",
+  "source_ids": [
+    "yoeleo-t21-store-2026-12-01"
+  ],
+  "last_reviewed": "2026-12-01",
+  "category_details": {
+    "discipline": "Triathlon / time trial",
+    "aero_bars": "Aero base bar and extensions"
+  }
+}

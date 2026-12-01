@@ -656,7 +656,7 @@ export function validateDataset(data = loadDataset()) {
     requireFields('platform', platform, ['brand_id', 'name', 'category', 'handlebar', 'frame', 'china_availability', 'source_ids', 'last_reviewed']);
     if (!brandIds.has(platform.brand_id)) errors.push(`platform ${platform.id}: missing brand ${platform.brand_id}`);
     if (!categorySet.has(platform.category)) errors.push(`platform ${platform.id}: unsupported category ${platform.category}`);
-    if (!['drop', 'flat'].includes(platform.handlebar)) errors.push(`platform ${platform.id}: handlebar must be drop or flat`);
+    if (!['drop', 'flat'].includes(platform.handlebar) && !(platform.category === 'triathlon' && platform.handlebar === 'aero')) errors.push(`platform ${platform.id}: handlebar must be drop, flat, or triathlon aero`);
     if (!isDate(platform.last_reviewed)) errors.push(`platform ${platform.id}: invalid last_reviewed`);
     // Omitted storage stays unknown; a recorded answer is a yes or no.
     if (platform.internal_storage !== undefined && typeof platform.internal_storage !== 'boolean') errors.push(`platform ${platform.id}: internal_storage must be true or false when recorded`);
@@ -698,6 +698,13 @@ export function validateDataset(data = loadDataset()) {
     requireFields('variant', variant, ['platform_id', 'name', 'kind', 'editorial', 'source_ids']);
     if (!platformIds.has(variant.platform_id)) errors.push(`variant ${variant.id}: missing platform ${variant.platform_id}`);
     if (!['complete-bike', 'frameset'].includes(variant.kind)) errors.push(`variant ${variant.id}: invalid kind`);
+    if (variant.catalog_reference_id !== undefined) {
+      const reference = variantsById.get(variant.catalog_reference_id);
+      if (!reference || reference.id === variant.id || reference.platform_id !== variant.platform_id
+          || reference.kind !== 'complete-bike' || variant.kind !== 'complete-bike' || reference.catalog_reference_id !== undefined) {
+        errors.push(`variant ${variant.id}: catalog_reference_id must identify a reference complete bike on the same platform`);
+      }
+    }
     if (variant.kind === 'complete-bike') {
       if (!isObject(variant.drivetrain)) errors.push(`variant ${variant.id}: complete bike needs an exact drivetrain`);
       else {
@@ -788,6 +795,10 @@ export function validateDataset(data = loadDataset()) {
     if (!isDate(candidate.last_reviewed)) errors.push(`candidate ${candidate.id}: invalid last_reviewed`);
     if (candidate.reference_price_kind !== undefined && !['official', 'observed'].includes(candidate.reference_price_kind)) errors.push(`candidate ${candidate.id}: invalid reference_price_kind`);
     if (candidate.model_identity !== undefined && !['identified', 'unresolved'].includes(candidate.model_identity)) errors.push(`candidate ${candidate.id}: invalid model_identity`);
+    if (candidate.list_related_builds !== undefined && (candidate.list_related_builds !== true || !isId(candidate.model_id)
+      || candidate.model_identity !== 'identified' || !['frameset', 'complete-bike'].includes(candidate.type))) {
+      errors.push(`candidate ${candidate.id}: related builds need an identified model, build type and platform ID`);
+    }
     if (candidate.model_identity === 'identified' && UNRESOLVED_IDENTITY_STATUSES.includes(candidate.status)) errors.push(`candidate ${candidate.id}: model_identity contradicts status ${candidate.status}`);
     // Wording is never the decision, but wording that sounds unresolved needs one.
     if (candidate.model_identity === undefined && !UNRESOLVED_IDENTITY_STATUSES.includes(candidate.status)
@@ -1598,14 +1609,19 @@ export function formatPrice(price) {
 export function formatAllInPrice(product) {
   return `${product.allInPrice.starting ? 'From ' : ''}${formatRange(product.allInPrice.low, product.allInPrice.high, { estimated: product.allInPrice.estimated })}`;
 }
-export function maxClearance(platform) {
+export function maxClearance(platform, layout) {
   const c = platform.tire_clearance;
   if (!c || c.maximum_unverified) return undefined;
+  if (layout && c.drivetrain_limits_mm) return c.drivetrain_limits_mm[layout] ?? undefined;
   return c.published_max_mm ?? c.published_rear_max_mm;
 }
-export function clearanceLabel(platform) {
+export function clearanceLabel(platform, layout) {
   const c = platform.tire_clearance;
   if (!c) return 'Not applicable';
+  if (layout && c.drivetrain_limits_mm) {
+    const mm = maxClearance(platform, layout);
+    return `${mm ? `${mm} mm` : 'unknown'} ${layout === 'single' ? '1×' : '2×'}`;
+  }
   if (c.drivetrain_limits_mm) return `${c.drivetrain_limits_mm.single ?? 'unknown'}/${c.drivetrain_limits_mm.double ?? 'unknown'} mm (1×/2×)`;
   if (c.published_front_max_mm && c.published_rear_max_mm) return `${c.published_front_max_mm}/${c.published_rear_max_mm} mm`;
   if (c.maximum_unverified && c.stock_nominal_mm) return `${c.stock_nominal_mm} mm stock`;

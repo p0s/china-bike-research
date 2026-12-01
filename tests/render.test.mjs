@@ -51,7 +51,29 @@ test('homepage opens on the catalog without guide teasers or curated card sectio
   assert.match(html, /data-settings-toggle/);
   assert.ok(html.indexOf('<h1>Compare Chinese bikes and frame builds</h1>') > catalog);
   assert.match(html, /data-show-all-models/);
-  assert.equal((html.match(/data-product-row/g) ?? []).length, products.length + candidates.length);
+  assert.equal((html.match(/data-product-row/g) ?? []).length, products.filter(({ variant }) => !variant.catalog_reference_id).length + candidates.length);
+});
+
+test('YOELEO reference rows link to the exact builds and use their own prices and tire limits', () => {
+  const context = { ...homeContext, catalogCandidates: candidates };
+  const summaries = catalogSummaries(context);
+  const variants = products.filter(({ platform }) => platform.id === 'yoeleo-r11-db');
+  const reference = variants.find(({ variant }) => variant.id === 'yoeleo-r11-db-105-r7000');
+  const page = renderModel(context, reference);
+  assert.equal(variants.length, 9);
+  assert.equal(variants.filter(({ variant }) => summaries.some(({ id }) => id === variant.id)).length, 2);
+  for (const { variant } of variants.filter((item) => item !== reference)) {
+    assert.ok(page.includes(`/models/${variant.id}/`), variant.id);
+  }
+  assert.match(page, /CAD\s+4,650\.97/);
+  assert.match(summaries.find(({ id }) => id === reference.variant.id).search, /Force AXS E1/i);
+  const gravel = summaries.find(({ id }) => id === 'yoeleo-altera-g21-grx820-2x12');
+  assert.equal(gravel.tireClearance, 'unknown 2×');
+  assert.equal(gravel.tireClearanceMaxMm, null);
+  const legacy = products.find(({ variant }) => variant.id === 'yoeleo-g21-db-grx810');
+  assert.ok(renderModel(context, legacy).includes('/models/yoeleo-g21-db-grx600/'));
+  const unrelated = products.find(({ variant }) => variant.id === 'camp-gx700-grx820');
+  assert.ok(!renderModel(context, unrelated).includes('id="other-platform-builds-title"'));
 });
 
 test('Blog stays one header and footer link away in every locale and drafts never appear', () => {

@@ -1,0 +1,89 @@
+{
+  "id": "yoeleo-r11-db",
+  "brand_id": "yoeleo",
+  "name": "R11 Super Light DB",
+  "category": "road-climbing",
+  "handlebar": "drop",
+  "status": "current",
+  "summary": "Lightweight road frame with a press-fit BB86 shell and flat-mount disc brakes.",
+  "frame": {
+    "material": "carbon",
+    "fork_material": "carbon",
+    "claimed_fiber": "Toray T1000",
+    "construction": "Unidirectional carbon layup.",
+    "bottom_bracket": "BB86",
+    "derailleur_hanger": "replaceable",
+    "claimed_frame_weight_g": 980,
+    "claimed_frame_weight_basis": "Arctic Ice paint, 49 cm, ±50 g.",
+    "claimed_raw_frame_weight_g": 890,
+    "claimed_raw_frame_weight_basis": "Raw frame, 49 cm, ±50 g.",
+    "geometry": {
+      "basis": "YOELEO frameset geometry chart",
+      "source_id": "yoeleo-r11-f-store-2026-12-01",
+      "units": {
+        "length": "mm",
+        "angle": "degrees"
+      },
+      "sizes": [
+        {
+          "size": "49",
+          "seat_tube_mm": 455,
+          "top_tube_mm": 520,
+          "reach_mm": 372,
+          "stack_mm": 514,
+          "head_tube_mm": 110,
+          "wheelbase_mm": 965
+        },
+        {
+          "size": "52",
+          "seat_tube_mm": 475,
+          "top_tube_mm": 535,
+          "reach_mm": 384,
+          "stack_mm": 523.5,
+          "head_tube_mm": 120,
+          "wheelbase_mm": 975
+        },
+        {
+          "size": "54",
+          "seat_tube_mm": 495,
+          "top_tube_mm": 545,
+          "reach_mm": 385,
+          "stack_mm": 541,
+          "head_tube_mm": 136,
+          "wheelbase_mm": 975
+        },
+        {
+          "size": "56",
+          "seat_tube_mm": 515,
+          "top_tube_mm": 560,
+          "reach_mm": 394.5,
+          "stack_mm": 557,
+          "head_tube_mm": 155,
+          "wheelbase_mm": 990
+        },
+        {
+          "size": "59",
+          "seat_tube_mm": 535,
+          "top_tube_mm": 575,
+          "reach_mm": 398,
+          "stack_mm": 582,
+          "head_tube_mm": 175,
+          "wheelbase_mm": 995
+        }
+      ]
+    }
+  },
+  "tire_clearance": {
+    "wheel_size": "700c",
+    "published_max_mm": 32,
+    "eligibility": "pass",
+    "evidence": "official",
+    "note": "YOELEO specifies 700×32C compatibility for this disc frameset."
+  },
+  "china_availability": "direct-brand",
+  "source_ids": [
+    "yoeleo-r11-f-store-2026-12-01",
+    "yoeleo-r11-105-11-store-2026-12-01"
+  ],
+  "last_reviewed": "2026-12-01"
+}
