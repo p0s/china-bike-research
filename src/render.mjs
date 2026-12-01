@@ -491,8 +491,8 @@ function clearanceFieldReportNote(product) {
 function publishedTireClearance(product) {
   const recorded = Boolean(product.platform.tire_clearance);
   return {
-    value: recorded ? clearanceLabel(product.platform) : '—',
-    sortValue: maxClearance(product.platform) ?? 0,
+    value: recorded ? clearanceLabel(product.platform, product.variant.drivetrain?.layout) : '—',
+    sortValue: maxClearance(product.platform, product.variant.drivetrain?.layout) ?? 0,
     details: recorded ? clearanceTooltipLines(product) : [],
     fieldReport: clearanceFieldReports(product).map((report) => report.short).join(' · ')
   };
@@ -824,6 +824,7 @@ function publishedSearchText(ctx, product) {
     brand.name_zh,
     ...(brand.aliases ?? []),
     variant.name,
+    ...ctx.data.variants.filter((build) => build.catalog_reference_id === variant.id).map((build) => build.name),
     platform.name,
     platform.name_zh,
     ...aliases,
@@ -853,7 +854,7 @@ function productRow(ctx, product, summary = comparisonSummary(ctx, product)) {
     ? catalogCell('drivetrain', 'Drivetrain', { main: 'frame only' }, { muted: true })
     : catalogCell('drivetrain', 'Drivetrain', { main: drivetrainLabel(ctx, product), sub: drivetrainSubline(ctx, product) });
   return `<div class="catalog-row" role="row" data-product-row data-stage="published" data-id="${escapeAttr(variant.id)}" data-brand="${escapeAttr(brand.id)}" data-type="${escapeAttr(variant.kind)}" data-family="${escapeAttr(membershipFamilies(productCategories(product)).join('|'))}" data-category="${escapeAttr(productCategories(product).join('|'))}" data-handlebar="${escapeAttr(platform.handlebar)}" data-price-sort="${price.sort}" data-price-filter="${price.filter}" data-capability-sort="${metric.sortValue}" data-capability-kind="${escapeAttr(metric.kind)}"${tireClearanceData} data-name="${escapeAttr(`${brand.name} ${variant.name}`.toLowerCase())}"${framesetData}>
-    <div class="compare-toggle" role="cell"><label><input type="checkbox" data-compare-id="${escapeAttr(variant.id)}"><span aria-hidden="true"></span><span class="sr-only">Select ${escapeHtml(brand.name)} ${escapeHtml(variant.name)} for comparison</span></label></div>
+    <div class="compare-toggle" role="cell"><label><input type="checkbox" data-compare-id="${escapeAttr(variant.id)}"><span class="sr-only">Select ${escapeHtml(brand.name)} ${escapeHtml(variant.name)} for comparison</span></label></div>
     <div class="catalog-product" role="rowheader">
       ${productImage(ctx, product, { href: url(ctx.base, `/models/${variant.id}/`) })}
       <span class="product-copy">
@@ -1048,7 +1049,7 @@ function candidateRow(ctx, entry, summary = candidateComparisonSummary(ctx, entr
     ? catalogCell('drivetrain', 'Drivetrain', { main: 'frame only' }, { muted: true })
     : catalogCell('drivetrain', 'Drivetrain', { main: facts.drivetrain ?? '—' }, { clamp: true });
   return `<div class="catalog-row is-candidate" role="row" data-product-row data-stage="candidate" data-default-visible="${entry.defaultVisible}" data-id="${escapeAttr(entry.id)}" data-brand="${escapeAttr(brand?.id ?? '')}" data-type="${escapeAttr(entry.kind)}" data-family="${escapeAttr(membershipFamilies(entry.categories).join('|'))}" data-category="${escapeAttr(entry.categories.join('|'))}" data-handlebar="" data-price-sort="${price.sort}" data-price-filter="${price.filter}"${framePriceData} data-capability-sort="${metric.sortValue}" data-capability-kind="${escapeAttr(metric.kind)}"${tireClearanceData} data-name="${escapeAttr(candidate.name.toLowerCase())}"${entry.defaultVisible ? '' : ' hidden'}>
-    <div class="compare-toggle" role="cell"><label><input type="checkbox" data-compare-id="${escapeAttr(entry.id)}" aria-label="Select ${escapeAttr(candidate.name)} for comparison"><span aria-hidden="true"></span></label></div>
+    <div class="compare-toggle" role="cell"><label><input type="checkbox" data-compare-id="${escapeAttr(entry.id)}" aria-label="Select ${escapeAttr(candidate.name)} for comparison"></label></div>
     <div class="catalog-product" role="rowheader">
       ${candidateImage(ctx, entry)}
       <span class="product-copy">
@@ -1111,7 +1112,7 @@ function comparisonSummary(ctx, product) {
     categoryMetricDetails: metric.details.join(' '),
     ...(tireClearance.value !== '—' ? { tireClearance: tireClearance.value } : {}),
     tireClearanceMaxMm: tireClearance.sortValue || null,
-    ...(product.platform.tire_clearance?.drivetrain_limits_mm ? { tireClearanceByDrivetrain: product.platform.tire_clearance.drivetrain_limits_mm } : {}),
+    ...(!product.variant.drivetrain?.layout && product.platform.tire_clearance?.drivetrain_limits_mm ? { tireClearanceByDrivetrain: product.platform.tire_clearance.drivetrain_limits_mm } : {}),
     ...(product.platform.tire_clearance?.published_front_max_mm && product.platform.tire_clearance?.published_rear_max_mm ? { tireClearanceByWheel: { front: product.platform.tire_clearance.published_front_max_mm, rear: product.platform.tire_clearance.published_rear_max_mm } } : {}),
     tireLayoutUnsupported: unsupportedTireLayouts(product.platform.frame.drivetrain_compatibility),
     weightBasis: weightBasisDescription(product),
@@ -1539,6 +1540,7 @@ function galleryLabelStyle(ctx) {
 }
 
 export function renderHome(ctx) {
+  ctx = { ...ctx, products: ctx.products.filter(({ variant }) => !variant.catalog_reference_id) };
   const candidates = ctx.catalogCandidates ?? joinCatalogCandidates(ctx.data);
   const defaultCandidateCount = candidates.filter((entry) => entry.defaultVisible).length;
   const hiddenCandidateCount = candidates.length - defaultCandidateCount;
@@ -1628,9 +1630,29 @@ export function renderHome(ctx) {
 
 export function catalogSummaries(ctx) {
   return [
-    ...ctx.products.map((product) => ({ ...comparisonSummary(ctx, product), search: publishedSearchText(ctx, product) })),
+    ...ctx.products.filter(({ variant }) => !variant.catalog_reference_id).map((product) => ({ ...comparisonSummary(ctx, product), search: publishedSearchText(ctx, product) })),
     ...(ctx.catalogCandidates ?? joinCatalogCandidates(ctx.data)).map((entry) => ({ ...candidateComparisonSummary(ctx, entry), search: candidateSearchText(entry) }))
   ];
+}
+
+function otherPlatformBuilds(ctx, platformId, currentId) {
+  if (!platformId) return '';
+  const published = (ctx.products ?? []).filter(({ platform }) => platform.id === platformId);
+  const profiles = (ctx.catalogCandidates ?? []).filter(({ candidate }) => candidate.list_related_builds && candidate.model_id === platformId);
+  if (!profiles.length && !published.some(({ variant }) => variant.catalog_reference_id)) return '';
+  const builds = [
+    ...published.map(({ variant, latestPrice }) => ({ id: variant.id, name: variant.name, price: latestPrice, grams: variant.claimed_complete_weight_g })),
+    ...profiles.map(({ candidate, price }) => ({ id: candidate.id, name: candidate.name, price, grams: candidate.facts?.complete_weight_g }))
+  ];
+  const alternatives = builds.filter(({ id }) => id !== currentId);
+  if (!alternatives.length) return '';
+  const links = alternatives.map(({ id, name, price, grams }) => {
+    const amount = price?.original_currency && Number.isFinite(price.original_amount)
+      ? new Intl.NumberFormat(ctx.locale ?? 'en', { style: 'currency', currency: price.original_currency, currencyDisplay: 'code', maximumFractionDigits: 2 }).format(price.original_amount)
+      : price ? exactPriceLabel(price) : '';
+    return `<li><a href="${url(ctx.base, `/models/${id}/`)}">${escapeHtml(name)}</a>${amount ? ` · ${escapeHtml(amount)}` : ''}${grams ? ` · ${grams / 1000} kg` : ''}</li>`;
+  });
+  return `<section class="detail-section" aria-labelledby="other-platform-builds-title"><h2 id="other-platform-builds-title">Other documented builds</h2><ul>${links.join('')}</ul></section>`;
 }
 
 export function renderModel(ctx, product) {
@@ -1687,7 +1709,7 @@ export function renderModel(ctx, product) {
     ${verifyItems.length ? `<section class="buying-checks" id="buying-checks" aria-labelledby="buying-checks-title"><h2 id="buying-checks-title">Buying checks</h2><ul>${verifyItems.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul></section>` : ''}
     <section class="detail-section specification-snapshot" aria-labelledby="specification-snapshot-title"><h2 id="specification-snapshot-title">Specifications</h2><dl class="detail-list">${specificationRows.filter(([label]) => label !== 'Purchase route').map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join('')}<div><dt>Frame material</dt><dd>${escapeHtml(frameMaterialLabel(product))}</dd></div>${platform.frame.construction ? `<div><dt>Frame construction</dt><dd>${escapeHtml(platform.frame.construction)}</dd></div>` : ''}<div><dt>Stiffness evidence</dt><dd>${escapeHtml(platform.frame.stiffness_evidence ?? 'Not recorded')}</dd></div><div><dt>Cable routing</dt><dd>${escapeHtml(sentenceLabel(platform.frame.cable_routing ?? 'Not recorded'))}</dd></div>${metric.kind === 'discipline' ? '' : `<div><dt>${escapeHtml(metric.label)}</dt><dd>${escapeHtml(metric.value)}</dd></div>`}${metric.details.length ? `<div><dt>Category evidence</dt><dd>${escapeHtml(metric.details.join(' '))}</dd></div>` : ''}<div><dt>Internal frame storage</dt><dd>${storageLabel(platform.internal_storage) ?? 'Not recorded'}</dd></div><div><dt>Mounts</dt><dd>${escapeHtml(platform.mounts?.join(', ') || 'None recorded')}</dd></div></dl></section>
     <section class="model-prices" id="price-records" aria-labelledby="price-records-title"><h2 id="price-records-title">Price history</h2>${priceHistoryTable(prices.map((price) => ({ date: price.observed_at, amount: exactPriceLabel(price), type: [sentenceLabel(price.price_type), priceStatusLabel(price.status)].filter(Boolean), conditions: price.conditions })))}${purchaseRoute ? `<p class="purchase-route" id="model-purchase-route"><strong>Purchase route</strong> ${escapeHtml(purchaseRoute)}</p>` : ''}</section>
-    ${evidencePoints}
+    ${otherPlatformBuilds(ctx, platform.id, variant.id)}${evidencePoints}
     ${structuredGeometry(platform.frame.geometry, product.sources)}${platform.frame.geometry?.sizes?.length ? `<p class="model-geometry-link"><a href="${url(ctx.base,'/geometry/')}?a=${escapeAttr(platform.id)}">Compare this geometry ↗</a></p>` : ''}<section class="model-reading" aria-labelledby="buying-context-title"><h2 id="buying-context-title">Ride and buying context</h2><p>${escapeHtml(sentenceList(variant.editorial.strengths, ctx.locale))}</p></section>
     ${relatedArticleLinks(ctx, variant.id)}
     ${brandStory(brand)}
@@ -1870,7 +1892,7 @@ export function renderCandidateModel(ctx, entry) {
     <section class="model-reading" aria-labelledby="candidate-buying-context-title"><h2 id="candidate-buying-context-title">Buying context</h2>${ctx.locale === 'de' ? `<p>${escapeHtml(candidateGermanBuyingContext(entry))}</p>${missing.length ? `<details class="original-research"><summary>Offene Fragen im Original (Englisch)</summary><p lang="en" data-original-language>${escapeHtml(missing.join('; '))}</p></details>` : ''}` : ctx.locale === 'zh-Hans' ? `<p>${escapeHtml(candidateChineseBuyingContext(entry))}</p>${missing.length ? `<details class="original-research"><summary>待核实事项原文（英文）</summary><p lang="en" data-original-language>${escapeHtml(missing.map((item) => String(item).trim().replace(/[.;]+$/, '')).join('; '))}</p></details>` : ''}` : `<p>${missing.length ? escapeHtml(`Before buying, verify ${missing.map((item) => String(item).trim().replace(/[.;]+$/, '')).join('; ')}.`) : 'No additional evidence gaps are documented.'}</p>`}</section>
     ${pageCopy ? `<section class="model-reading model-buyer-checks" aria-labelledby="model-buyer-checks-title"><h2 id="model-buyer-checks-title">${ctx.locale === 'zh-Hans' ? '购买前核对' : ctx.locale === 'de' ? 'Vor dem Kauf' : 'Buyer checks'}</h2><p>${escapeHtml(pageCopy.buyer_checks)}</p><p><a href="${url(ctx.base, pageCopy.guide_path)}">${escapeHtml(pageCopy.guide_text)}</a></p></section>` : ''}
     <section class="detail-section" aria-labelledby="candidate-specifications-title"><h2 id="candidate-specifications-title">Specifications and evidence</h2><dl class="detail-list"><div><dt>Product type</dt><dd>${escapeHtml(type)}</dd></div><div><dt>Category</dt><dd>${escapeHtml(category)}</dd></div><div><dt>Evidence maturity</dt><dd>${escapeHtml(maturity)}</dd></div><div><dt>Price basis</dt><dd>${escapeHtml(priceState || 'Not recorded')}</dd></div>${facts.filter(fact => !isGeometryTableFact(fact)).map(([label, value]) => `<div><dt>${escapeHtml(label.replaceAll('_', ' '))}</dt><dd>${escapeHtml(value)}${label === 'Drivetrain' ? electronicGroupsetReference(ctx, value) : ''}</dd></div>`).join('')}${candidate.manufacturing ? `<div><dt>Manufacturing note</dt><dd>${escapeHtml(candidatePublicText(candidate.manufacturing))}</dd></div>` : ''}</dl>${sourceNote ? `<p>${escapeHtml(sourceNote)}</p>` : ''}</section>
-    ${candidateAlternativeBuilds(entry)}
+    ${candidateAlternativeBuilds(entry)}${otherPlatformBuilds(ctx, entry.candidate.model_id, entry.candidate.id)}
     <section class="model-prices" id="price-records" aria-labelledby="price-records-title"><h2 id="price-records-title">Price history</h2>${entry.price || candidate.prior_price_observations?.length ? priceHistoryTable([
       ...(entry.price ? [{ date: entry.price.observed_at, amount: formatPrice(entry.price), type: [candidatePriceRecordLabel(entry)], conditions: [entry.price.original_currency ? `${entry.price.original_amount} ${entry.price.original_currency} · ${entry.price.conversion_rate_cny_per_original_unit} CNY/${entry.price.original_currency} · ${entry.price.conversion_rate_date}` : '', entry.price.price_basis, entry.price.conditions].filter(Boolean).join(' · ') }] : []),
       ...(candidate.prior_price_observations ?? []).map((prior) => ({ date: prior.observed_at, amount: formatPrice(prior), type: ['Historical reference', prior.price_type === 'official-conflict' ? 'Official price conflict' : ''].filter(Boolean), conditions: prior.price_basis ?? '' }))
@@ -2135,8 +2157,8 @@ function builderBases(ctx) {
         : builderFrameWeightBasis(product, weight.grams),
       bottomBracket: bottomBracket(product),
       bottomBracketKey: builderBottomBracketKey(bottomBracket(product)),
-      tireClearanceMm: maxClearance(product.platform) ?? null,
-      tireClearanceLabel: clearanceLabel(product.platform),
+      tireClearanceMm: maxClearance(product.platform, product.variant.drivetrain?.layout) ?? null,
+      tireClearanceLabel: clearanceLabel(product.platform, product.variant.drivetrain?.layout),
       tireClearanceByDrivetrain: product.platform.tire_clearance?.drivetrain_limits_mm ?? null,
       tireClearanceNote: [product.platform.tire_clearance?.note ?? '', clearanceSetupHint(product.platform), ...clearanceFieldReports(product).map(fieldReportLine)].filter(Boolean).map((line) => translate(line, ctx.locale)).join(' '),
       tireClearanceStatus: product.platform.tire_clearance?.limits_status ?? '',

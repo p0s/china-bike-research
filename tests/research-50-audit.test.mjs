@@ -26,7 +26,23 @@ test('the 50-approach audit retains new live gaps until the campaign is extended
   assert.equal(report.counts.fields, campaign.field_count);
   assert.equal(report.counts.complete + report.counts.incomplete, campaign.field_count);
   const newTargets = ['airwolf-yf-r003', 'camp-gx600-pes', 'mondince-fm316', 'seka-exaero-road', 'seraph-tt-x68-new-udh', 'twitter-gravel-v3', 'twitter-v3-rs-sensah', 'twitter-v3-wheeltop-eds', 'velobuild-cx-002-2023', 'xlab-rs9', 'lightcarbon-lcg071s-pro-frameset', 'girder-arrow-2025-105-di2', 'girder-arrow-pf-105-di2', 'girder-dash-pro-2025-dura-ace-di2', 'girder-dash-2025-ultegra-di2', 'girder-bison-pro-2025-105-di2', 'girder-bison-2025-105', 'girder-fame-pro-2025-dura-ace-di2', 'girder-fame-2025-ultegra-di2', 'girder-corsa-2025-105', 'girder-titanium-road-2025-105-di2', 'girder-titanium-road-2025-apex-1x12', 'girder-titanium-mtb-2025-xt-1x12', 'girder-titanium-gravel-2025-apex-axs', 'girder-aero-team-dura-ace-di2', 'girder-tsar-ultegra-di2', 'girder-dash-pf-ultegra-di2', 'girder-fame-pf-ultegra-r8020', 'girder-bison-pf-ultegra-r8020', 'girder-corsa-pf-105-alloy', 'girder-glare-ultegra-r8000-rim', 'girder-jaunt-apex-axs', 'girder-fame-105-di2-2023-reference', 'girder-dash-105-di2-2023-reference', 'girder-bison-r7020-2023-reference', 'girder-tsar-105-di2-2023-reference', 'girder-dash-frameset-unresolved-generation', 'kung-mach-frameset', 'kung-mach-complete', 'kung-mach-x-ultegra-di2', 'java-auriga-2027', 'java-siluro6-top-r7120', 'java-volata-r7120', 'pardus-gomera-evo-dura-ace-di2', 'pardus-robin-evo-force-axs', 'pardus-spark-al', 'pardus-spark-evo-gen4-frameset', 'pardus-spark-evo-gen4-ultegra-di2', 'pardus-super-al', 'quick-pro-tr-one-dura-ace-di2', 'seka-exceed-105-di2-dealer-build', 'sunpeed-charon-2026', 'sunpeed-galaxy-2026-r7120', 'sunpeed-mars-a-pro-2026', 'sunpeed-space', 'tavelo-arow-disc-frameset', 'tavelo-arow-sl-frameset', 'xlab-rs8', 'xlab-rs7', 'xlab-rs5', 'xlab-rt9', 'xlab-rt8', 'xlab-dawnbreaker'];
-  const expectedTargets = newTargets;
+  // The December YOELEO expansion retains unresolved fields on four platforms and 36 builds.
+  const expectedTargets = [...newTargets,
+    'yoeleo-altera-g21-apex-xplr-axs', 'yoeleo-altera-g21-force-xplr-axs-e1', 'yoeleo-altera-g21-grx717-di2',
+    'yoeleo-altera-g21-grx820-1x12', 'yoeleo-altera-g21-grx820-2x12', 'yoeleo-altera-g21-grx827-di2',
+    'yoeleo-altera-g21-ltwoo-egr', 'yoeleo-altera-g21-rival-xplr-axs-e1', 'yoeleo-g21-db',
+    'yoeleo-g21-db-frameset', 'yoeleo-g21-db-grx600', 'yoeleo-g21-db-grx810',
+    'yoeleo-r11-db', 'yoeleo-r11-db-105-di2', 'yoeleo-r11-db-105-r7000',
+    'yoeleo-r11-db-105-r7100', 'yoeleo-r11-db-force-axs-e1', 'yoeleo-r11-db-frameset',
+    'yoeleo-r11-db-ltwoo-er9', 'yoeleo-r11-db-rival-axs-e1', 'yoeleo-r11-db-ultegra-di2',
+    'yoeleo-r11-db-ultegra-r8000', 'yoeleo-r11-vb-105-r7000', 'yoeleo-r11-vb-frameset',
+    'yoeleo-r12-db', 'yoeleo-r12-db-105-di2', 'yoeleo-r12-db-105-r7100',
+    'yoeleo-r12-db-force-axs-e1', 'yoeleo-r12-db-frameset', 'yoeleo-r12-db-ltwoo-er9',
+    'yoeleo-r12-db-rival-axs-e1', 'yoeleo-r12-db-ultegra-di2', 'yoeleo-r12-db-ultegra-di2-r8070',
+    'yoeleo-r12-db-ultegra-r8000', 'yoeleo-r21-db-frameset', 'yoeleo-r9-db-frameset',
+    'yoeleo-t21-db', 'yoeleo-t21-db-105-di2', 'yoeleo-zen-rs-sl-frameset',
+    'yoeleo-zen-rs-standard-frameset'
+  ];
   // S-PRO now retains platform-only photo scope, leaving exact-package photo identity unresolved.
   // The fresh GX600 official list price does not establish selected-SKU stock.
   // Official-only Girder candidates (two Arrow generations, eleven 2025 builds and eight ROAD-section builds) still lack an observed price and a published clearance; the five XHS-documented historical and frameset references lack clearance and current prices.
@@ -34,7 +50,7 @@ test('the 50-approach audit retains new live gaps until the campaign is extended
   // The 2026-10-24 Taobao/Tmall sweep adds nineteen listing-priced candidates whose weight, clearance and other fields remain open.
   // Official SEKA pages resolve the Spear RDC frameset and Standard build's clearance, frame and stiffness fields (2026-10-25).
   // The 2026-10-27 X-LAB batch adds six official-source candidates whose observed price, stiffness and (for RS8, RT8 and DAWNBREAKER) clearance remain open.
-  assert.equal(report.counts.uncovered_current_fields, 146);
+  assert.equal(report.counts.uncovered_current_fields, 283);
   assert.ok(report.uncovered_current_fields.some((field) => field.key === 'variant:camp-gx600-pes:purchase-route'));
   assert.deepEqual([...new Set(report.uncovered_current_fields.map((field) => field.target.record_id))].sort(), expectedTargets.sort());
   assert.ok(!report.uncovered_current_fields.some((field) => field.target.record_id === 'sava-gelaro' && field.field === 'bottom-bracket'));

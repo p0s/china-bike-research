@@ -1,0 +1,47 @@
+{
+  "id": "yoeleo-r9-db-frameset",
+  "name": "YOELEO R9 DB Aero frameset",
+  "model_id": "yoeleo-r9-db-frameset",
+  "model_identity": "identified",
+  "category": "road-aero",
+  "type": "frameset",
+  "why_interesting": "The regional R9 uses a BB86 shell, flat-mount disc brakes and a UD T800 frame. The package includes the fork, seatpost, integrated bar, spacers and computer mount.",
+  "status": "regional-listing-unconfirmed",
+  "research_priority": "medium",
+  "missing": [
+    "Current stock by size and an orderable mainland route",
+    "Weighed frameset package"
+  ],
+  "facts": {
+    "frame_material": "Toray T800 UD carbon",
+    "bottom_bracket": "BB86",
+    "brakes": "Flat-mount disc, 140 or 160 mm rotors",
+    "frame_weight_g": 1170,
+    "frame_weight_basis": "54 cm frame, ±30 g. Fork separately listed at 390 ±15 g.",
+    "tires": "700×28C wheel/tire specification; maximum not given."
+  },
+  "comparison_eligibility": {
+    "builder_base": false,
+    "note": "Current stock by size and an orderable mainland route.",
+    "reviewed_at": "2026-12-01"
+  },
+  "purchase_route": "YOELEO Indonesia lists this configuration. Local stock and direct delivery to mainland China require seller confirmation.",
+  "source_url": "https://www.yoeleo-indonesia.com/product--r9-disc-brake-aero-road-frameset-696",
+  "source_ids": [
+    "yoeleo-r9-store-2026-12-01",
+    "ecb-reference-rates-2026-11-30"
+  ],
+  "source_note": "The regional R9 uses a BB86 shell, flat-mount disc brakes and a UD T800 frame. The package includes the fork, seatpost, integrated bar, spacers and computer mount.",
+  "last_reviewed": "2026-12-01",
+  "official_price": {
+    "currency": "CNY",
+    "observed_at": "2026-12-01",
+    "price_type": "regional-listing-reference-conversion",
+    "price_basis": "YOELEO Indonesia advertised price. Local stock and a mainland purchase route are unconfirmed.",
+    "amount_cny": 7143,
+    "original_amount": 19750000,
+    "original_currency": "IDR",
+    "conversion_rate_cny_per_original_unit": 0.00036165928513505084,
+    "conversion_rate_date": "2026-11-30"
+  }
+}

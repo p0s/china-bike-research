@@ -1,0 +1,48 @@
+{
+  "id": "yoeleo-r21-db-frameset",
+  "name": "YOELEO R21 Disc frameset",
+  "model_id": "yoeleo-r21-db-frameset",
+  "model_identity": "identified",
+  "category": "road",
+  "type": "frameset",
+  "why_interesting": "The R21 has a BB386 shell, internal cable routing and 28 mm maximum tire width. The Indonesian store lists a six-size geometry chart.",
+  "status": "regional-listing-unconfirmed",
+  "research_priority": "medium",
+  "missing": [
+    "Current stock by size and an orderable mainland route",
+    "Weighed frameset package"
+  ],
+  "facts": {
+    "frame_construction": "UD carbon weave",
+    "bottom_bracket": "BB386",
+    "tire_clearance_mm": 28,
+    "tire_clearance_basis": "Regional product specification, maximum tire width.",
+    "frame_weight_g": 1050,
+    "frame_weight_basis": "54 cm frame. The fork is separately listed at 450 g and the seatpost at 210 g.",
+    "brakes": "Flat-mount disc"
+  },
+  "comparison_eligibility": {
+    "builder_base": false,
+    "note": "Current stock by size and an orderable mainland route.",
+    "reviewed_at": "2026-12-01"
+  },
+  "purchase_route": "YOELEO Indonesia lists this configuration. Local stock and direct delivery to mainland China require seller confirmation.",
+  "source_url": "https://www.yoeleo-indonesia.com/product-r21-disc-brake-bike-frameset-681",
+  "source_ids": [
+    "yoeleo-r21-store-2026-12-01",
+    "ecb-reference-rates-2026-11-30"
+  ],
+  "source_note": "The R21 has a BB386 shell, internal cable routing and 28 mm maximum tire width. The Indonesian store lists a six-size geometry chart.",
+  "last_reviewed": "2026-12-01",
+  "official_price": {
+    "currency": "CNY",
+    "observed_at": "2026-12-01",
+    "price_type": "regional-listing-reference-conversion",
+    "price_basis": "YOELEO Indonesia advertised price. Local stock and a mainland purchase route are unconfirmed.",
+    "amount_cny": 7143,
+    "original_amount": 19750000,
+    "original_currency": "IDR",
+    "conversion_rate_cny_per_original_unit": 0.00036165928513505084,
+    "conversion_rate_date": "2026-11-30"
+  }
+}

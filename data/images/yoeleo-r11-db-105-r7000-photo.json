@@ -1,0 +1,63 @@
+{
+  "id": "yoeleo-r11-db-105-r7000-photo",
+  "platform_id": "yoeleo-r11-db",
+  "variant_ids": [
+    "yoeleo-r11-db-105-r7000"
+  ],
+  "role": "primary",
+  "subject_accuracy": "exact-platform",
+  "media_type": "official-product-photo",
+  "hosting": {
+    "mode": "local",
+    "local_path": "/assets/images/sourced/official/yoeleo-r11-db-105-r7000-photo/a18e8fe92448b474-detail-w1200.avif",
+    "variants": [
+      {
+        "purpose": "card",
+        "url": "/assets/images/sourced/official/yoeleo-r11-db-105-r7000-photo/92fdb811bea9dd0d-card-w480.avif",
+        "width": 480,
+        "height": 480,
+        "bytes": 13054,
+        "sha256": "92fdb811bea9dd0d1a81bf16a13fa70b98d0615abf1672da71a78717531714de",
+        "format": "image/avif",
+        "quality": 60
+      },
+      {
+        "purpose": "detail",
+        "url": "/assets/images/sourced/official/yoeleo-r11-db-105-r7000-photo/a18e8fe92448b474-detail-w1200.avif",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 48268,
+        "sha256": "a18e8fe92448b474f0669085f9383cc40b11c61b36a2f48e76898b9fb399ac86",
+        "format": "image/avif",
+        "quality": 60
+      }
+    ]
+  },
+  "source_id": "yoeleo-r11-105-11-store-2026-12-01",
+  "rights": {
+    "status": "source-attributed-rehost",
+    "copyright_holder": "YOELEO",
+    "usage_note": "Two optimized sizes of one product photograph for editorial identification. Copyright remains with its owner."
+  },
+  "credit": "Product image © YOELEO",
+  "alt": "Red R11 disc road bicycle from the global STD build listing",
+  "reviewed_at": "2026-12-01",
+  "source_media_page_url": "https://www.yoeleobike.com/products/carbon-disc-brake-road-bike-r11",
+  "source_media_url": "https://www.yoeleobike.com/cdn/shop/files/R11_39d1c906-d2eb-4e8d-853a-0d046188b2c6.png?v=1682411817",
+  "source_media_sha256": "1b0a6bcad443aeeb535ffbc5e5941da92e9c1d4fd2acf7660a05e6a5aead384f",
+  "editorial_quotation": {
+    "purpose": "editorial-identification-and-commentary",
+    "scope": "one-compressed-product-photo",
+    "source_link_required": true,
+    "no_license_asserted": true,
+    "removal_route": "https://github.com/p0s/china-bike-research/issues"
+  },
+  "privacy_review": {
+    "reviewed_at": "2026-12-01",
+    "embedded_metadata": "stripped",
+    "faces": "none-visible",
+    "vehicle_registration": "none-visible",
+    "account_identifiers": "none-visible",
+    "location_identifiers": "none-visible"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "yoeleo-r11-db-frameset-photo",
+  "platform_id": "yoeleo-r11-db",
+  "variant_ids": [
+    "yoeleo-r11-db-frameset"
+  ],
+  "role": "primary",
+  "subject_accuracy": "exact-variant",
+  "media_type": "official-product-photo",
+  "hosting": {
+    "mode": "local",
+    "local_path": "/assets/images/sourced/official/yoeleo-r11-db-frameset-photo/7f4231cb71689693-detail-w800.avif",
+    "variants": [
+      {
+        "purpose": "card",
+        "url": "/assets/images/sourced/official/yoeleo-r11-db-frameset-photo/17a80f11110ff404-card-w480.avif",
+        "width": 480,
+        "height": 480,
+        "bytes": 8527,
+        "sha256": "17a80f11110ff404c31934316558eb025cee93151a75031730559681271658cf",
+        "format": "image/avif",
+        "quality": 60
+      },
+      {
+        "purpose": "detail",
+        "url": "/assets/images/sourced/official/yoeleo-r11-db-frameset-photo/7f4231cb71689693-detail-w800.avif",
+        "width": 800,
+        "height": 800,
+        "bytes": 18583,
+        "sha256": "7f4231cb71689693c76b21ce05a3190bf61e7191a60172e3f632388a2c8de56c",
+        "format": "image/avif",
+        "quality": 60
+      }
+    ]
+  },
+  "source_id": "yoeleo-r11-f-store-2026-12-01",
+  "rights": {
+    "status": "source-attributed-rehost",
+    "copyright_holder": "YOELEO",
+    "usage_note": "Two optimized sizes of one product photograph for editorial identification. Copyright remains with its owner."
+  },
+  "credit": "Product image © YOELEO",
+  "alt": "Red R11 disc frameset with black fork and integrated handlebar",
+  "reviewed_at": "2026-12-01",
+  "source_media_page_url": "https://www.yoeleobike.com/products/carbon-disc-brake-road-bike-frame-r11",
+  "source_media_url": "https://www.yoeleobike.com/cdn/shop/files/2023.05.022339.jpg?v=1700642460",
+  "source_media_sha256": "78faee2939a1e7f4a133b92961ee71c68d3f05a65a4783ebaa5e134d71e70239",
+  "editorial_quotation": {
+    "purpose": "editorial-identification-and-commentary",
+    "scope": "one-compressed-product-photo",
+    "source_link_required": true,
+    "no_license_asserted": true,
+    "removal_route": "https://github.com/p0s/china-bike-research/issues"
+  },
+  "privacy_review": {
+    "reviewed_at": "2026-12-01",
+    "embedded_metadata": "stripped",
+    "faces": "none-visible",
+    "vehicle_registration": "none-visible",
+    "account_identifiers": "none-visible",
+    "location_identifiers": "none-visible"
+  }
+}

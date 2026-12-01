@@ -8,7 +8,43 @@
     "total": 317
   },
   "added_after_freeze": [
-    "candidate-java-aluminum-24s"
+    "candidate-java-aluminum-24s",
+    "yoeleo-altera-g21-apex-xplr-axs",
+    "yoeleo-altera-g21-force-xplr-axs-e1",
+    "yoeleo-altera-g21-grx717-di2",
+    "yoeleo-altera-g21-grx820-1x12",
+    "yoeleo-altera-g21-grx820-2x12",
+    "yoeleo-altera-g21-grx827-di2",
+    "yoeleo-altera-g21-ltwoo-egr",
+    "yoeleo-altera-g21-rival-xplr-axs-e1",
+    "yoeleo-g21-db-grx810",
+    "yoeleo-r11-db-105-di2",
+    "yoeleo-r11-db-105-r7000",
+    "yoeleo-r11-db-105-r7100",
+    "yoeleo-r11-db-force-axs-e1",
+    "yoeleo-r11-db-frameset",
+    "yoeleo-r11-db-ltwoo-er9",
+    "yoeleo-r11-db-rival-axs-e1",
+    "yoeleo-r11-db-ultegra-di2",
+    "yoeleo-r11-db-ultegra-r8000",
+    "yoeleo-r12-db-105-di2",
+    "yoeleo-r12-db-105-r7100",
+    "yoeleo-r12-db-force-axs-e1",
+    "yoeleo-r12-db-frameset",
+    "yoeleo-r12-db-ltwoo-er9",
+    "yoeleo-r12-db-rival-axs-e1",
+    "yoeleo-r12-db-ultegra-di2",
+    "yoeleo-r12-db-ultegra-r8000",
+    "yoeleo-t21-db-105-di2",
+    "candidate-yoeleo-g21-db-frameset",
+    "candidate-yoeleo-g21-db-grx600",
+    "candidate-yoeleo-r11-vb-105-r7000",
+    "candidate-yoeleo-r11-vb-frameset",
+    "candidate-yoeleo-r12-db-ultegra-di2-r8070",
+    "candidate-yoeleo-r21-db-frameset",
+    "candidate-yoeleo-r9-db-frameset",
+    "candidate-yoeleo-zen-rs-sl-frameset",
+    "candidate-yoeleo-zen-rs-standard-frameset"
   ],
   "reconciled_at_commit": "623de289bc9dce03eaf64ed5440dff2d738588b8",
   "criteria": "SPEC.md §1, Category memberships (2026-10-27)",
@@ -8117,6 +8153,1016 @@
       "second_review": {
         "status": "concordant",
         "review_status": "reviewed"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-apex-xplr-axs",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 SRAM Apex XPLR AXS 1×12",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-apex-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-force-xplr-axs-e1",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 SRAM Force XPLR AXS E1 1×13",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-force-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-grx717-di2",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 Shimano GRX RX717 Di2 1×12",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-717-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-grx820-1x12",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 Shimano GRX RX820 1×12",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-grx-1-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-grx820-2x12",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 Shimano GRX RX820 2×12",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-grx-2-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-grx827-di2",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 Shimano GRX RX827 Di2 1×12",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-827-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-ltwoo-egr",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 L-TWOO eGR 1×12",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-egr-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-altera-g21-rival-xplr-axs-e1",
+      "stage": "published",
+      "record": "platform:yoeleo-altera-g21",
+      "name": "Yoeleo Altera G21 SRAM Rival XPLR AXS E1 1×13",
+      "memberships": [
+        "adventure-gravel",
+        "gravel-touring"
+      ],
+      "decisions": [
+        {
+          "category": "adventure-gravel",
+          "status": "supported",
+          "basis": "The build uses the existing Altera G21 platform and its documented adventure and touring memberships.",
+          "source_ids": [
+            "yoeleo-altera-rival-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "gravel-touring",
+          "status": "supported",
+          "basis": "Yoeleo lists Cargo Rack Compatible: Yes and Mudguard Compatible: Yes for the G21 frameset.",
+          "source_ids": [
+            "yoeleo-altera-g21-official-recheck-2026-10-27"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-g21-db-grx810",
+      "stage": "published",
+      "record": "platform:yoeleo-g21-db",
+      "name": "Yoeleo G21 DB PRO Shimano GRX RX810 2×11",
+      "memberships": [
+        "gravel"
+      ],
+      "decisions": [
+        {
+          "category": "gravel",
+          "status": "supported",
+          "basis": "The original G21 listing identifies this generation as a gravel bike.",
+          "source_ids": [
+            "yoeleo-old-pro-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-105-di2",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB Shimano 105 Di2 2×12",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-105-di2-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-105-r7000",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB STD Shimano 105 2×11",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-105-11-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-105-r7100",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB Shimano 105 2×12",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-105-12-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-force-axs-e1",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB SRAM Force AXS E1 2×12",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-force-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-frameset",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB frameset",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-f-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-ltwoo-er9",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB L-TWOO eR9 2×12",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-er9-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-rival-axs-e1",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB SRAM Rival AXS E1 2×12",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-rival-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-ultegra-di2",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB Shimano Ultegra Di2 2×12",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-ultegra-di2-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r11-db-ultegra-r8000",
+      "stage": "published",
+      "record": "platform:yoeleo-r11-db",
+      "name": "Yoeleo R11 Super Light DB PRO Shimano Ultegra 2×11",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-ultegra-11-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-105-di2",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB Shimano 105 Di2 2×12",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-105-di2-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-105-r7100",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB STD Shimano 105 2×12",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-105-12-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-force-axs-e1",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB SRAM Force AXS E1 2×12",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-force-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-frameset",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB frameset",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-f-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-ltwoo-er9",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB L-TWOO eR9 2×12",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-er9-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-rival-axs-e1",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB SRAM Rival AXS E1 2×12",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-rival-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-ultegra-di2",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB Shimano Ultegra Di2 2×12",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-ultegra-di2-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-r12-db-ultegra-r8000",
+      "stage": "published",
+      "record": "platform:yoeleo-r12-db",
+      "name": "Yoeleo R12 Aero DB PRO Shimano Ultegra 2×11",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-ultegra-11-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "yoeleo-t21-db-105-di2",
+      "stage": "published",
+      "record": "platform:yoeleo-t21-db",
+      "name": "Yoeleo T21 DB Shimano 105 Di2 2×12",
+      "memberships": [
+        "triathlon"
+      ],
+      "decisions": [
+        {
+          "category": "triathlon",
+          "status": "supported",
+          "basis": "The exact T21 package is sold for time trial and triathlon.",
+          "source_ids": [
+            "yoeleo-t21-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-g21-db-frameset",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-g21-db-frameset",
+      "name": "YOELEO G21 DB frameset",
+      "memberships": [
+        "gravel"
+      ],
+      "decisions": [
+        {
+          "category": "gravel",
+          "status": "supported",
+          "basis": "The original G21 listing identifies this generation as a gravel bike.",
+          "source_ids": [
+            "yoeleo-old-f-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-g21-db-grx600",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-g21-db-grx600",
+      "name": "YOELEO G21 DB STD Shimano GRX RX600 11-speed",
+      "memberships": [
+        "gravel"
+      ],
+      "decisions": [
+        {
+          "category": "gravel",
+          "status": "supported",
+          "basis": "The original G21 listing identifies this generation as a gravel bike.",
+          "source_ids": [
+            "yoeleo-old-std-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-r11-vb-105-r7000",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-r11-vb-105-r7000",
+      "name": "YOELEO R11 VB STD Shimano 105 2×11",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-vb-105-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-r11-vb-frameset",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-r11-vb-frameset",
+      "name": "YOELEO R11 VB Super Light rim-brake frameset",
+      "memberships": [
+        "road-climbing"
+      ],
+      "decisions": [
+        {
+          "category": "road-climbing",
+          "status": "supported",
+          "basis": "YOELEO positions the R11 Super Light as a lightweight climbing road frame.",
+          "source_ids": [
+            "yoeleo-r11-vb-f-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-r12-db-ultegra-di2-r8070",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-r12-db-ultegra-di2-r8070",
+      "name": "YOELEO R12 DB Ultegra Di2 R8070 2×11",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r12-di2-11-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-r21-db-frameset",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-r21-db-frameset",
+      "name": "YOELEO R21 Disc frameset",
+      "memberships": [
+        "road"
+      ],
+      "decisions": [
+        {
+          "category": "road",
+          "status": "supported",
+          "basis": "The R21 source identifies a disc-brake road frame.",
+          "source_ids": [
+            "yoeleo-r21-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-r9-db-frameset",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-r9-db-frameset",
+      "name": "YOELEO R9 DB Aero frameset",
+      "memberships": [
+        "road-aero"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-r9-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-zen-rs-sl-frameset",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-zen-rs-sl-frameset",
+      "name": "YOELEO Zen RS SL frameset",
+      "memberships": [
+        "road-aero",
+        "aero-wide-clearance"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-zen-sl-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "aero-wide-clearance",
+          "status": "supported",
+          "basis": "YOELEO positions the Zen RS as an aero road race frame and specifies a 700×35C maximum for both layups.",
+          "source_ids": [
+            "yoeleo-zen-sl-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
+      }
+    },
+    {
+      "id": "candidate-yoeleo-zen-rs-standard-frameset",
+      "stage": "candidate",
+      "record": "candidate:yoeleo-zen-rs-standard-frameset",
+      "name": "YOELEO Zen RS Standard frameset",
+      "memberships": [
+        "road-aero",
+        "aero-wide-clearance"
+      ],
+      "decisions": [
+        {
+          "category": "road-aero",
+          "status": "supported",
+          "basis": "The seller identifies this frame as an aero road model.",
+          "source_ids": [
+            "yoeleo-zen-standard-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        },
+        {
+          "category": "aero-wide-clearance",
+          "status": "supported",
+          "basis": "YOELEO positions the Zen RS as an aero road race frame and specifies a 700×35C maximum for both layups.",
+          "source_ids": [
+            "yoeleo-zen-standard-store-2026-12-01"
+          ],
+          "reviewed_at": "2026-12-01",
+          "outcome": "confirmed"
+        }
+      ],
+      "second_review": {
+        "status": "not-covered",
+        "review_status": "outside frozen catalog"
       }
     }
   ]

@@ -1,0 +1,50 @@
+{
+  "id": "yoeleo-g21-db-grx600",
+  "name": "YOELEO G21 DB STD Shimano GRX RX600 11-speed",
+  "model_id": "yoeleo-g21-db",
+  "model_identity": "identified",
+  "category": "gravel",
+  "type": "complete-bike",
+  "why_interesting": "The original STD uses RX600 controls, an HG700 11-speed cassette, a SAT C35 STD offset wheelset and 45 mm Kenda tires. The specification names FC-RX600 without its chainring suffix.",
+  "status": "configuration-unconfirmed",
+  "research_priority": "medium",
+  "missing": [
+    "Exact crank configuration and front derailleur, if supplied",
+    "Complete-bike weight with size and equipment"
+  ],
+  "facts": {
+    "drivetrain": "Shimano GRX RX600 controls and FC-RX600 crank, HG700 11-speed cassette. Chainring count unconfirmed.",
+    "frame_material": "Toray T800 carbon",
+    "bottom_bracket": "T47",
+    "tires": "Kenda 700×45C",
+    "wheels": "SAT C35 DB STD Offset CX/Gravel",
+    "frame_weight_g": 1150,
+    "frame_weight_basis": "Arctic Ice painted frame, 49 cm, ±50 g."
+  },
+  "comparison_eligibility": {
+    "builder_base": false,
+    "note": "Exact crank configuration and front derailleur, if supplied.",
+    "reviewed_at": "2026-12-01"
+  },
+  "purchase_route": "YOELEO global list price for the original STD. Confirm the assembled drivetrain and delivered price with the manufacturer.",
+  "source_url": "https://www.yoeleobike.com/products/g21-db-std-gravel-bike",
+  "source_ids": [
+    "yoeleo-old-std-store-2026-12-01",
+    "yoeleo-worldwide-shipping-2026-12-01",
+    "ecb-reference-rates-2026-11-30"
+  ],
+  "source_note": "The original STD uses RX600 controls, an HG700 11-speed cassette, a SAT C35 STD offset wheelset and 45 mm Kenda tires. The specification names FC-RX600 without its chainring suffix.",
+  "last_reviewed": "2026-12-01",
+  "official_price": {
+    "currency": "CNY",
+    "observed_at": "2026-12-01",
+    "price_type": "regional-listing-reference-conversion",
+    "price_basis": "YOELEO global list price for the original STD. Confirm the assembled drivetrain and delivered price with the manufacturer.",
+    "amount_cny": 25279,
+    "original_amount": 3800,
+    "original_currency": "USD",
+    "conversion_rate_cny_per_original_unit": 6.65246924912796,
+    "conversion_rate_date": "2026-11-30"
+  },
+  "list_related_builds": true
+}

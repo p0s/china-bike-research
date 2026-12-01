@@ -1,0 +1,61 @@
+{
+  "id": "yoeleo-zen-rs-standard-frameset",
+  "name": "YOELEO Zen RS Standard frameset",
+  "model_id": "yoeleo-zen-rs",
+  "model_identity": "identified",
+  "category": "road-aero",
+  "type": "frameset",
+  "why_interesting": "The Standard shares Zen RS geometry, 35 mm clearance, a T47-85.5 threaded shell and a UDH with the other layup. YOELEO quotes 950 g for the size-M frame.",
+  "status": "presale-availability-unconfirmed",
+  "research_priority": "medium",
+  "missing": [
+    "Orderable size, final delivered price and dispatch date"
+  ],
+  "facts": {
+    "frame_material": "Carbon",
+    "frame_weight_g": 950,
+    "frame_weight_basis": "Medium, painted, Standard race layup.",
+    "bottom_bracket": "T47-85.5 threaded",
+    "tire_clearance_mm": 35,
+    "tire_clearance_basis": "YOELEO maximum 700×35C.",
+    "sizes": "XXS–XL",
+    "included_package": "Frame, fork, headset, Spina seatpost set, thru-axles and hardware. Linea cockpit optional.",
+    "package_options": "YOELEO Canada, XXS: CAD 2,599 without the cockpit or CAD 2,999 with it. Both selectors showed sold out on 1 December 2026."
+  },
+  "comparison_eligibility": {
+    "builder_base": false,
+    "note": "An orderable size and a confirmed dispatch date.",
+    "reviewed_at": "2026-12-01"
+  },
+  "purchase_route": "Global options were unavailable on 30 November. The Canadian listing is a presale.",
+  "source_url": "https://www.yoeleobike.com/products/zen-rs-aero-light-road-frameset",
+  "source_ids": [
+    "yoeleo-zen-standard-store-2026-12-01",
+    "yoeleo-zen-ca-store-2026-12-01",
+    "ecb-reference-rates-2026-11-30"
+  ],
+  "source_note": "The Standard shares Zen RS geometry, 35 mm clearance, a T47-85.5 threaded shell and a UDH with the other layup. YOELEO quotes 950 g for the size-M frame.",
+  "last_reviewed": "2026-12-01",
+  "official_price": {
+    "currency": "CNY",
+    "observed_at": "2026-12-01",
+    "price_type": "presale-reference-conversion",
+    "price_basis": "Canadian presale reference, XXS with Linea cockpit. Selected package showed sold out. Without the cockpit the same size was CAD 2,599.",
+    "amount_cny": 13973,
+    "original_amount": 2999,
+    "original_currency": "CAD",
+    "conversion_rate_cny_per_original_unit": 4.659380223736659,
+    "conversion_rate_date": "2026-11-30"
+  },
+  "additional_categories": [
+    {
+      "category": "aero-wide-clearance",
+      "basis": "YOELEO positions the Zen RS as an aero road race frame and specifies a 700×35C maximum for both layups.",
+      "source_ids": [
+        "yoeleo-zen-standard-store-2026-12-01"
+      ],
+      "reviewed_at": "2026-12-01"
+    }
+  ],
+  "list_related_builds": true
+}

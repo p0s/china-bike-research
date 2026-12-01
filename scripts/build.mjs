@@ -232,7 +232,7 @@ const rows = products.map(({ brand, platform, variant, latestPrice, allInPrice, 
   return [
   variant.id, brand.name, brand.name_zh ?? '', variant.name, variant.kind, platform.category, platform.handlebar,
   allInPrice.low ?? '', allInPrice.high ?? '', formatAllInPrice({ allInPrice }), allInPrice.estimated ? 'yes' : 'no', variant.kind === 'frameset' ? formatPrice(latestPrice) : '', latestPrice?.observed_at ?? '', latestPrice?.status ?? '',
-  maxClearance(platform) ?? '', clearanceLongLabel(platform), clearance.note ?? '', clearance.evidence ?? '', clearance.eligibility ?? '',
+  maxClearance(platform, variant.drivetrain?.layout) ?? '', clearanceLongLabel(platform), clearance.note ?? '', clearance.evidence ?? '', clearance.eligibility ?? '',
   metric.label, metric.value, metric.details.join(' '),
   variant.bottom_bracket ?? platform.frame.bottom_bracket, platform.frame.derailleur_hanger, booleanCell(platform.internal_storage),
   platform.frame.claimed_frame_weight_g ?? '', variant.claimed_complete_weight_g ?? '',

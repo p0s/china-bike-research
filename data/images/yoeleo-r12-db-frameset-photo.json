@@ -1,0 +1,63 @@
+{
+  "id": "yoeleo-r12-db-frameset-photo",
+  "platform_id": "yoeleo-r12-db",
+  "variant_ids": [
+    "yoeleo-r12-db-frameset"
+  ],
+  "role": "primary",
+  "subject_accuracy": "exact-variant",
+  "media_type": "official-product-photo",
+  "hosting": {
+    "mode": "local",
+    "local_path": "/assets/images/sourced/official/yoeleo-r12-db-frameset-photo/249981b5880d1141-detail-w800.avif",
+    "variants": [
+      {
+        "purpose": "card",
+        "url": "/assets/images/sourced/official/yoeleo-r12-db-frameset-photo/9797c9337cf3c4dd-card-w480.avif",
+        "width": 480,
+        "height": 480,
+        "bytes": 6676,
+        "sha256": "9797c9337cf3c4dd27520bee7373218c0c29f4b6a34e15577c35501c19c2fade",
+        "format": "image/avif",
+        "quality": 60
+      },
+      {
+        "purpose": "detail",
+        "url": "/assets/images/sourced/official/yoeleo-r12-db-frameset-photo/249981b5880d1141-detail-w800.avif",
+        "width": 800,
+        "height": 800,
+        "bytes": 15561,
+        "sha256": "249981b5880d114163609415fb0a099fc2a64f4ba0cde5cb2fa277d9392e26e7",
+        "format": "image/avif",
+        "quality": 60
+      }
+    ]
+  },
+  "source_id": "yoeleo-r12-f-store-2026-12-01",
+  "rights": {
+    "status": "source-attributed-rehost",
+    "copyright_holder": "YOELEO",
+    "usage_note": "Two optimized sizes of one product photograph for editorial identification. Copyright remains with its owner."
+  },
+  "credit": "Product image © YOELEO",
+  "alt": "Dark grey R12 aero disc frameset with integrated handlebar",
+  "reviewed_at": "2026-12-01",
+  "source_media_page_url": "https://www.yoeleobike.com/products/disc-brake-road-bike-frame-r12",
+  "source_media_url": "https://www.yoeleobike.com/cdn/shop/files/DSC00648.jpg?v=1701328554",
+  "source_media_sha256": "2defc4be25bb60f02b9da412e95aa4c358b7a58496fc476c3ccacd7d4e8f37e1",
+  "editorial_quotation": {
+    "purpose": "editorial-identification-and-commentary",
+    "scope": "one-compressed-product-photo",
+    "source_link_required": true,
+    "no_license_asserted": true,
+    "removal_route": "https://github.com/p0s/china-bike-research/issues"
+  },
+  "privacy_review": {
+    "reviewed_at": "2026-12-01",
+    "embedded_metadata": "stripped",
+    "faces": "none-visible",
+    "vehicle_registration": "none-visible",
+    "account_identifiers": "none-visible",
+    "location_identifiers": "none-visible"
+  }
+}
