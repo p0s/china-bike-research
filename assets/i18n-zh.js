@@ -1943,3 +1943,10 @@ Object.assign(zh, {
   "To report an error or request a correction, credit change or removal, open an issue on": "如需报告错误，或请求更正、修改署名或移除内容，请在",
   "If these terms change, this page shows the new effective date.": "条款如有变更，本页会显示新的生效日期。"
 });
+
+Object.assign(zh, {
+  "The 2023 T47 generation of the G21 comes in Arctic Ice and Desert Brown. The PRO uses 11-speed GRX and offset C35 wheels.": "2023 年推出的 T47 版 G21 提供 Arctic Ice 和 Desert Brown 两种涂装。PRO 版配备 11 速 GRX 和偏置 C35 轮组。",
+  "The reviewer used 45 mm Kenda tires and reported room for 53 mm. YOELEO mentioned 53 mm in a 2022 Xiaohongshu post about the earlier G21. The maximum for this T47 generation still needs confirmation.": "评测者使用了 45 毫米建大外胎，并称有空间容纳 53 毫米外胎。优利奥 2022 年的小红书帖也提到 53 毫米，指的是更早一代 G21。这款 T47 版的最大胎宽仍待确认。",
+  "In July 2022, YOELEO described its G21 Monster Gravel as fitting up to four bottle cages and 53 mm tires front and rear. The post gives no rim, drivetrain or measurement basis and predates the T47 generation and the Altera. Its claims apply only to the 2022 model shown.": "优利奥在 2022 年 7 月称，G21 Monster Gravel 最多可装四个水壶架，前后都可装 53 毫米外胎。帖子未注明轮圈、传动配置或测量方法，发布时 T47 版和 Altera 尚未推出。这些说法仅适用于帖中展示的 2022 年车型。",
+  "In this sponsored interview, YOELEO’s general manager dates the first G21 to 2021 and the switch from press-fit 386 EVO to a threaded T47 shell to 2023. The article dates the Altera revision to 2025. The T47 G21 DB sold alongside the Altera is the middle generation.": "在这篇赞助采访中，优利奥总经理表示，第一代 G21 于 2021 年推出，2023 年由 386 EVO 压入式中轴改为 T47 螺纹中轴。文章将 Altera 的推出时间列为 2025 年。与 Altera 同时在售的 T47 版 G21 DB 属于第二代。"
+});
