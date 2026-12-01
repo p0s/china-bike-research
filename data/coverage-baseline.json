@@ -11,7 +11,7 @@
       "sources": 2335,
       "images": 924,
       "videos": 276,
-      "opinions": 13,
+      "opinions": 14,
       "groupsets": 11,
       "buildParts": 10,
       "wheelsets": 11,
@@ -3920,7 +3920,8 @@
       "winspace-g3",
       "winspace-g5",
       "winspace-t1600",
-      "yoeleo-altera-g21"
+      "yoeleo-altera-g21",
+      "yoeleo-r12-db"
     ],
     "groupsets": [
       "ltwoo-egr",
@@ -79658,6 +79659,12 @@
         "opinions",
         "reviewed_at",
         "target.platform_id"
+      ],
+      "yoeleo-r12-db": [
+        "coverage_note",
+        "opinions",
+        "reviewed_at",
+        "target.platform_id"
       ]
     },
     "groupsets": {
@@ -145662,6 +145669,9 @@
       ],
       "yoeleo-altera-g21": [
         "target.platform_id=yoeleo-altera-g21"
+      ],
+      "yoeleo-r12-db": [
+        "target.platform_id=yoeleo-r12-db"
       ]
     },
     "groupsets": {
