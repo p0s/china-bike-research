@@ -8,7 +8,7 @@
       "variants": 69,
       "prices": 139,
       "exchangeRates": 3,
-      "sources": 2334,
+      "sources": 2335,
       "images": 924,
       "videos": 276,
       "opinions": 13,
@@ -24,9 +24,9 @@
       "researchAttempts": 1853
     },
     "image_accuracy": {
-      "exact-platform": 625,
+      "exact-platform": 624,
       "exact-variant": 108,
-      "illustrative": 47,
+      "illustrative": 48,
       "same-model-different-color": 18,
       "same-model-different-market-build": 54,
       "same-platform": 72
@@ -2648,6 +2648,7 @@
       "yoeleo-altera-grx-2-store-2026-12-01",
       "yoeleo-altera-rival-store-2026-12-01",
       "yoeleo-canada-shipping-2026-12-01",
+      "yoeleo-g21-generation-interview-2026-12-01",
       "yoeleo-g21-pro-roadcc-test-2026-12-01",
       "yoeleo-old-f-store-2026-12-01",
       "yoeleo-old-pro-store-2026-12-01",
@@ -28447,6 +28448,7 @@
         "capture.scope",
         "language",
         "notes",
+        "published_at",
         "publisher",
         "reliability.identity",
         "reliability.price",
@@ -41070,6 +41072,16 @@
         "reliability.price",
         "reliability.route",
         "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-g21-generation-interview-2026-12-01": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
         "title",
         "type",
         "url"
@@ -72890,6 +72902,8 @@
       ],
       "yoeleo-altera-g21-legacy-136-gallery": [
         "alt",
+        "audit_corrections",
+        "buyer_visibility",
         "credit",
         "display_note",
         "editorial_quotation.no_license_asserted",
@@ -136769,6 +136783,8 @@
       ],
       "yoeleo-g21-db": [
         "brand_id=yoeleo",
+        "source_ids=public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29",
+        "source_ids=yoeleo-g21-generation-interview-2026-12-01",
         "source_ids=yoeleo-g21-pro-roadcc-test-2026-12-01",
         "source_ids=yoeleo-old-f-store-2026-12-01",
         "source_ids=yoeleo-old-pro-store-2026-12-01",
@@ -140374,6 +140390,7 @@
       "yoeleo-altera-grx-2-store-2026-12-01": [],
       "yoeleo-altera-rival-store-2026-12-01": [],
       "yoeleo-canada-shipping-2026-12-01": [],
+      "yoeleo-g21-generation-interview-2026-12-01": [],
       "yoeleo-g21-pro-roadcc-test-2026-12-01": [],
       "yoeleo-old-f-store-2026-12-01": [],
       "yoeleo-old-pro-store-2026-12-01": [],
@@ -149973,12 +149990,16 @@
       "yoeleo-g21-db-frameset": [
         "model_id=yoeleo-g21-db",
         "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29",
+        "source_ids=yoeleo-g21-generation-interview-2026-12-01",
         "source_ids=yoeleo-old-f-store-2026-12-01",
         "source_ids=yoeleo-usa-shipping-2026-12-01"
       ],
       "yoeleo-g21-db-grx600": [
         "model_id=yoeleo-g21-db",
         "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29",
+        "source_ids=yoeleo-g21-generation-interview-2026-12-01",
         "source_ids=yoeleo-old-std-store-2026-12-01",
         "source_ids=yoeleo-worldwide-shipping-2026-12-01"
       ],
@@ -176143,6 +176164,12 @@
         "price": 3,
         "route": 1,
         "specification": 1
+      }
+    },
+    "yoeleo-g21-generation-interview-2026-12-01": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3
       }
     },
     "yoeleo-g21-pro-roadcc-test-2026-12-01": {
