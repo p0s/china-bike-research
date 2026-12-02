@@ -17,7 +17,7 @@
   "use": "race",
   "positioning": "Pirelli's lightest slick tubeless race tire for road racing and time trials, with the LiteCORE casing.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "120 TPI LiteCORE",
   "compound": "SmartEVO2",
   "protection": null,
@@ -35,7 +35,7 @@
   ],
   "weight_claim_type": "official",
   "weight_basis": "Pirelli claims per size.",
-  "pressure_note": "The product page gives no maximum pressure; use the figure printed on the tire.",
+  "pressure_note": "For hookless rims, check the SS/TSS maximum on the exact tire sidewall and follow the lower tire or rim limit.",
   "tests": [
     {
       "protocol": "brr-road",
@@ -80,8 +80,7 @@
     }
   ],
   "caveats": [
-    "A race-day tire: only 28 and 30 mm, with a thin tread.",
-    "Hookless compatibility and maximum pressure are not stated."
+    "A race-day tire: only 28 and 30 mm, with a thin tread."
   ],
   "source_ids": [
     "pirelli-p-zero-race-tlr-sl-r-official-2026-11-01",
@@ -91,10 +90,11 @@
     "sigma-sports-pirelli-p-zero-race-tlr-sl-r-reviews",
     "brr-comments-pirelli-p-zero-race-tlr-sl-r",
     "brr-comments-pirelli-p-zero-race-tlr-rs-30",
-    "brr-comments-pirelli-p-zero-race-tlr-sl-r-30"
+    "brr-comments-pirelli-p-zero-race-tlr-sl-r-30",
+    "pirelli-p-zero-race-tlr-sl-r-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "pirelli-p-zero-race-tlr-sl-r-official-2026-11-01",
@@ -308,5 +308,6 @@
         "note": "28 and 30 mm test pages plus owners on the TLR RS 30 mm test"
       }
     ]
-  }
+  },
+  "hookless_note": "Pirelli approves every listed size of this model on compatible hookless rims. Follow the SS/TSS maximum marked on the tire and the wheel limit."
 }

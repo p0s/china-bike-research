@@ -18,7 +18,7 @@
   "use": "race",
   "positioning": "Pirelli's top SpeedCORE race tire developed with World Tour teams, with the SmartEVO2 compound.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "120 TPI SpeedCORE (lighter version)",
   "compound": "SmartEVO2",
   "protection": null,
@@ -26,7 +26,8 @@
     {
       "width_mm": 26,
       "etrto": "26-622",
-      "weight_g": 270
+      "weight_g": 270,
+      "note": "Hooked rim required."
     },
     {
       "width_mm": 28,
@@ -51,7 +52,7 @@
   ],
   "weight_claim_type": "official",
   "weight_basis": "Pirelli claims per size.",
-  "pressure_note": "The product page gives no maximum pressure; use the figure printed on the tire.",
+  "pressure_note": "For hookless rims, check the SS/TSS maximum on the exact tire sidewall and follow the lower tire or rim limit.",
   "tests": [
     {
       "protocol": "brr-road",
@@ -122,7 +123,6 @@
   ],
   "caveats": [
     "Race casing: lower tread puncture score than the standard P ZERO Race TLR in the same lab.",
-    "Hookless compatibility and maximum pressure are not stated on the product page.",
     "Mainland China price is from a retail shop, not an official Pirelli store."
   ],
   "source_ids": [
@@ -137,10 +137,11 @@
     "brr-comments-pirelli-p-zero-race-tlr-rs-30",
     "brr-comments-pirelli-p-zero-race-tlr-rs-35",
     "brr-comments-pirelli-p-zero-race-tlr-sl-r",
-    "brr-comments-continental-grand-prix-5000-s-tr-35"
+    "brr-comments-continental-grand-prix-5000-s-tr-35",
+    "pirelli-p-zero-race-tlr-rs-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "pirelli-p-zero-race-tlr-rs-official-2026-11-01",
@@ -465,5 +466,6 @@
         "note": "Test pages for 28, 30, 32 and 35 mm and the retro edition, plus owners on the SL-R and GP5000 S TR tests"
       }
     ]
-  }
+  },
+  "hookless_note": "Pirelli approves the listed sizes above 26 mm on compatible hookless rims. Sizes 26-622 and smaller require hooked rims. Follow the SS/TSS maximum marked on the tire and the wheel limit."
 }

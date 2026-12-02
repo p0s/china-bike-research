@@ -17,7 +17,7 @@
   "use": "all-season",
   "positioning": "Pirelli's tubeless-ready all-weather endurance tire with the SmartEVO AS compound and a reinforced 60 TPI TechWALL+ Road casing.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "60 TPI TechWALL+ Road",
   "compound": "SmartEVO AS",
   "protection": "Reinforced casing",
@@ -78,15 +78,15 @@
   "price_observations": [],
   "caveats": [
     "Also sold in 55 mm (710 g), outside this comparison.",
-    "Pressure limits and hookless compatibility are not stated in the captured page.",
     "Wet performance is a maker claim; no independent wet test found."
   ],
   "source_ids": [
     "pirelli-cinturato-evo-official-2026-11-01",
-    "sigma-sports-cinturato-evo-tlr-reviews"
+    "sigma-sports-cinturato-evo-tlr-reviews",
+    "pirelli-cinturato-evo-tlr-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "pirelli-cinturato-evo-official-2026-11-01",
@@ -162,5 +162,7 @@
         "note": "Nine comments on the 28 and 40 mm test pages, none first-hand"
       }
     ]
-  }
+  },
+  "hookless_note": "Pirelli approves every listed size of this model on compatible hookless rims. Follow the SS/TSS maximum marked on the tire and the wheel limit.",
+  "pressure_note": "For hookless rims, check the SS/TSS maximum on the exact tire sidewall and follow the lower tire or rim limit."
 }
