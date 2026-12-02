@@ -1,5 +1,7 @@
+import { priceEvidence } from './price-evidence.mjs';
+
 export const MIN_BRAND_PRODUCTS = 2;
-export const MIN_PRICE_PRODUCTS = 3;
+export const MIN_PRICE_PRODUCTS = 2;
 
 export const PRICE_BANDS = [
   {
@@ -46,7 +48,8 @@ function groupedBrands(products) {
 }
 
 function activePriceProduct(product) {
-  return product.platform.status !== 'superseded'
+  return priceEvidence(product.latestPrice).purchaseEligible
+    && product.platform.status !== 'superseded'
     && product.platform.china_availability !== 'discontinued-superseded'
     && !product.platform.superseded_by
     && !product.latestPrice?.status?.startsWith('historical-');

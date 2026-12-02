@@ -86,12 +86,36 @@ if (root instanceof HTMLElement && toolbar instanceof HTMLElement && table insta
 
   // A starting-point link opens its row; filters that would hide the row are cleared first.
   function openFragment() {
-    const id = decodeURIComponent(location.hash.slice(1));
+    const id = location.hash.slice(1);
     const entry = id ? entries.find((item) => item.id === id) : null;
     if (!entry) return;
     if (entry.hidden) { state = { ...state, group: '', origin: '', construction: '' }; render(); writeUrl('replace'); }
     const details = entry.querySelector('details');
     if (details instanceof HTMLDetailsElement) details.open = true;
+  }
+
+  // The link works independently of JavaScript and remains available if a
+  // detail request fails. Opening a tire again retries only that tire.
+  for (const details of table.querySelectorAll('[data-tire-details]')) {
+    const link = details.querySelector('[data-tire-detail-link]');
+    if (!link) continue;
+    let loading = false;
+    details.addEventListener('toggle', async () => {
+      if (!details.open || loading || !link.isConnected) return;
+      loading = true;
+      details.setAttribute('aria-busy', 'true');
+      try {
+        const response = await fetch(link.href);
+        if (!response.ok) return;
+        const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+        const evidence = page.querySelector('[data-tire-evidence]');
+        if (evidence) link.replaceWith(document.importNode(evidence, true));
+      } catch { /* keep the standalone evidence link */ }
+      finally {
+        loading = false;
+        details.removeAttribute('aria-busy');
+      }
+    });
   }
 
   groupButtons.forEach((button) => button.addEventListener('click', () => update({ group: button.dataset.tiresGroup ?? '' })));

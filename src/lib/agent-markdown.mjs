@@ -385,7 +385,7 @@ export function homeMarkdown(html, records, { labels = {}, ...options }) {
   const intro = htmlToMarkdown(region(html, '<header class="catalog-header">', '</header>'), { base: options.canonical });
   return finish(documentFields(html, options), [
     intro,
-    table(records.filter((record) => record.stage !== 'candidate')),
+    table(records.filter((record) => record.stage !== 'candidate' && !record.groupedRow)),
     leads.length ? `**${cell(label('Partial profiles'))}**` : '',
     table(leads)
   ]);

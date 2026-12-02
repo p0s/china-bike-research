@@ -232,6 +232,16 @@ export function categoryMetric(platform) {
   };
 }
 
+const filenamesByRecord = new Map();
+export function recordFilename(directory, id) {
+  return filenamesByRecord.get(`${directory}/${id}`) ?? `data/${directory}/${id}.json`;
+}
+
+export function hasCatalogPhoto(image) {
+  return Boolean(image?.hosting?.local_path && image.hosting.mode === 'local'
+    && image.media_type !== 'project-placeholder' && image.buyer_visibility !== 'omit');
+}
+
 /** @param {string} directory */
 export function loadDirectory(directory) {
   const absolute = path.join(root, 'data', directory);
@@ -242,7 +252,9 @@ export function loadDirectory(directory) {
     .map((name) => {
       const file = path.join(absolute, name);
       try {
-        return JSON.parse(fs.readFileSync(file, 'utf8'));
+        const record = JSON.parse(fs.readFileSync(file, 'utf8'));
+        filenamesByRecord.set(`${directory}/${record.id}`, path.relative(root, file));
+        return record;
       } catch (error) {
         throw new Error(`${path.relative(root, file)}: ${error.message}`);
       }

@@ -2,6 +2,7 @@ import { translateImageText } from './image-i18n.js';
 import { registerTranslator } from './i18n-core.js';
 // German display vocabulary; identifiers, quotations and source URLs stay unchanged.
 export const de = {
+  "← Back to filtered catalog": "← Zurück zum gefilterten Katalog",
   "Rival XPLR AXS gives this Altera G21 a single chainring, 13 sprockets and a 10–46 cassette.": "Dieses Altera G21 kombiniert Rival XPLR AXS mit einem Kettenblatt und einer 13-fach-Kassette mit 10–46 Zähnen.",
   "The R12 pairs Force AXS 2×12 with QianKun 50 mm carbon-spoke wheels and a 10–33 cassette.": "Das R12 kombiniert Force AXS 2×12 mit 50-mm-QianKun-Laufrädern mit Carbonspeichen und einer 10–33er-Kassette.",
   "The R12 eR9 uses electronic shifting, a ZRACE 11–34 cassette and SAT C50 DB PRO NxT SL2 wheels.": "Das R12 eR9 hat eine elektronische Schaltung, eine ZRACE-Kassette mit 11–34 Zähnen und SAT C50 DB PRO NxT SL2 als Laufräder.",

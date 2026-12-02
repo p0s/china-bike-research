@@ -1,7 +1,7 @@
 import { initialBuildPresentation, buildBaseFactRows, formatBuildYuan, formatBuildWeight } from '../assets/builder-presentation.js';
 import { structuredGeometry, candidateGeometry, isGeometryTableFact } from './lib/model-geometry.mjs';
 import { translate } from '../assets/i18n.js';
-import { localizedCredit } from './lib/i18n.mjs';
+import { localizedCredit, localizeHtml, clarifyMainlandInDisplayHtml } from './lib/i18n.mjs';
 import { relatedArticleLinks } from './lib/posts.mjs';
 import { renderEditorialCredits } from './lib/editorial-images.mjs';
 import { reviewBasisNotice } from './lib/editorial-review.mjs';
@@ -32,6 +32,7 @@ import {
   formatCny,
   formatPrice,
   formatRange,
+  hasCatalogPhoto,
   joinCatalogCandidates,
   maxClearance,
   wheelsetFreehubLabels,
@@ -116,10 +117,7 @@ function evidenceContext(ctx, date, { sourceTarget = '' } = {}) {
 }
 
 function imageUrl(ctx, image) {
-  if (!image || image.media_type === 'project-placeholder' || image.buyer_visibility === 'omit') return '';
-  return image.hosting.mode === 'remote'
-    ? image.hosting.remote_url
-    : url(ctx.base, image.hosting.local_path);
+  return hasCatalogPhoto(image) ? url(ctx.base, image.hosting.local_path) : '';
 }
 
 function responsiveImage(ctx, image, { hero = false, comparison = false } = {}) {
@@ -853,7 +851,7 @@ function productRow(ctx, product, summary = comparisonSummary(ctx, product)) {
   const drivetrain = variant.kind === 'frameset'
     ? catalogCell('drivetrain', 'Drivetrain', { main: 'frame only' }, { muted: true })
     : catalogCell('drivetrain', 'Drivetrain', { main: drivetrainLabel(ctx, product), sub: drivetrainSubline(ctx, product) });
-  return `<div class="catalog-row" role="row" data-product-row data-stage="published" data-id="${escapeAttr(variant.id)}" data-brand="${escapeAttr(brand.id)}" data-type="${escapeAttr(variant.kind)}" data-family="${escapeAttr(membershipFamilies(productCategories(product)).join('|'))}" data-category="${escapeAttr(productCategories(product).join('|'))}" data-handlebar="${escapeAttr(platform.handlebar)}" data-price-sort="${price.sort}" data-price-filter="${price.filter}" data-capability-sort="${metric.sortValue}" data-capability-kind="${escapeAttr(metric.kind)}"${tireClearanceData} data-name="${escapeAttr(`${brand.name} ${variant.name}`.toLowerCase())}"${framesetData}>
+  return `<div class="catalog-row" role="row" data-product-row data-stage="published"${variant.catalog_reference_id ? ' data-grouped-trim hidden' : ''} data-id="${escapeAttr(variant.id)}" data-brand="${escapeAttr(brand.id)}" data-type="${escapeAttr(variant.kind)}" data-family="${escapeAttr(membershipFamilies(productCategories(product)).join('|'))}" data-category="${escapeAttr(productCategories(product).join('|'))}" data-handlebar="${escapeAttr(platform.handlebar)}" data-price-sort="${price.sort}" data-price-filter="${price.filter}" data-capability-sort="${metric.sortValue}" data-capability-kind="${escapeAttr(metric.kind)}"${tireClearanceData} data-name="${escapeAttr(`${brand.name} ${variant.name}`.toLowerCase())}"${framesetData}>
     <div class="compare-toggle" role="cell"><label><input type="checkbox" data-compare-id="${escapeAttr(variant.id)}"><span class="sr-only">Select ${escapeHtml(brand.name)} ${escapeHtml(variant.name)} for comparison</span></label></div>
     <div class="catalog-product" role="rowheader">
       ${productImage(ctx, product, { href: url(ctx.base, `/models/${variant.id}/`) })}
@@ -1540,7 +1538,8 @@ function galleryLabelStyle(ctx) {
 }
 
 export function renderHome(ctx) {
-  ctx = { ...ctx, products: ctx.products.filter(({ variant }) => !variant.catalog_reference_id) };
+  const defaultProducts = ctx.products.filter(({ variant }) => !variant.catalog_reference_id);
+  const defaultContext = { ...ctx, products: defaultProducts };
   const candidates = ctx.catalogCandidates ?? joinCatalogCandidates(ctx.data);
   const defaultCandidateCount = candidates.filter((entry) => entry.defaultVisible).length;
   const hiddenCandidateCount = candidates.length - defaultCandidateCount;
@@ -1548,7 +1547,7 @@ export function renderHome(ctx) {
   const summaryById = new Map(summaries.map((item) => [item.id, item]));
   // The static order matches the default sort: complete profiles first, then shown price.
   const rows = [
-    ...ctx.products.map((product) => {
+    ...defaultProducts.map((product) => {
       const summary = summaryById.get(product.variant.id);
       return { stage: 0, order: catalogPriceOrder(ctx, summary), name: `${product.brand.name} ${product.variant.name}`.toLowerCase(), html: productRow(ctx, product, summary) };
     }),
@@ -1557,11 +1556,11 @@ export function renderHome(ctx) {
       return { stage: 1, order: catalogPriceOrder(ctx, summary), name: entry.candidate.name.toLowerCase(), html: candidateRow(ctx, entry, summary) };
     })
   ].sort((a, b) => a.stage - b.stage || a.order - b.order || a.name.localeCompare(b.name));
-  const resultTotal = ctx.products.length + defaultCandidateCount;
+  const resultTotal = defaultProducts.length + defaultCandidateCount;
   const body = `<section class="catalog-section" id="catalog"><div class="catalog-shell" data-catalog-root data-price-country="" data-hidden-leads="${hiddenCandidateCount}">
     <aside class="catalog-rail" id="catalog-filters" aria-labelledby="catalog-filters-title" data-filter-sheet>
       <div class="rail-sheet-head"><h2 id="catalog-filters-title">Filters</h2><button class="text-button" type="button" data-reset-all>Reset</button><button class="icon-button" type="button" aria-label="Close filters" data-filter-sheet-close>×</button></div>
-      <nav class="rail-section" aria-labelledby="category-title"><h2 class="rail-label" id="category-title">Category</h2>${categoryTree(ctx, candidates)}<input type="hidden" name="category" value="" data-filter-category data-category-values="${escapeAttr(categoryValues(ctx, candidates).join(' '))}"></nav>
+      <nav class="rail-section" aria-labelledby="category-title"><h2 class="rail-label" id="category-title">Category</h2>${categoryTree(defaultContext, candidates)}<input type="hidden" name="category" value="" data-filter-category data-category-values="${escapeAttr(categoryValues(ctx, candidates).join(' '))}"></nav>
       ${startingPoints(ctx, summaries)}
       <section class="rail-section rail-refine" aria-labelledby="refine-title"><h2 class="rail-label" id="refine-title">Refine</h2>
         <div class="segmented" role="group" aria-label="Product type" data-type-control><button type="button" data-type-value="" aria-pressed="true">All</button><button type="button" data-type-value="complete-bike" aria-pressed="false">Complete</button><button type="button" data-type-value="frameset" aria-pressed="false">Frame build</button></div>
@@ -1587,10 +1586,10 @@ export function renderHome(ctx) {
     </aside>
     <div class="catalog-main">
       <header class="catalog-header"><h1>Compare Chinese bikes and frame builds</h1><p class="catalog-scope">Prices exclude shipping and import unless marked Delivered. <a href="${url(ctx.base, '/methodology/')}">How we source</a></p></header>
-      ${familyChips(ctx, candidates)}
+      ${familyChips(defaultContext, candidates)}
       <div class="result-bar">
         <div class="filter-chips" data-filter-chips role="group" aria-label="Active filters" hidden></div>
-        <p class="result-summary" data-result-summary aria-live="polite"><strong data-result-count>${resultTotal}</strong> <span data-result-noun>${resultTotal === 1 ? 'model' : 'models'}</span><span data-result-context></span>${infoTip('Profile coverage', [`${ctx.products.length} complete profiles; ${defaultCandidateCount} partial profiles. Missing facts remain unknown.`], { 'data-result-coverage': '' })}<span data-filter-notice></span><span class="sort-status" data-sort-status></span></p>
+        <p class="result-summary" data-result-summary aria-live="polite"><strong data-result-count>${resultTotal}</strong> <span data-result-noun>${resultTotal === 1 ? 'model' : 'models'}</span><span data-result-context></span>${infoTip('Profile coverage', [`${defaultProducts.length} complete profiles; ${defaultCandidateCount} partial profiles. Missing facts remain unknown.`], { 'data-result-coverage': '' })}<span data-filter-notice></span><span class="sort-status" data-sort-status></span></p>
         <div class="result-actions"><div class="view-toggle" role="group" aria-label="Catalog view" data-view-control hidden><button type="button" data-view-value="gallery" aria-pressed="true"><span class="view-icon view-icon-gallery" aria-hidden="true"></span>Gallery</button><button type="button" data-view-value="table" aria-pressed="false"><span class="view-icon view-icon-table" aria-hidden="true"></span>Table</button></div><div class="gallery-size" role="group" aria-label="Photo size" data-gallery-size-control hidden><button type="button" class="gallery-size-step" data-gallery-size-step="-1" aria-label="Smaller photos, more per row"><span aria-hidden="true">−</span></button><input type="range" min="1" max="4" step="1" value="2" data-gallery-size aria-label="Photo size"><button type="button" class="gallery-size-step" data-gallery-size-step="1" aria-label="Larger photos, fewer per row"><span aria-hidden="true">+</span></button></div><label class="sort-control"><span>Sort</span><select name="sort" data-sort><option value="published-asc">Complete profiles first</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name-asc">Bike: A to Z</option><option value="name-desc">Bike: Z to A</option><option value="tire-desc">Tire clearance: high to low</option><option value="tire-asc">Tire clearance: low to high</option><option value="capability-desc" disabled>Category fact: high to low</option><option value="capability-asc" disabled>Category fact: low to high</option></select></label><button class="text-button reset-button" type="button" data-reset hidden>Clear all</button></div>
       </div>
       <section class="inline-compare" id="compare" data-inline-compare tabindex="-1" aria-labelledby="compare-title" hidden>
@@ -1628,9 +1627,15 @@ export function renderHome(ctx) {
   });
 }
 
-export function catalogSummaries(ctx) {
+export function catalogSummaries(ctx, { groupedRows = false } = {}) {
   return [
-    ...ctx.products.filter(({ variant }) => !variant.catalog_reference_id).map((product) => ({ ...comparisonSummary(ctx, product), search: publishedSearchText(ctx, product) })),
+    ...ctx.products.map((product) => {
+      const summary = { ...comparisonSummary(ctx, product), search: publishedSearchText(ctx, product) };
+      if (groupedRows && product.variant.catalog_reference_id) {
+        summary.groupedRow = localizeHtml(clarifyMainlandInDisplayHtml(productRow(ctx, product, summary)), ctx);
+      }
+      return summary;
+    }),
     ...(ctx.catalogCandidates ?? joinCatalogCandidates(ctx.data)).map((entry) => ({ ...candidateComparisonSummary(ctx, entry), search: candidateSearchText(entry) }))
   ];
 }
@@ -2729,16 +2734,8 @@ function tireOwnerSection(tire, summary, sourcesById) {
   return `<section class="tire-owner-ratings"><h3>Owner ratings</h3>${table}<dl class="tire-owner-coverage"><div><dt>Checked</dt><dd class="tire-owner-codes"><span>${escapeHtml(tire.owner_evidence.coded_at)}</span>${checks ? ` ${checks}` : ''}</dd></div>${summary.owners ? `<div><dt>Widths</dt><dd>${escapeHtml(tally(summary.widths, (width) => `${width} mm`))}</dd></div><div><dt>Tube or tubeless</dt><dd>${escapeHtml(tally(summary.setups, (setup) => tireOwnerSetupLabels[setup]))}</dd></div>` : ''}</dl><p>${escapeHtml(tire.owner_evidence.screening_note)}</p><p class="tire-owner-method">${escapeHtml(`Editorial coding of first-hand public reports, not star ratings given by owners. An aspect is rated only when at least ${OWNER_RATING_MIN} owners describe it; ${OWNER_RATING_MIN} is an entry threshold, not proof. Public reports are self-selected, sources differ between tires, and width, pressure, setup and roads vary between owners.`)}</p>${reports ? `<details class="tire-owner-list"><summary>${escapeHtml(`Coded owner reports (${summary.owners})`)}</summary><ul>${reports}</ul></details>` : ''}</section>`;
 }
 
-function tireRows(ctx, tire, sourcesById, rates) {
-  const groups = tireGroups(tire);
-  const reference = referenceSize(tire);
-  const test = headlineTest(tire);
-  const comparable = comparableRollingTest(tire);
+function tireEvidence(tire, sourcesById) {
   const wetGrip = measuredWetGrip(tire);
-  const scoped = (tire.sizes ?? []).filter((size) => sizeInRange(size, WET_WIDTHS)).map(sizeLabel);
-  const others = (tire.sizes ?? []).filter((size) => !sizeInRange(size, WET_WIDTHS)).map(sizeLabel);
-  const headline = tire.price_observations?.[0] ?? null;
-  const groupHint = [groups.road ? 'Road 25–35 mm' : '', groups.wet ? 'Wet evidence' : ''].filter(Boolean).join(' · ');
   const sizeRows = (tire.sizes ?? []).map((size) => `<tr><th scope="row">${escapeHtml(`${sizeLabel(size)} mm`)}</th><td>${escapeHtml(size.etrto ?? '—')}</td><td>${escapeHtml(Number.isFinite(size.weight_g) ? `${size.weight_g} g` : '—')}</td><td>${escapeHtml(tirePressure(size))}</td><td>${escapeHtml(size.note ?? '')}</td></tr>`).join('');
   const sizes = `<section class="tire-sizes"><h3>Sizes</h3><div class="tire-size-table" role="region" aria-label="${escapeAttr(`Sizes: ${tire.maker} ${tire.name}`)}" tabindex="0"><table><thead><tr><th scope="col">Width</th><th scope="col">ETRTO</th><th scope="col">Weight</th><th scope="col">Max pressure</th><th scope="col">Note</th></tr></thead><tbody>${sizeRows}</tbody></table></div><p>${escapeHtml(`${tireWeightBasisLabels[tire.weight_claim_type]}. ${tire.weight_basis}`)}${tire.pressure_note ? ` ${escapeHtml(tire.pressure_note)}` : ''}</p></section>`;
   const construction = `<section><h3>Construction</h3><dl>${[
@@ -2768,7 +2765,37 @@ function tireRows(ctx, tire, sourcesById, rates) {
   const routes = `<dl>${['cn', 'eu', 'na'].map((region) => `<div><dt>${escapeHtml(tireRegionLabels[region])}</dt><dd>${escapeHtml(tireAvailabilityLabels[tire.availability[region]])}</dd></div>`).join('')}</dl>${tire.availability.note ? `<p>${escapeHtml(tire.availability.note)}</p>` : ''}`;
   const prices = (tire.price_observations ?? []).map((observation) => `<div><strong>${escapeHtml(tireAmount(observation, { exact: true }))}</strong><span>${escapeHtml([observation.market, observation.width_mm ? `${observation.width_mm} mm` : '', tirePackageLabels[observation.package], observation.observed_at].filter(Boolean).join(' · '))}</span><p>${escapeHtml(observation.conditions)}</p></div>`).join('');
   const sourceIds = [...new Map((tire.source_ids ?? []).map((id) => [sourcesById.get(id)?.url ?? id, id])).values()];
-  const details = `<details class="groupset-row-details"><summary>Details</summary><div class="groupset-row-details-body">${tirePhotoHtml(tire, sourcesById)}${sizes}<div class="groupset-detail-grid">${construction}${tests}${wet}</div><div class="groupset-detail-lower">${owners}<section><h3>Where to buy</h3>${routes}${prices ? `<div class="price-records">${prices}</div>` : ''}</section><section><h3>Confirm before buying</h3><ul>${tire.caveats.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul></section></div><div class="groupset-source-line"><strong>Sources</strong><span>${groupsetSourceLinks(sourceIds, sourcesById)}</span>${tire.image ? `<span class="groupset-image-credit"><span>Photo</span> ${escapeHtml(tire.image.credit)}</span>` : ''}</div></div></details>`;
+  return `<div class="groupset-row-details-body" data-tire-evidence>${tirePhotoHtml(tire, sourcesById)}${sizes}<div class="groupset-detail-grid">${construction}${tests}${wet}</div><div class="groupset-detail-lower">${owners}<section><h3>Where to buy</h3>${routes}${prices ? `<div class="price-records">${prices}</div>` : ''}</section><section><h3>Confirm before buying</h3><ul>${tire.caveats.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul></section></div><div class="groupset-source-line"><strong>Sources</strong><span>${groupsetSourceLinks(sourceIds, sourcesById)}</span>${tire.image ? `<span class="groupset-image-credit"><span>Photo</span> ${escapeHtml(tire.image.credit)}</span>` : ''}</div></div>`;
+}
+
+export function tireDetailPath(tire) {
+  return `/tires/details/${tire.id}/`;
+}
+
+export function renderTireDetail(ctx, tire, sourcesById) {
+  const name = `${tire.maker} ${tire.name}`;
+  return page(ctx, {
+    title: `${name} · ${translate('Road tires', ctx.locale ?? 'en')}`,
+    description: `${name} · ${translate('Sizes', ctx.locale ?? 'en')} · ${translate('Sources', ctx.locale ?? 'en')}`,
+    path: tireDetailPath(tire),
+    current: 'tires',
+    noindex: true,
+    body: `<section class="page groupsets-prose tires-prose"><p><a href="${url(ctx.base, '/tires/')}#${escapeAttr(tire.id)}">Road tires</a></p><h1>${escapeHtml(name)}</h1>${tireEvidence(tire, sourcesById)}</section>`
+  });
+}
+
+function tireRows(ctx, tire, rates) {
+  const groups = tireGroups(tire);
+  const reference = referenceSize(tire);
+  const test = headlineTest(tire);
+  const comparable = comparableRollingTest(tire);
+  const wetGrip = measuredWetGrip(tire);
+  const scoped = (tire.sizes ?? []).filter((size) => sizeInRange(size, WET_WIDTHS)).map(sizeLabel);
+  const others = (tire.sizes ?? []).filter((size) => !sizeInRange(size, WET_WIDTHS)).map(sizeLabel);
+  const headline = tire.price_observations?.[0] ?? null;
+  const groupHint = [groups.road ? 'Road 25–35 mm' : '', groups.wet ? 'Wet evidence' : ''].filter(Boolean).join(' · ');
+  const ownerSummary = ownerRatings(tire);
+  const details = `<details class="groupset-row-details" data-tire-details><summary>Details</summary><a data-tire-detail-link href="${url(ctx.base, tireDetailPath(tire))}">${escapeHtml(tire.name)} · <span>Details</span></a></details>`;
   const usd = headline && rates ? convertPrice(headline.amount, headline.currency, 'USD', rates) : null;
   const sortData = ` data-groups="${escapeAttr(Object.entries(groups).filter(([, value]) => value).map(([key]) => key).join(' '))}" data-origin="${escapeAttr(tire.origin.group)}" data-construction="${escapeAttr(tire.construction)}"${Number.isFinite(reference?.weight_g) ? ` data-weight="${reference.weight_g}"` : ''}${comparable ? ` data-rr="${comparable.rr_w}"` : ''}${wetGrip !== null ? ` data-wet="${wetGrip}"` : ''}${Number.isFinite(usd) ? ` data-price-usd="${Math.round(usd)}"` : ''}${ownerSummary.owners ? ` data-owners="${ownerSummary.owners}"` : ''}`;
   const aliases = tire.aliases?.length ? `<span class="tire-aliases"><span>Also known as</span> ${escapeHtml(tire.aliases.join(', '))}</span>` : '';
@@ -2887,7 +2914,6 @@ export function renderTires(ctx) {
   const originOrder = { 'mainland-china': 0, taiwan: 1, international: 2 };
   tires.sort((a, b) => originOrder[a.origin.group] - originOrder[b.origin.group] || a.maker.localeCompare(b.maker) || a.name.localeCompare(b.name));
   const tiresById = new Map(tires.map((tire) => [tire.id, tire]));
-  const sourcesById = new Map(ctx.data.sources.map((source) => [source.id, source]));
   const ledger = [...(ctx.data.tireCoverage ?? [])].sort((a, b) => b.as_of.localeCompare(a.as_of))[0] ?? null;
   const imageLedger = [...(ctx.data.tireImages ?? [])].sort((a, b) => b.as_of.localeCompare(a.as_of))[0] ?? null;
   const rates = [...(ctx.data.exchangeRates ?? [])].sort((a, b) => b.rate_date.localeCompare(a.rate_date))[0] ?? null;
@@ -2908,7 +2934,7 @@ export function renderTires(ctx) {
   const originalNotes = ctx.locale === 'zh-Hans'
     ? '<p class="locale-evidence-note">本页提供中文导航与规格标签；型号、来源标题以及详细的测试、车主反馈和价格备注保留原文。</p>'
     : ctx.locale === 'de' ? '<p class="locale-evidence-note">Originale Quellentitel sowie detaillierte Test-, Besitzer- und Preisnotizen bleiben in ihrer Ausgangssprache.</p>' : '';
-  const html = `${originalNotes}<p class="groupset-table-note"><span>${tires.length} tires · ${brandCount} brands · reviewed ${escapeHtml(reviewed)}</span> Widths are in millimetres (25C = 25 mm). Open a row for sizes, pressure limits, lab tests, owner reports, prices and sources.</p>${shortlists}${toolbar}<div class="reference-table-wrap groupset-table-wrap tire-table-wrap" data-tires-root><table class="reference-table groupset-comparison tire-comparison"><caption class="sr-only">Road tires compared</caption><thead><tr><th>Tire</th><th>Use</th><th>Widths</th><th>Weight</th><th>Lab test</th><th>Price</th><th>Owners</th></tr></thead>${tires.map((tire) => tireRows(ctx, tire, sourcesById, rates)).join('')}</table></div>
+  const html = `${originalNotes}<p class="groupset-table-note"><span>${tires.length} tires · ${brandCount} brands · reviewed ${escapeHtml(reviewed)}</span> Widths are in millimetres (25C = 25 mm). Open a row for sizes, pressure limits, lab tests, owner reports, prices and sources.</p>${shortlists}${toolbar}<div class="reference-table-wrap groupset-table-wrap tire-table-wrap" data-tires-root><table class="reference-table groupset-comparison tire-comparison"><caption class="sr-only">Road tires compared</caption><thead><tr><th>Tire</th><th>Use</th><th>Widths</th><th>Weight</th><th>Lab test</th><th>Price</th><th>Owners</th></tr></thead>${tires.map((tire) => tireRows(ctx, tire, rates)).join('')}</table></div>
   <details class="reference-guide"><summary>How tire fields are recorded</summary><div><dl class="detail-list package-basis"><div><dt>Widths and groups</dt><dd>Nominal 700C widths in millimetres. Road lists tires sold in at least one 25–35 mm width; Wet lists tires with a 20–40 mm width and recorded wet-traction evidence.</dd></div><div><dt>Weight</dt><dd>The maker's or seller's claim at 28 mm, or the nearest recorded width. Lab-measured weights stay in the test notes.</dd></div><div><dt>Lab test</dt><dd>Bicycle Rolling Resistance's public figures: rolling resistance for one tire at 29 km/h and 42.5 kg (80 psi for 25–27 mm, 72 psi for 28–30 mm measured width), static wet grip and tread puncture points. Only tests in the same width band are comparable; tubeless tests use sealant and tube-type tests a butyl tube.</dd></div><div><dt>Wet weather</dt><dd>Measured wet grip, maker claims and owner reports are kept apart. Puncture protection is not evidence of wet grip, and tire grip does not describe rim, pad or rotor braking.</dd></div><div><dt>Hookless</dt><dd>Approved only when the maker says so; otherwise the status is shown as published. Check the rim maker's tire list and pressure limit as well.</dd></div><div><dt>Origin</dt><dd>Brand origin is where the brand is based. Made in is shown only when a source states it.</dd></div><div><dt>Price</dt><dd>A dated observation in its original currency with its store and package basis. It is not a delivered price; price sorting converts to US dollars with the dated ECB rate only to order rows.</dd></div><div><dt>Owner ratings</dt><dd>${escapeHtml(`Each coded row is one owner of the exact tire and construction who describes their own riding. Seller and brand copy, questions, hearsay, repeats and reports that do not name the construction are left out, and an owner counts once however often they post. Each aspect is coded favourable, mixed or unfavourable; wet grip needs wet riding, and grip covers dry or unstated conditions. An aspect is rated only with at least ${OWNER_RATING_MIN} owners: the share favourable, with mixed counted as half, reads as Favourable from 85%, Mostly favourable from 65%, Mixed above 35%, Mostly unfavourable above 15%, otherwise Unfavourable. Evidence depth is limited for 5–9 owners, moderate for 10–19 and a larger sample from 20; it describes how much was found, not statistical confidence. Ratings describe the widths owners reported and never another width.`)}</dd></div><div><dt>Post notes</dt><dd>Short paraphrases of whole public posts recorded before owner-by-owner coding. They describe one rider's tire, are not tests and do not count in owner ratings.</dd></div><div><dt>Not stated</dt><dd>The source does not publish the value. It is not a negative finding.</dd></div></dl><p>No tire on this page is approved for a particular frame or rim. Check your frame's tire clearance on its model page and your rim's tire and pressure limits before buying.</p></div></details>
   ${tireCoverageHtml(ledger, tiresById, imageLedger)}`;
   return prosePage(ctx, {

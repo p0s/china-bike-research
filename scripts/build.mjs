@@ -32,6 +32,8 @@ import {
   renderElectronicGroupsets,
   renderCarbonWheels,
   renderTires,
+  renderTireDetail,
+  tireDetailPath,
   renderLandingPage,
   renderMethodology,
   renderPrivacy,
@@ -160,7 +162,7 @@ function addLocalized(route, render, includeInSitemap = true, metadata = {}) {
 }
 const payloadVersion = (payload) => createHash('sha256').update(payload).digest('hex').slice(0, 12);
 const catalogPayloads = Object.fromEntries(ALL_LOCALES.map((locale) => [locale,
-  `${JSON.stringify(localizedCatalogPayload(catalogSummaries({ ...ctx, locale }), { base, locale, siteUrl })).replaceAll('<', '\\u003c')}\n`
+  `${JSON.stringify(localizedCatalogPayload(catalogSummaries({ ...ctx, locale }, { groupedRows: true }), { base, locale, siteUrl })).replaceAll('<', '\\u003c')}\n`
 ]));
 const regionalData = regionalPricePayload(data);
 const regionalPayload = `${JSON.stringify(regionalData)}\n`;
@@ -183,6 +185,10 @@ for (const [route, render] of [
   ['/geometry/', renderGeometryTool], ['/methodology/', renderMethodology], ['/build/', renderBikeBuilder], ['/electronic-shifting/', renderElectronicGroupsets], ['/carbon-wheels/', renderCarbonWheels], ['/tires/', renderTires],
   ['/privacy/', renderPrivacy], ['/terms/', renderTerms], ['/image-policy/', renderImagePolicy], ['/image-sources/', renderImageSources]
 ]) addLocalized(route, render, true, { lastmod: siteLastmod });
+const tireSources = new Map(data.sources.map((source) => [source.id, source]));
+for (const tire of data.tires ?? []) {
+  addLocalized(tireDetailPath(tire), (localized) => renderTireDetail(localized, tire, tireSources), false, { lastmod: tire.reviewed_at });
+}
 addLocalized('/blog/', (localized) => renderBlogIndex(localized, posts), true, { lastmod: latestDate(posts.map((post) => postLastmod(ctx, post)), siteLastmod) });
 for (const post of posts) addLocalized(`/blog/${post.slug}/`, (localized) => renderPost(localized, post, posts), true, { lastmod: postLastmod(ctx, post) });
 addLocalized('/404.html', render404, false);
@@ -224,7 +230,7 @@ const headers = [
   'complete_price_low_cny','complete_price_high_cny','complete_price_label','is_estimate','frameset_price_label','price_date','price_status',
   'clearance_mm','clearance_label','clearance_note','clearance_evidence','eligibility',
   'category_metric_label','category_metric','category_metric_details','bottom_bracket','hanger','storage','frame_weight_g','complete_weight_g','drivetrain',
-  'manufacturing_relationship','manufacturing_confidence','china_availability','verdict','image_url','image_source','model_url'
+  'manufacturing_relationship','manufacturing_confidence','china_availability','verdict','image_url','image_source','model_url','frame_weight_basis'
 ];
 const rows = products.map(({ brand, platform, variant, latestPrice, allInPrice, image, imageSource }) => {
   const metric = categoryMetric(platform);
@@ -235,11 +241,12 @@ const rows = products.map(({ brand, platform, variant, latestPrice, allInPrice, 
   maxClearance(platform, variant.drivetrain?.layout) ?? '', clearanceLongLabel(platform), clearance.note ?? '', clearance.evidence ?? '', clearance.eligibility ?? '',
   metric.label, metric.value, metric.details.join(' '),
   variant.bottom_bracket ?? platform.frame.bottom_bracket, platform.frame.derailleur_hanger, booleanCell(platform.internal_storage),
-  platform.frame.claimed_frame_weight_g ?? '', variant.claimed_complete_weight_g ?? '',
+  variant.claimed_frame_weight_g ?? platform.frame.claimed_frame_weight_g ?? '', variant.claimed_complete_weight_g ?? '',
   variant.drivetrain ? `${variant.drivetrain.brand} ${variant.drivetrain.model} ${variant.drivetrain.speeds}` : '',
   brand.manufacturing.relationship, brand.manufacturing.confidence, platform.china_availability, variant.editorial.verdict,
   image?.hosting.mode === 'remote' ? image.hosting.remote_url : image ? `${siteUrl}${base}${image.hosting.local_path}` : '',
-  imageSource?.url ?? '', `${siteUrl}${base}/models/${variant.id}/`
+  imageSource?.url ?? '', `${siteUrl}${base}/models/${variant.id}/`,
+  variant.claimed_frame_weight_g != null ? variant.claimed_frame_weight_basis ?? '' : platform.frame.claimed_frame_weight_basis ?? platform.frame.claimed_frame_weight_g_by_size?.basis ?? ''
   ];
 });
 write('data/catalog.csv', `${headers.map(csvCell).join(',')}\n${rows.map((row) => row.map(csvCell).join(',')).join('\n')}\n`);

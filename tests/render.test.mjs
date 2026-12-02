@@ -61,7 +61,8 @@ test('YOELEO reference rows link to the exact builds and use their own prices an
   const reference = variants.find(({ variant }) => variant.id === 'yoeleo-r11-db-105-r7000');
   const page = renderModel(context, reference);
   assert.equal(variants.length, 9);
-  assert.equal(variants.filter(({ variant }) => summaries.some(({ id }) => id === variant.id)).length, 2);
+  assert.ok(variants.every(({ variant }) => summaries.some(({ id }) => id === variant.id)));
+  assert.equal(catalogSummaries(context, { groupedRows: true }).filter((item) => item.groupedRow?.includes('data-grouped-trim hidden')).length, products.filter(({ variant }) => variant.catalog_reference_id).length);
   for (const { variant } of variants.filter((item) => item !== reference)) {
     assert.ok(page.includes(`/models/${variant.id}/`), variant.id);
   }
@@ -824,8 +825,8 @@ test('build configurator renders every required slot with sourced package data',
 });
 
 test('buyer controls preserve strict budget, category evidence, and valid row semantics', () => {
-  // Budgets use the dated domestic China price, not the newer foreign conversion.
-  assert.match(html, /data-id="sava-gelaro-s4-grx400"[^>]*data-price-filter="7999"/);
+  // Neither a conditional domestic price nor a newer foreign conversion meets a strict budget.
+  assert.match(html, /data-id="sava-gelaro-s4-grx400"[^>]*data-price-filter=""/);
   assert.match(html, /Triathlon storage \/ boxes: Unknown\./);
   assert.ok(catalogSummaries({ data, products }).some((item) => item.internalFrameStorage === 'No'));
   assert.doesNotMatch(html, /<article class="catalog-row" role="row"/);

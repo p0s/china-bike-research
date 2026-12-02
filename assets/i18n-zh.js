@@ -4,6 +4,7 @@ import { registerTranslator, translate } from './i18n-core.js';
 // Keys are English display text, never data IDs.
 // Exact evidence wording without a reviewed translation is preserved, not guessed.
 export const zh = {
+  "← Back to filtered catalog": "← 返回筛选后的目录",
   "Rival XPLR AXS gives this Altera G21 a single chainring, 13 sprockets and a 10–46 cassette.": "这款 Altera G21 采用 Rival XPLR AXS 单盘系统和 10–46 齿的 13 速飞轮。",
   "The R12 pairs Force AXS 2×12 with QianKun 50 mm carbon-spoke wheels and a 10–33 cassette.": "R12 的 Force AXS 2×12 版本配 QianKun 50 毫米碳辐条轮组和 10–33 齿飞轮。",
   "The R12 eR9 uses electronic shifting, a ZRACE 11–34 cassette and SAT C50 DB PRO NxT SL2 wheels.": "R12 eR9 配电子变速、ZRACE 11–34 齿飞轮和 SAT C50 DB PRO NxT SL2 轮组。",
