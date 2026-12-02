@@ -20,10 +20,11 @@
   },
   "tire_clearance": {
     "wheel_size": "700c",
-    "eligibility": "unverified",
+    "eligibility": "pass",
     "stock_nominal_mm": 45,
     "evidence": "official",
-    "note": "The reviewer used 45 mm Kenda tires and reported room for 53 mm. YOELEO mentioned 53 mm in a 2022 Xiaohongshu post about the earlier G21. The maximum for this T47 generation still needs confirmation."
+    "note": "YOELEO USA lists 700×53 mm or 650B×2.1 inches in the original T47 G21 table. The PRO review used 45 mm Kendas. The seller gives a frame limit without a separate front-derailleur or rim-width test.",
+    "published_max_mm": 53
   },
   "china_availability": "direct-brand",
   "source_ids": [
@@ -32,7 +33,8 @@
     "yoeleo-old-std-store-2026-12-01",
     "yoeleo-g21-pro-roadcc-test-2026-12-01",
     "yoeleo-g21-generation-interview-2026-12-01",
-    "public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29"
+    "public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29",
+    "yoeleo-original-g21-t47-size-table-2026-12-02"
   ],
-  "last_reviewed": "2026-12-01"
+  "last_reviewed": "2026-12-02"
 }
