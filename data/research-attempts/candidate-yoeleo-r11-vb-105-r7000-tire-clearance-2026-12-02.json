@@ -1,0 +1,39 @@
+{
+  "id": "candidate-yoeleo-r11-vb-105-r7000-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "yoeleo-r11-vb-105-r7000"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "found",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "YOELEO R11 VB T1000 rim-brake frameset maximum tire width",
+          "route": "Global YOELEO R11 VB technical specification and regional complete-bike identity match",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "Exact T1000 R11 VB manufacturer frame specification gives 30 mm; the 28C stock tire stays separate."
+        }
+      ]
+    }
+  },
+  "status": "found",
+  "accepted_source_ids": [
+    "yoeleo-r11-vb-manufacturer-clearance-2026-12-02",
+    "yoeleo-r11-vb-105-store-2026-12-01"
+  ],
+  "notes": "Exact T1000 R11 VB manufacturer frame specification gives 30 mm; the 28C stock tire stays separate."
+}

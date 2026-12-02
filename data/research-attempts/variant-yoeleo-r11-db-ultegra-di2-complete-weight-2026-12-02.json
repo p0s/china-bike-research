@@ -1,0 +1,36 @@
+{
+  "id": "variant-yoeleo-r11-db-ultegra-di2-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "variant",
+    "record_id": "yoeleo-r11-db-ultegra-di2"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "yoeleo-r11-db-ultegra-di2 exact complete-bike weight with size and components",
+          "route": "YOELEO global R11 DB exact twelve-speed Ultegra Di2 specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The manufacturer identifies the eight-series Ultegra Di2 build, C50 wheels and 28C Continental tires, and gives part weights without a whole-bike weight."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The manufacturer identifies the eight-series Ultegra Di2 build, C50 wheels and 28C Continental tires, and gives part weights without a whole-bike weight."
+}

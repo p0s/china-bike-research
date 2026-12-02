@@ -8,7 +8,7 @@
       "variants": 69,
       "prices": 146,
       "exchangeRates": 3,
-      "sources": 2362,
+      "sources": 2365,
       "images": 924,
       "videos": 276,
       "opinions": 14,
@@ -21,7 +21,7 @@
       "candidates": 298,
       "exclusions": 16,
       "research": 1,
-      "researchAttempts": 1853
+      "researchAttempts": 1865
     },
     "image_accuracy": {
       "exact-platform": 624,
@@ -2085,6 +2085,7 @@
       "sunpeed-invincible-2026-review-2026-08-30",
       "sunpeed-invincible-2026-smzdm-2026-08-30",
       "sunpeed-mars-a-pro-tmall-2026-10-24",
+      "sunpeed-space-export-bicycle-2026-12-02",
       "sunpeed-space-taobao-2026-10-24",
       "sunpeed-victory-e-2026-photo-source-2026-10-03",
       "sunpeed-victory-e-2026-tmall-2026-10-24",
@@ -2698,6 +2699,7 @@
       "yoeleo-r11-ultegra-di2-store-2026-12-01",
       "yoeleo-r11-vb-105-store-2026-12-01",
       "yoeleo-r11-vb-f-store-2026-12-01",
+      "yoeleo-r11-vb-manufacturer-clearance-2026-12-02",
       "yoeleo-r12-105-12-store-2026-12-01",
       "yoeleo-r12-105-di2-store-2026-12-01",
       "yoeleo-r12-di2-11-store-2026-12-01",
@@ -2709,6 +2711,7 @@
       "yoeleo-r12-ultegra-di2-store-2026-12-01",
       "yoeleo-r12-us-q-store-2026-12-01",
       "yoeleo-r21-store-2026-12-01",
+      "yoeleo-r9-bb86-editorial-clearance-2026-12-02",
       "yoeleo-r9-store-2026-12-01",
       "yoeleo-sat-c35-db-pro-nxt-sl2-official-2026-10-26",
       "yoeleo-sat-c45-db-pro-nxt-gravel-official-2026-10-20",
@@ -5701,6 +5704,8 @@
       "candidate-spect-mira-frame-stiffness-2026-08-30",
       "candidate-spect-mira-identity-source-2026-08-30",
       "candidate-spect-mira-tire-clearance-2026-08-30",
+      "candidate-sunpeed-space-complete-weight-2026-12-02",
+      "candidate-sunpeed-space-tire-clearance-2026-12-02",
       "candidate-sunpeed-victory-e-2026-complete-weight-2026-08-30",
       "candidate-sunpeed-victory-e-2026-drivetrain-2026-08-30",
       "candidate-sunpeed-victory-e-2026-frame-material-2026-08-30",
@@ -5999,6 +6004,8 @@
       "candidate-xlab-rs9-tire-clearance-2026-08-27",
       "candidate-xlab-rs9-tire-clearance-recheck-2026-09-24",
       "candidate-xlab-rs9-tire-clearance-recheck-2026-10-27",
+      "candidate-yoeleo-r11-vb-105-r7000-tire-clearance-2026-12-02",
+      "candidate-yoeleo-r9-db-frameset-tire-clearance-2026-12-02",
       "platform-af01-frame-material-2026-08-28",
       "platform-af01-frame-stiffness-2026-08-28",
       "platform-af01-frame-weight-2026-08-27",
@@ -6162,6 +6169,7 @@
       "platform-yoeleo-altera-g21-frame-weight-2026-08-27",
       "platform-yoeleo-altera-g21-geometry-2026-08-27",
       "platform-yoeleo-altera-g21-tire-clearance-2026-08-27",
+      "platform-yoeleo-t21-db-tire-clearance-2026-12-02",
       "variant-af01-frameset-price-2026-08-27",
       "variant-af01-frameset-price-2026-09-01",
       "variant-af01-frameset-purchase-route-2026-08-27",
@@ -6463,7 +6471,14 @@
       "variant-yoeleo-altera-g21-frameset-price-2026-08-28",
       "variant-yoeleo-altera-g21-frameset-price-2026-09-01",
       "variant-yoeleo-altera-g21-frameset-purchase-route-2026-08-28",
-      "variant-yoeleo-altera-g21-frameset-purchase-route-2026-09-01"
+      "variant-yoeleo-altera-g21-frameset-purchase-route-2026-09-01",
+      "variant-yoeleo-altera-g21-rival-xplr-axs-e1-complete-weight-2026-12-02",
+      "variant-yoeleo-r11-db-105-di2-complete-weight-2026-12-02",
+      "variant-yoeleo-r11-db-105-r7000-complete-weight-2026-12-02",
+      "variant-yoeleo-r11-db-ultegra-di2-complete-weight-2026-12-02",
+      "variant-yoeleo-r12-db-105-di2-complete-weight-2026-12-02",
+      "variant-yoeleo-r12-db-ultegra-di2-complete-weight-2026-12-02",
+      "variant-yoeleo-t21-db-105-di2-complete-weight-2026-12-02"
     ]
   },
   "meta_fields": [
@@ -34057,6 +34072,18 @@
         "type",
         "url"
       ],
+      "sunpeed-space-export-bicycle-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
       "sunpeed-space-taobao-2026-10-24": [
         "accessed_at",
         "language",
@@ -41735,6 +41762,18 @@
         "type",
         "url"
       ],
+      "yoeleo-r11-vb-manufacturer-clearance-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
       "yoeleo-r12-105-12-store-2026-12-01": [
         "accessed_at",
         "language",
@@ -41873,6 +41912,18 @@
         "reliability.identity",
         "reliability.price",
         "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-r9-bb86-editorial-clearance-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
         "reliability.specification",
         "title",
         "type",
@@ -97897,6 +97948,8 @@
         "brand_id",
         "facts.brakes",
         "facts.drivetrain",
+        "facts.export_build_fitted_tires",
+        "facts.export_build_weight",
         "facts.frame_material",
         "facts.wheels",
         "last_reviewed",
@@ -99579,6 +99632,8 @@
         "facts.frame_material",
         "facts.frame_weight_basis",
         "facts.frame_weight_g",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
         "facts.tires",
         "facts.wheels",
         "last_reviewed",
@@ -99718,6 +99773,8 @@
         "facts.frame_material",
         "facts.frame_weight_basis",
         "facts.frame_weight_g",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
         "facts.tires",
         "last_reviewed",
         "model_id",
@@ -122723,6 +122780,32 @@
         "target.record_id",
         "target.record_type"
       ],
+      "candidate-sunpeed-space-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "candidate-sunpeed-space-tire-clearance-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
       "candidate-sunpeed-victory-e-2026-complete-weight-2026-08-30": [
         "accepted_source_ids",
         "channels.public-post.attempts",
@@ -128501,6 +128584,34 @@
         "target.record_id",
         "target.record_type"
       ],
+      "candidate-yoeleo-r11-vb-105-r7000-tire-clearance-2026-12-02": [
+        "accepted_source_ids",
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "candidate-yoeleo-r9-db-frameset-tire-clearance-2026-12-02": [
+        "accepted_source_ids",
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
       "platform-af01-frame-material-2026-08-28": [
         "accepted_source_ids",
         "channels.web.attempts",
@@ -131448,6 +131559,19 @@
         "resolution.note",
         "resolution.resolved_at",
         "resolution.source_ids",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "platform-yoeleo-t21-db-tire-clearance-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
         "searched_at",
         "status",
         "target.record_id",
@@ -136763,6 +136887,97 @@
         "status",
         "target.record_id",
         "target.record_type"
+      ],
+      "variant-yoeleo-altera-g21-rival-xplr-axs-e1-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "variant-yoeleo-r11-db-105-di2-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "variant-yoeleo-r11-db-105-r7000-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "variant-yoeleo-r11-db-ultegra-di2-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "variant-yoeleo-r12-db-105-di2-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "variant-yoeleo-r12-db-ultegra-di2-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
+      ],
+      "variant-yoeleo-t21-db-105-di2-complete-weight-2026-12-02": [
+        "channels.public-post.status",
+        "channels.web.attempts",
+        "channels.web.status",
+        "field",
+        "notes",
+        "priority",
+        "required_channels",
+        "searched_at",
+        "status",
+        "target.record_id",
+        "target.record_type"
       ]
     }
   },
@@ -140359,6 +140574,7 @@
       "sunpeed-invincible-2026-review-2026-08-30": [],
       "sunpeed-invincible-2026-smzdm-2026-08-30": [],
       "sunpeed-mars-a-pro-tmall-2026-10-24": [],
+      "sunpeed-space-export-bicycle-2026-12-02": [],
       "sunpeed-space-taobao-2026-10-24": [],
       "sunpeed-victory-e-2026-photo-source-2026-10-03": [],
       "sunpeed-victory-e-2026-tmall-2026-10-24": [],
@@ -140972,6 +141188,7 @@
       "yoeleo-r11-ultegra-di2-store-2026-12-01": [],
       "yoeleo-r11-vb-105-store-2026-12-01": [],
       "yoeleo-r11-vb-f-store-2026-12-01": [],
+      "yoeleo-r11-vb-manufacturer-clearance-2026-12-02": [],
       "yoeleo-r12-105-12-store-2026-12-01": [],
       "yoeleo-r12-105-di2-store-2026-12-01": [],
       "yoeleo-r12-di2-11-store-2026-12-01": [],
@@ -140983,6 +141200,7 @@
       "yoeleo-r12-ultegra-di2-store-2026-12-01": [],
       "yoeleo-r12-us-q-store-2026-12-01": [],
       "yoeleo-r21-store-2026-12-01": [],
+      "yoeleo-r9-bb86-editorial-clearance-2026-12-02": [],
       "yoeleo-r9-store-2026-12-01": [],
       "yoeleo-sat-c35-db-pro-nxt-sl2-official-2026-10-26": [],
       "yoeleo-sat-c45-db-pro-nxt-gravel-official-2026-10-20": [],
@@ -150033,6 +150251,7 @@
       "sunpeed-space": [
         "brand_id=sunpeed",
         "model_id=sunpeed-space",
+        "source_ids=sunpeed-space-export-bicycle-2026-12-02",
         "source_ids=sunpeed-space-taobao-2026-10-24"
       ],
       "sunpeed-victory-e-2026": [
@@ -150603,7 +150822,8 @@
       "yoeleo-r11-vb-105-r7000": [
         "model_id=yoeleo-r11-vb",
         "source_ids=ecb-reference-rates-2026-11-30",
-        "source_ids=yoeleo-r11-vb-105-store-2026-12-01"
+        "source_ids=yoeleo-r11-vb-105-store-2026-12-01",
+        "source_ids=yoeleo-r11-vb-manufacturer-clearance-2026-12-02"
       ],
       "yoeleo-r11-vb-frameset": [
         "model_id=yoeleo-r11-vb",
@@ -150623,6 +150843,7 @@
       "yoeleo-r9-db-frameset": [
         "model_id=yoeleo-r9-db-frameset",
         "source_ids=ecb-reference-rates-2026-11-30",
+        "source_ids=yoeleo-r9-bb86-editorial-clearance-2026-12-02",
         "source_ids=yoeleo-r9-store-2026-12-01"
       ],
       "yoeleo-zen-rs-sl-frameset": [
@@ -155267,6 +155488,12 @@
         "resolution.source_ids=spect-mira-cyclistshub-clearance-recheck-2026-09-25",
         "target.record_id=spect-mira"
       ],
+      "candidate-sunpeed-space-complete-weight-2026-12-02": [
+        "target.record_id=sunpeed-space"
+      ],
+      "candidate-sunpeed-space-tire-clearance-2026-12-02": [
+        "target.record_id=sunpeed-space"
+      ],
       "candidate-sunpeed-victory-e-2026-complete-weight-2026-08-30": [
         "resolution.source_ids=sunpeed-victory-expert-bikewhat-2026-08-30",
         "resolution.source_ids=sunpeed-victory-expert-brasil-2026-08-30",
@@ -156442,6 +156669,12 @@
         "resolution.source_ids=xlab-rs9-official-cn-spec-recheck-2026-10-27",
         "target.record_id=xlab-rs9"
       ],
+      "candidate-yoeleo-r11-vb-105-r7000-tire-clearance-2026-12-02": [
+        "target.record_id=yoeleo-r11-vb-105-r7000"
+      ],
+      "candidate-yoeleo-r9-db-frameset-tire-clearance-2026-12-02": [
+        "target.record_id=yoeleo-r9-db-frameset"
+      ],
       "platform-af01-frame-material-2026-08-28": [
         "resolution.source_ids=af01-official-recheck-2026-09-23",
         "target.record_id=af01"
@@ -157043,6 +157276,9 @@
         "resolution.source_ids=yoeleo-altera-g21-official-2026-08-16",
         "resolution.source_ids=yoeleo-altera-g21-official-recheck-2026-09-23",
         "target.record_id=yoeleo-altera-g21"
+      ],
+      "platform-yoeleo-t21-db-tire-clearance-2026-12-02": [
+        "target.record_id=yoeleo-t21-db"
       ],
       "variant-af01-frameset-price-2026-08-27": [
         "target.record_id=af01-frameset"
@@ -158178,6 +158414,27 @@
         "resolution.source_ids=yoeleo-altera-g21-artisan-black-current-2026-09-25",
         "resolution.source_ids=yoeleo-altera-g21-collection-current-2026-09-25",
         "target.record_id=yoeleo-altera-g21-frameset"
+      ],
+      "variant-yoeleo-altera-g21-rival-xplr-axs-e1-complete-weight-2026-12-02": [
+        "target.record_id=yoeleo-altera-g21-rival-xplr-axs-e1"
+      ],
+      "variant-yoeleo-r11-db-105-di2-complete-weight-2026-12-02": [
+        "target.record_id=yoeleo-r11-db-105-di2"
+      ],
+      "variant-yoeleo-r11-db-105-r7000-complete-weight-2026-12-02": [
+        "target.record_id=yoeleo-r11-db-105-r7000"
+      ],
+      "variant-yoeleo-r11-db-ultegra-di2-complete-weight-2026-12-02": [
+        "target.record_id=yoeleo-r11-db-ultegra-di2"
+      ],
+      "variant-yoeleo-r12-db-105-di2-complete-weight-2026-12-02": [
+        "target.record_id=yoeleo-r12-db-105-di2"
+      ],
+      "variant-yoeleo-r12-db-ultegra-di2-complete-weight-2026-12-02": [
+        "target.record_id=yoeleo-r12-db-ultegra-di2"
+      ],
+      "variant-yoeleo-t21-db-105-di2-complete-weight-2026-12-02": [
+        "target.record_id=yoeleo-t21-db-105-di2"
       ]
     }
   },
@@ -172110,6 +172367,14 @@
         "specification": 3
       }
     },
+    "sunpeed-space-export-bicycle-2026-12-02": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": -1,
+        "specification": 1
+      }
+    },
     "sunpeed-space-taobao-2026-10-24": {
       "minimum_type_tier": 1,
       "minimum_reliability": {
@@ -177118,6 +177383,14 @@
         "specification": 3
       }
     },
+    "yoeleo-r11-vb-manufacturer-clearance-2026-12-02": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": -1,
+        "specification": 3
+      }
+    },
     "yoeleo-r12-105-12-store-2026-12-01": {
       "minimum_type_tier": 3,
       "minimum_reliability": {
@@ -177214,6 +177487,14 @@
         "identity": 3,
         "price": 3,
         "route": 1,
+        "specification": 1
+      }
+    },
+    "yoeleo-r9-bb86-editorial-clearance-2026-12-02": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": -1,
         "specification": 1
       }
     },
@@ -226524,6 +226805,26 @@
         "spect-mira-cyclistshub-clearance-recheck-2026-09-25"
       ]
     },
+    "candidate-sunpeed-space-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"SUNPEED SPACE 27.5 18-speed mainland complete weight with front rack and mudguards\",\"SUNPEED exact model wholesale equipment and net-weight table\",\"no-result\",\"2026-12-02\",\"The export build is listed at 13.3 kg net, with no sample size or confirmation that the mainland rack and mudguards are included. The domestic build weight remains unverified.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
+    "candidate-sunpeed-space-tire-clearance-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"SUNPEED SPACE 27.5 urban maximum tire width separate from fitted size\",\"SUNPEED exact 18-speed export catalogue listing\",\"no-result\",\"2026-12-02\",\"Manufacturer records a fitted 27.5×1.95-inch Chaoyang tire and publishes no maximum.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
     "candidate-sunpeed-victory-e-2026-complete-weight-2026-08-30": {
       "channel_attempt_counts": {
         "public-post": 15,
@@ -239514,6 +239815,33 @@
         "xlab-rs9-official-cn-spec-recheck-2026-10-27"
       ]
     },
+    "candidate-yoeleo-r11-vb-105-r7000-tire-clearance-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"YOELEO R11 VB T1000 rim-brake frameset maximum tire width\",\"Global YOELEO R11 VB technical specification and regional complete-bike identity match\",\"found\",\"2026-12-02\",\"Exact T1000 R11 VB manufacturer frame specification gives 30 mm; the 28C stock tire stays separate.\",null]"
+      ],
+      "accepted_source_ids": [
+        "yoeleo-r11-vb-105-store-2026-12-01",
+        "yoeleo-r11-vb-manufacturer-clearance-2026-12-02"
+      ]
+    },
+    "candidate-yoeleo-r9-db-frameset-tire-clearance-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 2
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"YOELEO R9 DB original BB86 1170 g maximum tire clearance\",\"YOELEO Indonesia original R9 package table\",\"no-result\",\"2026-12-02\",\"Regional listing identifies BB86 and 1,170 ±30 g at 54 cm, with a 700×28C specification but no explicit maximum.\",null]",
+        "[\"web\",2,\"Original YOELEO R9 disc BB86 max clearance specialist comparison\",\"Cyclists Hub exact R9 DB generation comparison\",\"found\",\"2026-12-02\",\"The comparison explicitly reports 28 mm maximum for the original BB86 disc R9, matching the model identification of the regional listing.\",null]"
+      ],
+      "accepted_source_ids": [
+        "yoeleo-r9-bb86-editorial-clearance-2026-12-02",
+        "yoeleo-r9-store-2026-12-01"
+      ]
+    },
     "platform-af01-frame-material-2026-08-28": {
       "channel_attempt_counts": {
         "web": 1
@@ -245023,6 +245351,17 @@
         "yoeleo-altera-g21-official-2026-08-16",
         "yoeleo-altera-g21-official-recheck-2026-09-23"
       ]
+    },
+    "platform-yoeleo-t21-db-tire-clearance-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 2
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"YOELEO T21 DB disc frame maximum tire width separate from stock tire\",\"YOELEO Canada T21 complete bicycle specification\",\"no-result\",\"2026-12-02\",\"The product BOM states 700×28C as fitted. It does not state maximum clearance.\",null]",
+        "[\"web\",2,\"YOELEO T21 DB maximum 700C tire width original TT configuration\",\"Bike Insights T21 2024 geometry table\",\"no-result\",\"2026-12-02\",\"The diagram uses nominal 28 mm as the modeled tire; it gives no maximum clearance or measured gap.\",null]"
+      ],
+      "accepted_source_ids": []
     },
     "variant-af01-frameset-price-2026-08-27": {
       "channel_attempt_counts": {
@@ -252860,6 +253199,77 @@
         "yoeleo-altera-g21-collection-current-2026-09-01",
         "yoeleo-altera-g21-collection-current-2026-09-25"
       ]
+    },
+    "variant-yoeleo-altera-g21-rival-xplr-axs-e1-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 2
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"yoeleo-altera-g21-rival-xplr-axs-e1 exact complete-bike weight with size and components\",\"YOELEO Canada Altera G21 exact Rival AXS complete-build listing\",\"no-result\",\"2026-12-02\",\"The manufacturer’s regional storefront does not give a complete weight for the 1×13 Rival trim with Kenda tires.\",null]",
+        "[\"web\",2,\"YOELEO Altera G21 Rival 1x13 weight size 54\",\"Cyclists Hub size-54 weighed personal Altera with disclosed equipment\",\"no-result\",\"2026-12-02\",\"The size-54 reviewer’s measured ~8.2 kg includes Assioma DUO pedals and uses Tufo Thundero 43 mm tires. The stock Kenda-equipped build remains unverified; the weighed configuration is linked in rider evidence.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
+    "variant-yoeleo-r11-db-105-di2-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"yoeleo-r11-db-105-di2 exact complete-bike weight with size and components\",\"YOELEO Canada R11 DB 105 Di2 retail specification\",\"no-result\",\"2026-12-02\",\"The 105 Di2 build lists Qiankun 50 mm wheels and 28C Continental tires; no weight for the assembled bike is stated.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
+    "variant-yoeleo-r11-db-105-r7000-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"yoeleo-r11-db-105-r7000 exact complete-bike weight with size and components\",\"YOELEO global R11 DB STD Shimano R7000 retail specification\",\"no-result\",\"2026-12-02\",\"The R7000 build lists C50 DB PRO NxT SL2 and 28C Continental tires. Published weights describe parts, including the 49 cm bare frame, and do not give an assembled total.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
+    "variant-yoeleo-r11-db-ultegra-di2-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"yoeleo-r11-db-ultegra-di2 exact complete-bike weight with size and components\",\"YOELEO global R11 DB exact twelve-speed Ultegra Di2 specification\",\"no-result\",\"2026-12-02\",\"The manufacturer identifies the eight-series Ultegra Di2 build, C50 wheels and 28C Continental tires, and gives part weights without a whole-bike weight.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
+    "variant-yoeleo-r12-db-105-di2-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"yoeleo-r12-db-105-di2 exact complete-bike weight with size and components\",\"YOELEO global exact Shimano 105 R7150 R12 retail specification\",\"no-result\",\"2026-12-02\",\"The complete model page gives frame weight by finish and size and a fork weight. The Shimano 105 Di2 build with C50 wheels has no assembled total.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
+    "variant-yoeleo-r12-db-ultegra-di2-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"yoeleo-r12-db-ultegra-di2 exact complete-bike weight with size and components\",\"YOELEO global exact twelve-speed Ultegra R12 retail specification\",\"no-result\",\"2026-12-02\",\"The stock R8170 and C50 package includes 28C Continental Grand Sport Race tires. No comparable total with size and equipment is stated.\",null]"
+      ],
+      "accepted_source_ids": []
+    },
+    "variant-yoeleo-t21-db-105-di2-complete-weight-2026-12-02": {
+      "channel_attempt_counts": {
+        "public-post": 0,
+        "web": 1
+      },
+      "attempt_entries": [
+        "[\"web\",1,\"yoeleo-t21-db-105-di2 exact complete-bike weight with size and components\",\"YOELEO Canada T21 DB Di2 retail complete bike specification\",\"no-result\",\"2026-12-02\",\"The exact size-54 Shimano 105 Di2 build lists C50 DB PRO NxT wheels and 28C Continental tires. It has no whole-bike weight.\",null]"
+      ],
+      "accepted_source_ids": []
     }
   },
   "images": {

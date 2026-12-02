@@ -1,0 +1,36 @@
+{
+  "id": "candidate-sunpeed-space-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "sunpeed-space"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "SUNPEED SPACE 27.5 18-speed mainland complete weight with front rack and mudguards",
+          "route": "SUNPEED exact model wholesale equipment and net-weight table",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The export build is listed at 13.3 kg net, with no sample size or confirmation that the mainland rack and mudguards are included. The domestic build weight remains unverified."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The export build is listed at 13.3 kg net, with no sample size or confirmation that the mainland rack and mudguards are included. The domestic build weight remains unverified."
+}

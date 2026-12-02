@@ -1,0 +1,44 @@
+{
+  "id": "variant-yoeleo-altera-g21-rival-xplr-axs-e1-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "variant",
+    "record_id": "yoeleo-altera-g21-rival-xplr-axs-e1"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "yoeleo-altera-g21-rival-xplr-axs-e1 exact complete-bike weight with size and components",
+          "route": "YOELEO Canada Altera G21 exact Rival AXS complete-build listing",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The manufacturer’s regional storefront does not give a complete weight for the 1×13 Rival trim with Kenda tires."
+        },
+        {
+          "attempt": 2,
+          "query": "YOELEO Altera G21 Rival 1x13 weight size 54",
+          "route": "Cyclists Hub size-54 weighed personal Altera with disclosed equipment",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The size-54 reviewer’s measured ~8.2 kg includes Assioma DUO pedals and uses Tufo Thundero 43 mm tires. The stock Kenda-equipped build remains unverified; the weighed configuration is linked in rider evidence."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The size-54 reviewer’s measured ~8.2 kg includes Assioma DUO pedals and uses Tufo Thundero 43 mm tires. The stock Kenda-equipped build remains unverified; the weighed configuration is linked in rider evidence."
+}
