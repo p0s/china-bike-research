@@ -1,0 +1,47 @@
+{
+  "id": "candidate-yoeleo-r9-db-frameset-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "yoeleo-r9-db-frameset"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "found",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "YOELEO R9 DB original BB86 1170 g maximum tire clearance",
+          "route": "YOELEO Indonesia original R9 package table",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "Regional listing identifies BB86 and 1,170 ±30 g at 54 cm, with a 700×28C specification but no explicit maximum."
+        },
+        {
+          "attempt": 2,
+          "query": "Original YOELEO R9 disc BB86 max clearance specialist comparison",
+          "route": "Cyclists Hub exact R9 DB generation comparison",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "The comparison explicitly reports 28 mm maximum for the original BB86 disc R9, matching the model identification of the regional listing."
+        }
+      ]
+    }
+  },
+  "status": "found",
+  "accepted_source_ids": [
+    "yoeleo-r9-bb86-editorial-clearance-2026-12-02",
+    "yoeleo-r9-store-2026-12-01"
+  ],
+  "notes": "The comparison explicitly reports 28 mm maximum for the original BB86 disc R9, matching the model identification of the regional listing."
+}

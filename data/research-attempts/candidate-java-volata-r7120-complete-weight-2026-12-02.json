@@ -1,0 +1,36 @@
+{
+  "id": "candidate-java-volata-r7120-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "java-volata-r7120"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "JAVA J-Air Volata R7120 complete weight size and wheel setup",
+          "route": "UAEcycle 105 R7120 specifications and size-48 bike weight",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The UAE dealer reports 8.8 kg for the specified regional build. The mainland edition and wheels have not been confirmed."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The UAE dealer reports 8.8 kg for the specified regional build. The mainland edition and wheels have not been confirmed."
+}

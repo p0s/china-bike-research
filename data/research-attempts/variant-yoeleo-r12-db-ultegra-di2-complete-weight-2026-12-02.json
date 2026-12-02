@@ -1,0 +1,36 @@
+{
+  "id": "variant-yoeleo-r12-db-ultegra-di2-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "variant",
+    "record_id": "yoeleo-r12-db-ultegra-di2"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "yoeleo-r12-db-ultegra-di2 exact complete-bike weight with size and components",
+          "route": "YOELEO global exact twelve-speed Ultegra R12 retail specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The stock R8170 and C50 package includes 28C Continental Grand Sport Race tires. No comparable total with size and equipment is stated."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The stock R8170 and C50 package includes 28C Continental Grand Sport Race tires. No comparable total with size and equipment is stated."
+}

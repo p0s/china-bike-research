@@ -19,7 +19,10 @@
     "frame_weight_g": 950,
     "frame_weight_basis": "50 cm frame on the dealer build sheet; whole-bike weight unknown.",
     "wheels": "SAT C50 DB STD base option",
-    "tires": "Continental Grand Sport Race 700×28C"
+    "tires": "Continental Grand Sport Race 700×28C",
+    "tire_clearance_mm": 32,
+    "tire_clearance_basis": "Cyclists Hub reports a 32 mm maximum for the original T800 R12 DB with 11-speed Ultegra Di2. The Indonesian build ships with 28C tires.",
+    "reviewed_pro_wheel_build_weight": "Cyclists Hub reports 8.0 kg without pedals for a size-56 R12 DB with 11-speed Ultegra Di2 and SAT C50 PRO wheels. The Indonesian base build uses C50 STD wheels."
   },
   "comparison_eligibility": {
     "builder_base": false,
@@ -30,10 +33,11 @@
   "source_url": "https://www.yoeleo-indonesia.com/product--r12-di2-aero-disc-brake-carbon-road-bike-695",
   "source_ids": [
     "yoeleo-r12-di2-11-store-2026-12-01",
-    "ecb-reference-rates-2026-11-30"
+    "ecb-reference-rates-2026-11-30",
+    "yoeleo-legacy-r12-11spd-road-review-2026-12-02"
   ],
   "source_note": "This regional 11-speed Ultegra Di2 build uses R8070 controls, R8050 derailleurs and an 11–28 cassette. Its base wheel package is the SAT C50 DB STD.",
-  "last_reviewed": "2026-12-01",
+  "last_reviewed": "2026-12-02",
   "official_price": {
     "currency": "CNY",
     "observed_at": "2026-12-01",

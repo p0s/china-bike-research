@@ -1,0 +1,36 @@
+{
+  "id": "candidate-xlab-rt8-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "xlab-rt8"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "xlab-rt8 exact tire-clearance with manufacturing generation and size",
+          "route": "X-LAB support fitment table and Bike Insights exact RT8 geometry",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The indexed 32 mm figure is a modeled tire dimension and is not labeled as a maximum. The manufacturer chart does not include the RT8."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The indexed 32 mm figure is a modeled tire dimension and is not labeled as a maximum. The manufacturer chart does not include the RT8."
+}

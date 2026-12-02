@@ -1,0 +1,39 @@
+{
+  "id": "candidate-pardus-super-al-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "pardus-super-al"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "found",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "PARDUS Super AL L-TWOO R9 PW-5 complete-bike weight size M",
+          "route": "888BIKE Super AL R9 detailed build table matched to mainland PARDUS R9",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "Approximate 10.2 kg in size M for the CST-equipped R9 build. The overview supplies a broader 10.2–10.6 kg approximation."
+        }
+      ]
+    }
+  },
+  "status": "found",
+  "accepted_source_ids": [
+    "pardus-super-al-r9-dealer-complete-weight-2026-12-02",
+    "pardus-super-al-r9-china-spec-2026-12-02"
+  ],
+  "notes": "Approximate 10.2 kg in size M for the CST-equipped R9 build. The overview supplies a broader 10.2–10.6 kg approximation."
+}

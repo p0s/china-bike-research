@@ -1,0 +1,48 @@
+{
+  "id": "candidate-sunpeed-mars-a-pro-2026-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "sunpeed-mars-a-pro-2026"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "found",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "2026 SUNPEED Mars-A Pro SENSAH Empire Pro complete bike net weight",
+          "route": "888BIKE exact 2026 Mars-A Pro versus base trim comparison",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "The regional spec assigns 9.3 kg to the exact 2×12 Pro package rather than the 2×10 base build."
+        },
+        {
+          "attempt": 2,
+          "query": "SUNPEED Mars-A Pro Empire Pro 12S size XS net weight",
+          "route": "SUNPEED Russia Mars-A Pro net weight section",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "The regional catalog confirms 9.3 kg net for size XS and identifies the Empire Pro drivetrain and hydraulic brakes."
+        }
+      ]
+    }
+  },
+  "status": "found",
+  "accepted_source_ids": [
+    "sunpeed-mars-a-pro-888bike-complete-weight-2026-12-02",
+    "sunpeed-mars-a-pro-russia-xs-2026-12-02",
+    "sunpeed-mars-a-pro-tmall-2026-10-24"
+  ],
+  "notes": "The regional catalog confirms 9.3 kg net for size XS and identifies the Empire Pro drivetrain and hydraulic brakes."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "variant-yoeleo-r11-db-105-di2-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "variant",
+    "record_id": "yoeleo-r11-db-105-di2"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "yoeleo-r11-db-105-di2 exact complete-bike weight with size and components",
+          "route": "YOELEO Canada R11 DB 105 Di2 retail specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The 105 Di2 build lists Qiankun 50 mm wheels and 28C Continental tires; no weight for the assembled bike is stated."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The 105 Di2 build lists Qiankun 50 mm wheels and 28C Continental tires; no weight for the assembled bike is stated."
+}

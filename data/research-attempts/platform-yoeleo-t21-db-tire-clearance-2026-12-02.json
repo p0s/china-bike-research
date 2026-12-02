@@ -1,0 +1,44 @@
+{
+  "id": "platform-yoeleo-t21-db-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "platform",
+    "record_id": "yoeleo-t21-db"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "YOELEO T21 DB disc frame maximum tire width separate from stock tire",
+          "route": "YOELEO Canada T21 complete bicycle specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The product BOM states 700×28C as fitted. It does not state maximum clearance."
+        },
+        {
+          "attempt": 2,
+          "query": "YOELEO T21 DB maximum 700C tire width original TT configuration",
+          "route": "Bike Insights T21 2024 geometry table",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The diagram uses nominal 28 mm as the modeled tire; it gives no maximum clearance or measured gap."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The diagram uses nominal 28 mm as the modeled tire; it gives no maximum clearance or measured gap."
+}

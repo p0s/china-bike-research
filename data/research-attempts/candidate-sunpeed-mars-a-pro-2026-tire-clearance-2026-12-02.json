@@ -1,0 +1,36 @@
+{
+  "id": "candidate-sunpeed-mars-a-pro-2026-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "sunpeed-mars-a-pro-2026"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "2026 SUNPEED Mars-A PRO exact hydraulic frame maximum tire width",
+          "route": "SUNPEED Russia Mars-A Pro frame, fork and tire table",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The catalog specifies factory 700×28C without stating a frame limit."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The catalog specifies factory 700×28C without stating a frame limit."
+}

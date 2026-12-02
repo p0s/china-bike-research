@@ -1,0 +1,36 @@
+{
+  "id": "candidate-yoeleo-r12-db-ultegra-di2-r8070-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "yoeleo-r12-db-ultegra-di2-r8070"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "YOELEO original R12 DB 11-speed Ultegra R8070 Di2 C50 STD complete bike weight",
+          "route": "Cyclists Hub first-hand size-56 legacy R12 DB weight comparison",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "8.0 kg without pedals applies to the original PRO-wheel review bike. The STD-wheeled Indonesian package remains unverified."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "8.0 kg without pedals applies to the original PRO-wheel review bike. The STD-wheeled Indonesian package remains unverified."
+}

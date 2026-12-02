@@ -1,0 +1,36 @@
+{
+  "id": "variant-yoeleo-r11-db-105-r7000-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "variant",
+    "record_id": "yoeleo-r11-db-105-r7000"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "yoeleo-r11-db-105-r7000 exact complete-bike weight with size and components",
+          "route": "YOELEO global R11 DB STD Shimano R7000 retail specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The R7000 build lists C50 DB PRO NxT SL2 and 28C Continental tires. Published weights describe parts, including the 49 cm bare frame, and do not give an assembled total."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The R7000 build lists C50 DB PRO NxT SL2 and 28C Continental tires. Published weights describe parts, including the 49 cm bare frame, and do not give an assembled total."
+}

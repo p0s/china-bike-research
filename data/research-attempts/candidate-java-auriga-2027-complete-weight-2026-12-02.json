@@ -1,0 +1,36 @@
+{
+  "id": "candidate-java-auriga-2027-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "java-auriga-2027"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "java-auriga-2027 exact stock complete-bike weight, size and equipment",
+          "route": "JAVA global AURIGA-CF and current mainland RX listings",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "JAVA identifies an alloy-and-carbon-fork L-TWOO RX build. Its specifications give no whole-bike weight or maximum clearance for the 2027 trim. The reported 2026 weight is a different model year."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "JAVA identifies an alloy-and-carbon-fork L-TWOO RX build. Its specifications give no whole-bike weight or maximum clearance for the 2027 trim. The reported 2026 weight is a different model year."
+}

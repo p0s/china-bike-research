@@ -1,0 +1,36 @@
+{
+  "id": "candidate-sunpeed-space-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "sunpeed-space"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "SUNPEED SPACE 27.5 urban maximum tire width separate from fitted size",
+          "route": "SUNPEED exact 18-speed export catalogue listing",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "Manufacturer records a fitted 27.5×1.95-inch Chaoyang tire and publishes no maximum."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "Manufacturer records a fitted 27.5×1.95-inch Chaoyang tire and publishes no maximum."
+}

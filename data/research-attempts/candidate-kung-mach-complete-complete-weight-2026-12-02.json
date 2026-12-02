@@ -1,0 +1,36 @@
+{
+  "id": "candidate-kung-mach-complete-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "kung-mach-complete"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "kung-mach-complete exact complete-weight with manufacturing generation and size",
+          "route": "KUNG Mach 105 build dossier and exact wheel package check",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The candidate’s first-hand build reference reports both a size-L and size-XS build as just under 8 kg without equipment or a precise figure. No stock weight was verified."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The candidate’s first-hand build reference reports both a size-L and size-XS build as just under 8 kg without equipment or a precise figure. No stock weight was verified."
+}

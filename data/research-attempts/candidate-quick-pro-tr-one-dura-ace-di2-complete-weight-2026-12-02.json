@@ -1,0 +1,36 @@
+{
+  "id": "candidate-quick-pro-tr-one-dura-ace-di2-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "quick-pro-tr-one-dura-ace-di2"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "Quick Pro TR:ONE Dura-Ace Di2 RORE 88 and disc rear assembled weight",
+          "route": "Ride In Style Dura-Ace model specifications",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The listed component weights describe frame, fork and seatpost. No assembled weight is stated for the Dura-Ace TT build."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The listed component weights describe frame, fork and seatpost. No assembled weight is stated for the Dura-Ace TT build."
+}
