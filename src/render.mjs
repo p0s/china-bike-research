@@ -1900,7 +1900,7 @@ export function renderCandidateModel(ctx, entry) {
     ${candidateAlternativeBuilds(entry)}${otherPlatformBuilds(ctx, entry.candidate.model_id, entry.candidate.id)}
     <section class="model-prices" id="price-records" aria-labelledby="price-records-title"><h2 id="price-records-title">Price history</h2>${entry.price || candidate.prior_price_observations?.length ? priceHistoryTable([
       ...(entry.price ? [{ date: entry.price.observed_at, amount: formatPrice(entry.price), type: [candidatePriceRecordLabel(entry)], conditions: [entry.price.original_currency ? `${entry.price.original_amount} ${entry.price.original_currency} · ${entry.price.conversion_rate_cny_per_original_unit} CNY/${entry.price.original_currency} · ${entry.price.conversion_rate_date}` : '', entry.price.price_basis, entry.price.conditions].filter(Boolean).join(' · ') }] : []),
-      ...(candidate.prior_price_observations ?? []).map((prior) => ({ date: prior.observed_at, amount: formatPrice(prior), type: ['Historical reference', prior.price_type === 'official-conflict' ? 'Official price conflict' : ''].filter(Boolean), conditions: prior.price_basis ?? '' }))
+      ...[...(entry.previousPrices ?? []), ...(candidate.prior_price_observations ?? [])].map((prior) => ({ date: prior.observed_at, amount: formatPrice(prior), type: ['Historical reference', prior.price_type === 'official-conflict' ? 'Official price conflict' : '', prior.conditional ? 'Conditional' : ''].filter(Boolean), conditions: prior.price_basis ?? prior.conditions ?? '' }))
     ]) : '<p class="source-intro">A current price is not recorded.</p>'}</section>
     ${candidateGeometry(facts)}
     ${relatedArticleLinks(ctx, candidate.id)}

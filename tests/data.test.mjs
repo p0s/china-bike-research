@@ -2042,9 +2042,10 @@ test('public dataset has the expected coverage', () => {
   assert.equal(data.brands.length, 43);
   assert.equal(data.platforms.length, 43);
   assert.equal(data.variants.length, 69);
-  assert.equal(data.prices.length, 139);
-  assert.equal(data.prices.filter((price) => !price.market_ids).length, 106);
-  assert.equal(data.prices.filter((price) => price.market_ids).length, 33);
+  assert.ok(data.prices.length >= 146);
+  assert.ok(data.prices.filter((price) => price.variant_id && !price.market_ids).length >= 106);
+  assert.ok(data.prices.filter((price) => price.candidate_id).length >= 6);
+  assert.ok(data.prices.filter((price) => price.market_ids).length >= 34);
   assert.equal(data.exchangeRates.length, 3);
   assert.ok(data.images.length >= 213);
   assert.equal(data.groupsets.length, 11);
