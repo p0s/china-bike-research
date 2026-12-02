@@ -1,0 +1,48 @@
+{
+  "id": "candidate-sunpeed-galaxy-2026-r7120-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "sunpeed-galaxy-2026-r7120"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "found",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "SUNPEED Galaxy 2026 Shimano 105 R7120 exact size-XS stock weight",
+          "route": "SUNPEED exact 2026 105 R7120 mainland product specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The manufacturer confirms the exact 105 R7120 hydraulic trim, leaving its complete weight unstated."
+        },
+        {
+          "attempt": 2,
+          "query": "2026 SUNPEED GALAXY 105 R7120 size XS complete weight separately from SPORT Tiagra 4720",
+          "route": "888BIKE named 105 versus Tiagra 2026 size-XS table",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "The dealer row explicitly identifies the 105 R7120 package at approximately 9.3 kg in XS and separately names the 9.7 kg Tiagra build."
+        }
+      ]
+    }
+  },
+  "status": "found",
+  "accepted_source_ids": [
+    "sunpeed-galaxy-2026-r7120-manufacturer-2026-12-02",
+    "sunpeed-galaxy-2026-r7120-888bike-weight-2026-12-02",
+    "sunpeed-galaxy-2026-tmall-2026-10-24"
+  ],
+  "notes": "The dealer row explicitly identifies the 105 R7120 package at approximately 9.3 kg in XS and separately names the 9.7 kg Tiagra build."
+}

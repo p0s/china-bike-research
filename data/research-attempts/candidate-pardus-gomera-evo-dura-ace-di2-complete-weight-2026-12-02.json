@@ -1,0 +1,36 @@
+{
+  "id": "candidate-pardus-gomera-evo-dura-ace-di2-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "pardus-gomera-evo-dura-ace-di2"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "PARDUS original Gomera EVO TT Dura-Ace Di2 whole-bike weight",
+          "route": "UAEcycle exact Gomera EVO TT Dura-Ace parts list",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The technical table specifies the frame and components but gives no whole-bike weight with a stated sample size."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The technical table specifies the frame and components but gives no whole-bike weight with a stated sample size."
+}

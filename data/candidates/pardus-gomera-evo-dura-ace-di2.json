@@ -7,7 +7,9 @@
   "type": "complete-bike",
   "why_interesting": "Official triathlon/TT complete listed with Dura-Ace Di2; geometry is published but the wider component list is not.",
   "facts": {
-    "drivetrain": "Shimano Dura-Ace Di2 (per title)"
+    "drivetrain": "Shimano Dura-Ace Di2 (per title)",
+    "tire_clearance_mm": 28,
+    "tire_clearance_basis": "UAEcycle’s specification for the original Gomera EVO TT Dura-Ace build gives 28C maximum at both frame and fork."
   },
   "missing": [
     "Wheels, cockpit and full component list",
@@ -16,7 +18,8 @@
   ],
   "status": "taobao-listing-observed",
   "source_ids": [
-    "pardus-gomera-evo-tmall-2026-10-24"
+    "pardus-gomera-evo-tmall-2026-10-24",
+    "pardus-gomera-evo-tt-28c-uae-2026-12-02"
   ],
   "observed_at": "2026-10-24",
   "observed_price": {
@@ -29,5 +32,5 @@
     "observation_count": 1
   },
   "source_url": "https://detail.tmall.com/item.htm?id=879790225551",
-  "last_reviewed": "2026-10-24"
+  "last_reviewed": "2026-12-02"
 }

@@ -1,0 +1,36 @@
+{
+  "id": "candidate-pardus-robin-evo-force-axs-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "pardus-robin-evo-force-axs"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "pardus-robin-evo-force-axs exact stock complete-bike weight, size and equipment",
+          "route": "PARDUS mainland retail Robin EVO Force eTap AXS table and global Robin Evo",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The original Force eTap AXS launch and global listing are insufficient to identify the 2026 third-generation Zipp 303 S package. The domestic record specifies a size-M frame weight and 28C fitted tires."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The original Force eTap AXS launch and global listing are insufficient to identify the 2026 third-generation Zipp 303 S package. The domestic record specifies a size-M frame weight and 28C fitted tires."
+}

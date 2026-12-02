@@ -1,0 +1,39 @@
+{
+  "id": "candidate-pardus-gomera-evo-dura-ace-di2-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "pardus-gomera-evo-dura-ace-di2"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "found",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "PARDUS original Gomera EVO TT R9250 maximum front and rear clearance",
+          "route": "UAEcycle exact Gomera EVO TT Dura-Ace technical table",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "The exact original EVO TT table explicitly limits both ends to 28C."
+        }
+      ]
+    }
+  },
+  "status": "found",
+  "accepted_source_ids": [
+    "pardus-gomera-evo-tt-28c-uae-2026-12-02",
+    "pardus-gomera-evo-tmall-2026-10-24"
+  ],
+  "notes": "The exact original EVO TT table explicitly limits both ends to 28C."
+}

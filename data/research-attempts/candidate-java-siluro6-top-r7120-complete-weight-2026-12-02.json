@@ -1,0 +1,44 @@
+{
+  "id": "candidate-java-siluro6-top-r7120-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "java-siluro6-top-r7120"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "JAVA Siluro6 Top 105 R7120 size-specific whole-bike weight",
+          "route": "The Rally Rider supplier-listed UAE exact-year family and R7120 build",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The UAE size-M R7120 listing gives 10.3 kg, but its wheel and tire specification has no verified match to the mainland option."
+        },
+        {
+          "attempt": 2,
+          "query": "JAVA Siluro Top R7120 peso neto Chile",
+          "route": "JAVA Chile product specifications and net weight",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The Chilean build lists about 10.4 kg net for its own wheel package without sample size. The two market-specific weights are retained as references."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The Chilean build lists about 10.4 kg net for its own wheel package without sample size. The two market-specific weights are retained as references."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "candidate-sunpeed-galaxy-2026-r7120-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "sunpeed-galaxy-2026-r7120"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "sunpeed-galaxy-2026-r7120 maximum nominal road tire width",
+          "route": "SUNPEED exact 2026 105 R7120 primary product and mixed-trim Hong Kong listing",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "SUNPEED confirms the 2026 R7120 model. The seller lists two size-XS weights next to both Shimano 105 and Tiagra specifications without assigning the weights to trims. No frame maximum was verified."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "SUNPEED confirms the 2026 R7120 model. The seller lists two size-XS weights next to both Shimano 105 and Tiagra specifications without assigning the weights to trims. No frame maximum was verified."
+}

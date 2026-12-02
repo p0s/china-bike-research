@@ -1,0 +1,36 @@
+{
+  "id": "candidate-pardus-spark-evo-gen4-ultegra-di2-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "pardus-spark-evo-gen4-ultegra-di2"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "pardus-spark-evo-gen4-ultegra-di2 maximum nominal road tire width",
+          "route": "Pardus Bicycle SPKG4 EVO Ultegra and Tecnobike specifications",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The published overseas Ultegra build lists Continental tires, whereas the mainland Gen 4 listing specifies Michelin. Neither specification states an assembled weight. The stock tire is not an explicit maximum."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The published overseas Ultegra build lists Continental tires, whereas the mainland Gen 4 listing specifies Michelin. Neither specification states an assembled weight. The stock tire is not an explicit maximum."
+}

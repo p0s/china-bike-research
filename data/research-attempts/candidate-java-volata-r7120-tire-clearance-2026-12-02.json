@@ -1,0 +1,36 @@
+{
+  "id": "candidate-java-volata-r7120-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "java-volata-r7120"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "JAVA J-Air Volata R7120 maximum tire clearance for the carbon frame",
+          "route": "UAEcycle 105 R7120 frame and fitted tire specifications",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The dealer lists a Michelin 700×25C stock tire; the largest supported tire is not stated."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The dealer lists a Michelin 700×25C stock tire; the largest supported tire is not stated."
+}
