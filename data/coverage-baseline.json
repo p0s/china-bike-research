@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "catalog_metrics": {
     "records": {
       "brands": 43,
       "platforms": 43,
       "variants": 69,
-      "prices": 139,
+      "prices": 140,
       "exchangeRates": 3,
-      "sources": 2335,
+      "sources": 2342,
       "images": 924,
       "videos": 276,
       "opinions": 14,
@@ -205,6 +205,7 @@
     "prices": [
       "af01-2026-08",
       "af01-global-official-2026-09-01",
+      "bianchi-oltre-race-de-offer-2026-12-02",
       "bianchi-oltre-race-price-2026-08-08",
       "bxt-055-taobao-selected-2026-08-27",
       "bxt055-2026-08",
@@ -458,6 +459,8 @@
       "bike-components-vittoria-rubino-v-tlr-reviews",
       "bikeradar-cervelo-aspero5-2026-08-29",
       "bikeradar-giant-founder-2026-02-17",
+      "bikesportworld-bianchi-oltre-race-105-2026-12-02",
+      "bikesportworld-de-bike-freight-2026-12-02",
       "biketo-girder-vagrant-2016-2026-10-23",
       "biketo-pardus-uragano-evo-review-2023",
       "biketo-quick-gr-one-launch-2025",
@@ -537,6 +540,8 @@
       "bxt-135-reddit-owner-report-2026-09-22",
       "bxt-135-supplier-weight-2026-08-30",
       "bxt-gravel-complete-photo-source-2026-10-03",
+      "cadex-aero-cotton-us-product-2026-12-02",
+      "cadex-hookless-wheelsystem-tire-matrix-2026-12-02",
       "cadex-race-25-tubeless-official-2026-11-01",
       "cadex-race-gc-official-2026-11-01",
       "cahaba-pirelli-p-zero-race-tlr-2026-11-01",
@@ -1400,6 +1405,7 @@
       "pardus-spark-sport-qed-current-2026-08-30",
       "pardus-spark-tourist-pes-taobao-2026-08-29",
       "pardus-spark-tourist-platform-official-2026-08-29",
+      "pardus-super-al-r9-china-spec-2026-12-02",
       "pardus-super-al-taobao-2026-10-24",
       "pardus-super-sport-105-hdb-current-recheck-2026-09-23",
       "pardus-super-sport-egr-888bike-2026-08-17",
@@ -1829,6 +1835,7 @@
       "sava-shipping-policy-2026-10-03",
       "sava-starship-105-official-2026-08-17",
       "sava-starship-r13-current-build-2026-09-22",
+      "schwalbe-hookless-road-requirements-2026-12-02",
       "schwalbe-legal-notice-2026-11-01",
       "schwalbe-lugano-ii-25-folding-2026-11-01",
       "schwalbe-lugano-ii-25-wired-2026-11-01",
@@ -2653,6 +2660,7 @@
       "yoeleo-old-f-store-2026-12-01",
       "yoeleo-old-pro-store-2026-12-01",
       "yoeleo-old-std-store-2026-12-01",
+      "yoeleo-original-g21-t47-size-table-2026-12-02",
       "yoeleo-r11-105-11-store-2026-12-01",
       "yoeleo-r11-105-12-store-2026-12-01",
       "yoeleo-r11-105-di2-store-2026-12-01",
@@ -8539,6 +8547,7 @@
         "tire_clearance.eligibility",
         "tire_clearance.evidence",
         "tire_clearance.note",
+        "tire_clearance.published_max_mm",
         "tire_clearance.stock_nominal_mm",
         "tire_clearance.wheel_size"
       ],
@@ -10247,6 +10256,30 @@
         "observed_at",
         "original_amount",
         "original_currency",
+        "price_type",
+        "source_ids",
+        "status",
+        "variant_id"
+      ],
+      "bianchi-oltre-race-de-offer-2026-12-02": [
+        "amount",
+        "channel",
+        "conditions",
+        "country_ids",
+        "currency",
+        "delivery.basis",
+        "delivery.country_ids",
+        "delivery.scope",
+        "delivery.shipping_included",
+        "delivery.source_ids",
+        "delivery.status",
+        "delivery.taxes_duties_included",
+        "delivery.total_high",
+        "delivery.total_low",
+        "market_ids",
+        "observed_at",
+        "package_kind",
+        "package_label",
         "price_type",
         "source_ids",
         "status",
@@ -13497,6 +13530,30 @@
         "type",
         "url"
       ],
+      "bikesportworld-bianchi-oltre-race-105-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "bikesportworld-de-bike-freight-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
       "biketo-girder-vagrant-2016-2026-10-23": [
         "accessed_at",
         "language",
@@ -14448,6 +14505,30 @@
         "publisher",
         "reliability.identity",
         "reliability.image",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "cadex-aero-cotton-us-product-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "cadex-hookless-wheelsystem-tire-matrix-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
         "reliability.price",
         "reliability.specification",
         "title",
@@ -25259,6 +25340,18 @@
         "type",
         "url"
       ],
+      "pardus-super-al-r9-china-spec-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
       "pardus-super-al-taobao-2026-10-24": [
         "accessed_at",
         "language",
@@ -30893,6 +30986,18 @@
         "url"
       ],
       "sava-starship-r13-current-build-2026-09-22": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "schwalbe-hookless-road-requirements-2026-12-02": [
         "accessed_at",
         "language",
         "notes",
@@ -41132,6 +41237,18 @@
         "reliability.identity",
         "reliability.price",
         "reliability.route",
+        "reliability.specification",
+        "title",
+        "type",
+        "url"
+      ],
+      "yoeleo-original-g21-t47-size-table-2026-12-02": [
+        "accessed_at",
+        "language",
+        "notes",
+        "publisher",
+        "reliability.identity",
+        "reliability.price",
         "reliability.specification",
         "title",
         "type",
@@ -81892,8 +82009,10 @@
         "availability.note",
         "casing",
         "caveats",
+        "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "image.alt",
         "image.credit",
         "image.height",
@@ -81925,6 +82044,9 @@
         "owner_evidence.reports",
         "owner_evidence.screening_note",
         "positioning",
+        "pressure_note",
+        "price_observations",
+        "protection",
         "reviewed_at",
         "sizes",
         "source_ids",
@@ -81943,6 +82065,7 @@
         "caveats",
         "construction",
         "hookless",
+        "hookless_note",
         "maker",
         "manufacturing.basis",
         "name",
@@ -81973,6 +82096,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "image.alt",
         "image.credit",
         "image.height",
@@ -82004,6 +82128,7 @@
         "owner_evidence.reports",
         "owner_evidence.screening_note",
         "positioning",
+        "pressure_note",
         "price_observations",
         "protection",
         "reviewed_at",
@@ -82025,6 +82150,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "image.alt",
         "image.credit",
         "image.height",
@@ -87461,6 +87587,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "maker",
         "manufacturing.basis",
         "name",
@@ -87520,6 +87647,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "image.alt",
         "image.credit",
         "image.height",
@@ -87623,6 +87751,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "maker",
         "manufacturing.basis",
         "name",
@@ -87654,6 +87783,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "maker",
         "manufacturing.basis",
         "name",
@@ -87683,6 +87813,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "maker",
         "manufacturing.basis",
         "name",
@@ -87714,6 +87845,7 @@
         "compound",
         "construction",
         "hookless",
+        "hookless_note",
         "image.alt",
         "image.credit",
         "image.height",
@@ -95802,8 +95934,12 @@
         "brand_id",
         "category",
         "facts.brakes",
+        "facts.cockpit",
         "facts.drivetrain",
         "facts.frame_material",
+        "facts.geometry — complete current manufacturer table",
+        "facts.tires",
+        "facts.wheels",
         "last_reviewed",
         "model_id",
         "name",
@@ -95815,6 +95951,7 @@
         "observed_price.observed_at",
         "observed_price.price_basis",
         "observed_price.price_type",
+        "prior_missing_observations",
         "source_ids",
         "source_url",
         "status",
@@ -99006,11 +99143,16 @@
         "comparison_eligibility.builder_base",
         "comparison_eligibility.note",
         "comparison_eligibility.reviewed_at",
+        "facts.axles",
         "facts.bottom_bracket",
+        "facts.crank_compatibility",
         "facts.frame_material",
         "facts.frame_weight_basis",
         "facts.frame_weight_g",
         "facts.included_package",
+        "facts.mounts",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
         "last_reviewed",
         "list_related_builds",
         "model_id",
@@ -99044,6 +99186,8 @@
         "facts.frame_material",
         "facts.frame_weight_basis",
         "facts.frame_weight_g",
+        "facts.tire_clearance_basis",
+        "facts.tire_clearance_mm",
         "facts.tires",
         "facts.wheels",
         "last_reviewed",
@@ -136795,7 +136939,8 @@
         "source_ids=yoeleo-g21-pro-roadcc-test-2026-12-01",
         "source_ids=yoeleo-old-f-store-2026-12-01",
         "source_ids=yoeleo-old-pro-store-2026-12-01",
-        "source_ids=yoeleo-old-std-store-2026-12-01"
+        "source_ids=yoeleo-old-std-store-2026-12-01",
+        "source_ids=yoeleo-original-g21-t47-size-table-2026-12-02"
       ],
       "yoeleo-r11-db": [
         "brand_id=yoeleo",
@@ -137395,6 +137540,13 @@
         "source_ids=af01-official",
         "source_ids=ecb-reference-rates-2026-08-31",
         "variant_id=af01-frameset"
+      ],
+      "bianchi-oltre-race-de-offer-2026-12-02": [
+        "delivery.source_ids=bikesportworld-bianchi-oltre-race-105-2026-12-02",
+        "delivery.source_ids=bikesportworld-de-bike-freight-2026-12-02",
+        "source_ids=bikesportworld-bianchi-oltre-race-105-2026-12-02",
+        "source_ids=bikesportworld-de-bike-freight-2026-12-02",
+        "variant_id=bianchi-oltre-race"
       ],
       "bianchi-oltre-race-price-2026-08-08": [
         "source_ids=taobao-snapshot-2026-08-08",
@@ -138159,6 +138311,8 @@
       "bike-components-vittoria-rubino-v-tlr-reviews": [],
       "bikeradar-cervelo-aspero5-2026-08-29": [],
       "bikeradar-giant-founder-2026-02-17": [],
+      "bikesportworld-bianchi-oltre-race-105-2026-12-02": [],
+      "bikesportworld-de-bike-freight-2026-12-02": [],
       "biketo-girder-vagrant-2016-2026-10-23": [],
       "biketo-pardus-uragano-evo-review-2023": [],
       "biketo-quick-gr-one-launch-2025": [],
@@ -138238,6 +138392,8 @@
       "bxt-135-reddit-owner-report-2026-09-22": [],
       "bxt-135-supplier-weight-2026-08-30": [],
       "bxt-gravel-complete-photo-source-2026-10-03": [],
+      "cadex-aero-cotton-us-product-2026-12-02": [],
+      "cadex-hookless-wheelsystem-tire-matrix-2026-12-02": [],
       "cadex-race-25-tubeless-official-2026-11-01": [],
       "cadex-race-gc-official-2026-11-01": [],
       "cahaba-pirelli-p-zero-race-tlr-2026-11-01": [],
@@ -139149,6 +139305,7 @@
       "pardus-spark-sport-qed-current-2026-08-30": [],
       "pardus-spark-tourist-pes-taobao-2026-08-29": [],
       "pardus-spark-tourist-platform-official-2026-08-29": [],
+      "pardus-super-al-r9-china-spec-2026-12-02": [],
       "pardus-super-al-taobao-2026-10-24": [],
       "pardus-super-sport-105-hdb-current-recheck-2026-09-23": [],
       "pardus-super-sport-egr-888bike-2026-08-17": [],
@@ -139578,6 +139735,7 @@
       "sava-shipping-policy-2026-10-03": [],
       "sava-starship-105-official-2026-08-17": [],
       "sava-starship-r13-current-build-2026-09-22": [],
+      "schwalbe-hookless-road-requirements-2026-12-02": [],
       "schwalbe-legal-notice-2026-11-01": [],
       "schwalbe-lugano-ii-25-folding-2026-11-01": [],
       "schwalbe-lugano-ii-25-wired-2026-11-01": [],
@@ -140402,6 +140560,7 @@
       "yoeleo-old-f-store-2026-12-01": [],
       "yoeleo-old-pro-store-2026-12-01": [],
       "yoeleo-old-std-store-2026-12-01": [],
+      "yoeleo-original-g21-t47-size-table-2026-12-02": [],
       "yoeleo-r11-105-11-store-2026-12-01": [],
       "yoeleo-r11-105-12-store-2026-12-01": [],
       "yoeleo-r11-105-di2-store-2026-12-01": [],
@@ -145946,6 +146105,8 @@
         "image.source_id=tayjunction-cadex-aero-cotton-2026-11-02",
         "source_ids=bicycle-rolling-resistance-cadex-aero-cotton-2026-11-01",
         "source_ids=bikeradar-giant-founder-2026-02-17",
+        "source_ids=cadex-aero-cotton-us-product-2026-12-02",
+        "source_ids=cadex-hookless-wheelsystem-tire-matrix-2026-12-02",
         "source_ids=tayjunction-cadex-aero-cotton-2026-11-02",
         "source_ids=xhs-cadex-aero-cotton-2025-06-18",
         "source_ids=xhs-cadex-aero-cotton-review-2025-05-31"
@@ -145953,11 +146114,13 @@
       "cadex-aero-tire": [
         "source_ids=bicycle-rolling-resistance-cadex-aero-tire-2026-11-01",
         "source_ids=bikeradar-giant-founder-2026-02-17",
+        "source_ids=cadex-hookless-wheelsystem-tire-matrix-2026-12-02",
         "source_ids=xhs-cadex-aero-tubeless-shop-unboxing"
       ],
       "cadex-race-gc": [
         "image.source_id=cadex-race-gc-official-2026-11-01",
         "source_ids=bikeradar-giant-founder-2026-02-17",
+        "source_ids=cadex-hookless-wheelsystem-tire-matrix-2026-12-02",
         "source_ids=cadex-race-gc-official-2026-11-01",
         "source_ids=xhs-cadex-race-gc-2024-06-23",
         "source_ids=xhs-cadex-race-gc-sidewall-2025-04-06",
@@ -145967,6 +146130,7 @@
         "image.source_id=cadex-race-25-tubeless-official-2026-11-01",
         "source_ids=bicycle-rolling-resistance-road-table-2026-11-01",
         "source_ids=bikeradar-giant-founder-2026-02-17",
+        "source_ids=cadex-hookless-wheelsystem-tire-matrix-2026-12-02",
         "source_ids=cadex-race-25-tubeless-official-2026-11-01"
       ],
       "challenge-4-stagioni-xp-tlr": [
@@ -146742,6 +146906,7 @@
         "source_ids=sigma-sports-schwalbe-one-365-reviews"
       ],
       "schwalbe-one-365-tubeless": [
+        "source_ids=schwalbe-hookless-road-requirements-2026-12-02",
         "source_ids=schwalbe-legal-notice-2026-11-01",
         "source_ids=schwalbe-north-america-road-tires-2026-11-01",
         "source_ids=schwalbe-one-365-tubeless-official-2026-11-01"
@@ -146756,6 +146921,7 @@
       "schwalbe-one-tubeless": [
         "image.source_id=velomine-schwalbe-one-tlr-2026-11-02",
         "source_ids=bike-components-schwalbe-one-tle-reviews",
+        "source_ids=schwalbe-hookless-road-requirements-2026-12-02",
         "source_ids=schwalbe-legal-notice-2026-11-01",
         "source_ids=schwalbe-north-america-road-tires-2026-11-01",
         "source_ids=schwalbe-one-tubeless-official-2026-11-01",
@@ -146773,16 +146939,19 @@
       ],
       "schwalbe-pro-one-aero-front": [
         "source_ids=bicycle-rolling-resistance-road-table-2026-11-01",
+        "source_ids=schwalbe-hookless-road-requirements-2026-12-02",
         "source_ids=schwalbe-legal-notice-2026-11-01",
         "source_ids=schwalbe-north-america-road-tires-2026-11-01",
         "source_ids=schwalbe-pro-one-aero-front-official-2026-11-01"
       ],
       "schwalbe-pro-one-aero-rear": [
+        "source_ids=schwalbe-hookless-road-requirements-2026-12-02",
         "source_ids=schwalbe-legal-notice-2026-11-01",
         "source_ids=schwalbe-north-america-road-tires-2026-11-01",
         "source_ids=schwalbe-pro-one-aero-rear-official-2026-11-01"
       ],
       "schwalbe-pro-one-allroad": [
+        "source_ids=schwalbe-hookless-road-requirements-2026-12-02",
         "source_ids=schwalbe-legal-notice-2026-11-01",
         "source_ids=schwalbe-north-america-road-tires-2026-11-01",
         "source_ids=schwalbe-pro-one-allroad-official-2026-11-01"
@@ -146795,6 +146964,7 @@
         "source_ids=brr-comments-schwalbe-pro-one-tle-34",
         "source_ids=brr-comments-schwalbe-pro-one-tle-38",
         "source_ids=cahaba-schwalbe-pro-one-tlr-2026-11-02",
+        "source_ids=schwalbe-hookless-road-requirements-2026-12-02",
         "source_ids=schwalbe-legal-notice-2026-11-01",
         "source_ids=schwalbe-north-america-road-tires-2026-11-01",
         "source_ids=schwalbe-pro-one-tubeless-official-2026-11-01",
@@ -148939,6 +149109,7 @@
       "pardus-super-al": [
         "brand_id=pardus",
         "model_id=pardus-super-al",
+        "source_ids=pardus-super-al-r9-china-spec-2026-12-02",
         "source_ids=pardus-super-al-taobao-2026-10-24",
         "video_ids=5am-bicycle-studio-pardus-super-al-105-india"
       ],
@@ -150003,6 +150174,7 @@
         "source_ids=public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29",
         "source_ids=yoeleo-g21-generation-interview-2026-12-01",
         "source_ids=yoeleo-old-f-store-2026-12-01",
+        "source_ids=yoeleo-original-g21-t47-size-table-2026-12-02",
         "source_ids=yoeleo-usa-shipping-2026-12-01"
       ],
       "yoeleo-g21-db-grx600": [
@@ -150011,6 +150183,7 @@
         "source_ids=public-xhs-yoeleo-altera-g21-legacy-136-2026-09-29",
         "source_ids=yoeleo-g21-generation-interview-2026-12-01",
         "source_ids=yoeleo-old-std-store-2026-12-01",
+        "source_ids=yoeleo-original-g21-t47-size-table-2026-12-02",
         "source_ids=yoeleo-worldwide-shipping-2026-12-01"
       ],
       "yoeleo-r11-vb-105-r7000": [
@@ -158455,6 +158628,22 @@
         "specification": -1
       }
     },
+    "bikesportworld-bianchi-oltre-race-105-2026-12-02": {
+      "minimum_type_tier": 2,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "specification": 3
+      }
+    },
+    "bikesportworld-de-bike-freight-2026-12-02": {
+      "minimum_type_tier": 2,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "specification": 3
+      }
+    },
     "biketo-girder-vagrant-2016-2026-10-23": {
       "minimum_type_tier": 0,
       "minimum_reliability": {
@@ -159091,6 +159280,22 @@
         "image": 3,
         "price": -1,
         "specification": -1
+      }
+    },
+    "cadex-aero-cotton-us-product-2026-12-02": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": 3,
+        "specification": 3
+      }
+    },
+    "cadex-hookless-wheelsystem-tire-matrix-2026-12-02": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": -1,
+        "specification": 3
       }
     },
     "cadex-race-25-tubeless-official-2026-11-01": {
@@ -166110,6 +166315,14 @@
         "specification": 3
       }
     },
+    "pardus-super-al-r9-china-spec-2026-12-02": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": -1,
+        "specification": 3
+      }
+    },
     "pardus-super-al-taobao-2026-10-24": {
       "minimum_type_tier": 1,
       "minimum_reliability": {
@@ -169524,6 +169737,14 @@
       "minimum_reliability": {
         "identity": 3,
         "price": 0,
+        "specification": 3
+      }
+    },
+    "schwalbe-hookless-road-requirements-2026-12-02": {
+      "minimum_type_tier": 3,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": -1,
         "specification": 3
       }
     },
@@ -176213,6 +176434,14 @@
         "identity": 3,
         "price": 3,
         "route": 1,
+        "specification": 3
+      }
+    },
+    "yoeleo-original-g21-t47-size-table-2026-12-02": {
+      "minimum_type_tier": 0,
+      "minimum_reliability": {
+        "identity": 3,
+        "price": -1,
         "specification": 3
       }
     },
