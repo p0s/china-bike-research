@@ -1022,6 +1022,7 @@ Object.assign(es, {
   "Endurance": "Resistencia",
   "All-season": "Todo el año",
   "Training": "Entrenamiento",
+  "Hookless: check size and rim": "Hookless: comprobar medida y llanta",
   "Hookless approved": "Apto para llantas hookless",
   "Not for hookless rims": "No apto para llantas hookless",
   "Hookless not stated": "Hookless sin indicar",

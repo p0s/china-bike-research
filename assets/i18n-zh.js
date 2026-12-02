@@ -1767,6 +1767,7 @@ Object.assign(zh, {
   "Endurance": "耐力",
   "All-season": "四季",
   "Training": "训练",
+  "Hookless: check size and rim": "无钩圈：核对胎宽和轮圈",
   "Hookless approved": "支持无钩圈",
   "Not for hookless rims": "不可用于无钩圈",
   "Hookless not stated": "未说明无钩圈",

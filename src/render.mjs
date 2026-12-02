@@ -2645,7 +2645,7 @@ export function renderCarbonWheels(ctx) {
 const tireUseLabels = { race: 'Race', 'all-round': 'All-round', endurance: 'Endurance', 'all-season': 'All-season', training: 'Training' };
 const tireOriginLabels = { 'mainland-china': 'Mainland China', taiwan: 'Taiwan', international: 'International' };
 const tireConstructionLabels = { 'tubeless-ready': 'Tubeless-ready', 'tube-type': 'Tube-type clincher', tubular: 'Tubular' };
-const tireHooklessLabels = { approved: 'Hookless approved', 'not-approved': 'Not for hookless rims', 'not-stated': 'Hookless not stated' };
+const tireHooklessLabels = { approved: 'Hookless: check size and rim', 'not-approved': 'Not for hookless rims', 'not-stated': 'Hookless not stated' };
 const tireAvailabilityLabels = { 'official-store': 'Official store', 'authorized-retail': 'Authorized retail', retail: 'Retail listings', 'not-found': 'Not found', unverified: 'Not verified' };
 const tireRegionLabels = { cn: 'Mainland China', eu: 'Europe', na: 'North America', global: 'Global' };
 const tirePackageLabels = { single: 'Per tire', pair: 'Per pair', unstated: 'Single or pair not stated' };

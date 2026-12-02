@@ -1031,6 +1031,7 @@ Object.assign(ru, {
   "Endurance": "Эндуранс",
   "All-season": "Всесезонная",
   "Training": "Тренировки",
+  "Hookless: check size and rim": "Hookless: проверьте размер и обод",
   "Hookless approved": "Допущена для hookless",
   "Not for hookless rims": "Не для ободов hookless",
   "Hookless not stated": "Hookless не указан",

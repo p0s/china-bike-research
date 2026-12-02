@@ -2472,6 +2472,7 @@ Object.assign(de, {
   "Endurance": "Langstrecke",
   "All-season": "Ganzjahr",
   "Training": "Training",
+  "Hookless: check size and rim": "Hookless: Reifengröße und Felge prüfen",
   "Hookless approved": "Hookless freigegeben",
   "Not for hookless rims": "Nicht für Hookless-Felgen",
   "Hookless not stated": "Hookless nicht angegeben",
