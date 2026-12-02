@@ -14,7 +14,7 @@
   "use": "race",
   "positioning": "29 mm aero race tire from the Eagle F1 R family, tubeless-ready version.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "Half-ply, 120 TPI",
   "compound": "Dynamic:UHP",
   "protection": null,
@@ -56,10 +56,11 @@
   ],
   "source_ids": [
     "goodyear-eagle-f1r-z29-aero-official-2026-11-01",
-    "bicycle-retailer-goodyear-premium-line-2018"
+    "bicycle-retailer-goodyear-premium-line-2018",
+    "goodyear-eagle-f1-r-z29-aero-tlr-zipp-fit-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "goodyear-eagle-f1r-z29-aero-official-2026-11-01",
@@ -106,5 +107,6 @@
         "outcome": "not-listed"
       }
     ]
-  }
+  },
+  "hookless_note": "The Z29 Aero tubeless fitment is designed for Zipp’s 23 mm internal-width TSS (hookless) profile, with a nominal 29 mm mounted width on that wheel. Confirm the exact wheel and its pressure limit."
 }

@@ -18,7 +18,7 @@
   "use": "race",
   "positioning": "Vittoria's cotton-corespun tubeless race tire.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "320 TPI cotton-corespun (cotton and aramid)",
   "compound": null,
   "protection": "Reinforced puncture resistance (maker description)",
@@ -26,33 +26,38 @@
     {
       "width_mm": 24,
       "etrto": "24-622",
-      "weight_g": 245
+      "weight_g": 245,
+      "note": "Hooked rim required."
     },
     {
       "width_mm": 26,
       "etrto": "26-622",
-      "weight_g": 260
+      "weight_g": 260,
+      "note": "Hooked rim required."
     },
     {
       "width_mm": 28,
       "etrto": "28-622",
-      "weight_g": 280
+      "weight_g": 280,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 29,
       "etrto": "29-622",
       "weight_g": 290,
-      "note": "29c WR (wide-rim) version"
+      "note": "29c WR (wide-rim) version Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 30,
       "etrto": "30-622",
-      "weight_g": 285
+      "weight_g": 285,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 32,
       "etrto": "32-622",
-      "weight_g": 305
+      "weight_g": 305,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     }
   ],
   "weight_claim_type": "official",
@@ -125,7 +130,6 @@
     }
   ],
   "caveats": [
-    "Hookless compatibility and maximum pressure are not stated on the store page.",
     "A tube-type Corsa PRO is sold separately."
   ],
   "source_ids": [
@@ -136,10 +140,11 @@
     "sigma-sports-vittoria-corsa-pro-tlr-reviews",
     "bike-components-vittoria-corsa-pro-tlr-reviews",
     "brr-comments-vittoria-corsa-pro-tlr",
-    "xhs-cadex-aero-cotton-review-2025-05-31"
+    "xhs-cadex-aero-cotton-review-2025-05-31",
+    "vittoria-corsa-pro-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "vittoria-corsa-pro-tubeless-ready-official-2026-11-01",
@@ -466,5 +471,6 @@
         "note": "26 and 28 mm test pages"
       }
     ]
-  }
+  },
+  "hookless_note": "Vittoria approves 28, 29, 30, 32 mm for compatible hookless rims. The 24, 26 mm sizes require hooked rims. The 29 mm chart entry is 29c WR."
 }
