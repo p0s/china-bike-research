@@ -1,0 +1,36 @@
+{
+  "id": "candidate-yoeleo-g21-db-grx600-complete-weight-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "yoeleo-g21-db-grx600"
+  },
+  "field": "complete-weight",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "yoeleo-g21-db-grx600 exact complete-weight with manufacturing generation and size",
+          "route": "YOELEO global G21 DB STD GRX RX600 original factory specifications",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The original GRX RX600 and SAT C35 build lists frame and cockpit weights with no whole-bike figure."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The original GRX RX600 and SAT C35 build lists frame and cockpit weights with no whole-bike figure."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "candidate-xlab-rs8-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "xlab-rs8"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "xlab-rs8 exact tire-clearance with manufacturing generation and size",
+          "route": "X-LAB support fitment table and Port Melbourne Cycles RS8 trim",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The manufacturer support chart does not list the RS8. The dealer’s 28C figure refers to the fitted tire."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The manufacturer support chart does not list the RS8. The dealer’s 28C figure refers to the fitted tire."
+}

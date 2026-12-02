@@ -1,0 +1,36 @@
+{
+  "id": "candidate-pardus-super-al-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "pardus-super-al"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "PARDUS Super AL original L-TWOO R9 maximum tire clearance",
+          "route": "888BIKE matched Super AL R9 frame and tire specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "The R9 specification confirms the installed 28C tire; a maximum is unstated."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "The R9 specification confirms the installed 28C tire; a maximum is unstated."
+}

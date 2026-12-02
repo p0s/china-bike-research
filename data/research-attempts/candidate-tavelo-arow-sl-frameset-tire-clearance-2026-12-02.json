@@ -1,0 +1,39 @@
+{
+  "id": "candidate-tavelo-arow-sl-frameset-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "tavelo-arow-sl-frameset"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "found",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "TAVELO Arow SL T1100 maximum 700C tire width",
+          "route": "TAVELO exact lightweight Arow SL technical specification",
+          "outcome": "found",
+          "accessed_at": "2026-12-02",
+          "note": "Manufacturer technical table gives 32 mm for the Arow SL frameset."
+        }
+      ]
+    }
+  },
+  "status": "found",
+  "accepted_source_ids": [
+    "tavelo-arow-sl-neo-black-max-width-2026-12-02",
+    "tavelo-arow-sl-frameset-taobao-2026-10-24"
+  ],
+  "notes": "Manufacturer technical table gives 32 mm for the Arow SL frameset."
+}

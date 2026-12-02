@@ -1,0 +1,36 @@
+{
+  "id": "candidate-tavelo-arow-disc-frameset-tire-clearance-2026-12-02",
+  "target": {
+    "record_type": "candidate",
+    "record_id": "tavelo-arow-disc-frameset"
+  },
+  "field": "tire-clearance",
+  "priority": "high",
+  "searched_at": "2026-12-02",
+  "required_channels": [
+    "public-post",
+    "web"
+  ],
+  "channels": {
+    "public-post": {
+      "status": "not-run",
+      "attempts": []
+    },
+    "web": {
+      "status": "open",
+      "attempts": [
+        {
+          "attempt": 1,
+          "query": "tavelo-arow-disc-frameset exact tire-clearance with manufacturing generation and size",
+          "route": "Panda Podium TAVELO Arow Race product specification",
+          "outcome": "no-result",
+          "accessed_at": "2026-12-02",
+          "note": "Panda Podium states 32 mm for Arow Race. The mainland listing does not pin the exact Arow generation, so the figure is retained only for identified configurations."
+        }
+      ]
+    }
+  },
+  "status": "open",
+  "accepted_source_ids": [],
+  "notes": "Panda Podium states 32 mm for Arow Race. The mainland listing does not pin the exact Arow generation, so the figure is retained only for identified configurations."
+}
