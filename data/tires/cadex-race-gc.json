@@ -14,7 +14,7 @@
   "use": "all-round",
   "positioning": "Lightweight CADEX tubeless tire balancing speed, cornering grip and durability, with a 240 TPI casing.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "240 TPI Supple Race Casing",
   "compound": "RR-S",
   "protection": "Race Shield (Kevlar)",
@@ -59,18 +59,18 @@
   ],
   "caveats": [
     "The 30 mm size is offered, but the page gives specifications for 28 mm only.",
-    "No independent lab test found.",
-    "Hookless compatibility is not stated."
+    "No independent lab test found."
   ],
   "source_ids": [
     "cadex-race-gc-official-2026-11-01",
     "bikeradar-giant-founder-2026-02-17",
     "xhs-cadex-race-gc-wear-2025-07-13",
     "xhs-cadex-race-gc-sidewall-2025-04-06",
-    "xhs-cadex-race-gc-2024-06-23"
+    "xhs-cadex-race-gc-2024-06-23",
+    "cadex-hookless-wheelsystem-tire-matrix-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "cadex-race-gc-official-2026-11-01",
@@ -176,5 +176,7 @@
         "note": "No test page"
       }
     ]
-  }
+  },
+  "hookless_note": "CADEX lists the 700C 28 and 30 mm sizes for its hookless WheelSystems. Check the approved rim width and the lower tire or rim pressure limit.",
+  "pressure_note": "The catalog size pressure is not a hookless inflation recommendation. Follow the lower limit for the exact wheel and tire."
 }

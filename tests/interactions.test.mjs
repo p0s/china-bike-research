@@ -232,7 +232,7 @@ test('brand filtering covers candidate-only brands and frameset overrides stay s
   assert.match(script, /const buildPreset = document\.querySelector\('\[data-frameset-build-preset\]'\)/);
   assert.match(script, /function syncBuildPreset\(\)/);
   assert.match(script, /function updateFramesetPrices\(value, \{ highlight = false, presetId \} = \{\}\)/);
-  assert.match(script, /row\.dataset\.priceFilter = String\(high\)/);
+  assert.match(script, /row\.dataset\.priceFilter = String\(domestic\?\.high \?\? ''\)/);
   assert.match(script, /setParam\(next, 'build', String\(currentBuildAllowance\), String\(defaultBuildAllowance\)\)/);
   assert.match(script, /bindHistoryInput\(buildAllowance/);
   assert.match(script, /buildPreset\?\.addEventListener\('change'/);

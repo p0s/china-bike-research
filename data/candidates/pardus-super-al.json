@@ -7,19 +7,23 @@
   "type": "complete-bike",
   "why_interesting": "A low-cost alloy endurance road complete listed with L-TWOO R9 hydraulic shifting.",
   "facts": {
-    "drivetrain": "L-TWOO R9 2×11 (22-speed) hydraulic",
-    "frame_material": "Aluminium",
-    "brakes": "Hydraulic disc"
+    "drivetrain": "L-TWOO R9 hydraulic 2×11, 50/34T Prowheel RPL-521-TT crank, SUGEK 11–32 cassette and KMC X11 chain.",
+    "frame_material": "Double-butted 6061-T6 aluminum frame with smooth welds and internal routing; 6061-T6 aluminum fork.",
+    "brakes": "Hydraulic disc",
+    "wheels": "PARDUS PW-5 Aero alloy, 33 mm deep, six-bolt rotors, 12×100 and 12×142 mm axles.",
+    "tires": "CST Czar C1808 or Chaoyang Cobra H-496, both 700×28C.",
+    "cockpit": "MVMT M-Black alloy handlebar, 75 mm reach and 120 mm drop; 27.2 mm alloy seatpost with 15 mm setback.",
+    "geometry — complete current manufacturer table": "Printed size columns: XXS / XS / S / M / L / XL. Reach (mm): 352 / 361 / 371 / 380 / 390 / 405; Stack (mm): 500 / 520 / 545 / 566 / 585 / 608; Effective top tube (mm): 495 / 510 / 527 / 548 / 569 / 591; Head angle (°): 70.5 / 71 / 72.2 / 72.5 / 72.5 / 72.6; Seat angle (°): 74 / 74 / 74 / 73.5 / 73 / 73; Wheelbase (mm): 964 / 978 / 988 / 988 / 1003 / 1019; Chainstay (mm): 415 / 415 / 415 / 415 / 415 / 415; Front centre (mm): 561 / 573 / 585 / 587 / 603 / 624; BB drop (mm): 72.2 / 72.2 / 72.2 / 72.2 / 72.2 / 72.2; Seat tube (mm): 420 / 440 / 470 / 500 / 525 / 550; Head tube (mm): 100 / 120 / 144 / 160 / 180 / 204; Fork offset (mm): 50 / 50 / 50 / 45 / 45 / 45; Fork length (mm): 370 / 370 / 370 / 370 / 370 / 370."
   },
   "missing": [
-    "Wheels and tyres",
     "Complete weight",
     "Maximum tire clearance",
     "Exact selected-size stock, warranty and checkout total"
   ],
   "status": "taobao-listing-observed",
   "source_ids": [
-    "pardus-super-al-taobao-2026-10-24"
+    "pardus-super-al-taobao-2026-10-24",
+    "pardus-super-al-r9-china-spec-2026-12-02"
   ],
   "observed_at": "2026-10-24",
   "observed_price": {
@@ -32,8 +36,19 @@
     "observation_count": 1
   },
   "source_url": "https://item.taobao.com/item.htm?id=794632392094",
-  "last_reviewed": "2026-10-24",
+  "last_reviewed": "2026-12-02",
   "video_ids": [
     "5am-bicycle-studio-pardus-super-al-105-india"
+  ],
+  "prior_missing_observations": [
+    {
+      "missing": [
+        "Wheels and tyres",
+        "Complete weight",
+        "Maximum tire clearance",
+        "Exact selected-size stock, warranty and checkout total"
+      ],
+      "status": "manufacturer-r9-build-verified"
+    }
   ]
 }

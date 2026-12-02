@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadDataset, joinProducts, validateDataset } from '../src/lib/data.mjs';
-import { renderHome, renderTires } from '../src/render.mjs';
+import { renderHome, renderTires, renderTireDetail } from '../src/render.mjs';
 import { INTERFACE_ROUTES } from '../src/lib/i18n.mjs';
 import { translate } from '../assets/i18n.js';
 import { BUDGET_CNY_PER_TIRE, OWNER_ASPECTS, OWNER_RATING_MIN, OWNER_STATUSES, budgetPrice, budgetShortlist, comparableRollingTest, issueSources, measuredWetGrip, ownerCheckStatus, ownerRating, ownerRatings, referenceSize, sizeWidths, tireGroups, tireShortlists, wetEvidenceStatus } from '../src/lib/tires.mjs';
@@ -18,6 +18,8 @@ const ctx = {
   siteLastmod: '2026-11-01',
   now: new Date('2026-11-01T00:00:00Z')
 };
+const detailSources = new Map(data.sources.map((source) => [source.id, source]));
+const detailHtml = (tire) => renderTireDetail(ctx, tire, detailSources);
 const firstId = (predicate) => data.tires.find(predicate).id;
 const tubeless = firstId((tire) => tire.hookless === 'approved');
 const withTire = (id, change) => {
@@ -76,7 +78,8 @@ test('dual-width labels stay literal and count toward a group only when both num
   const html = renderTires(ctx);
   const entry = html.match(new RegExp(`<tbody class="groupset-entry tire-entry" id="${dual}"[\\s\\S]*?</details></td></tr></tbody>`))?.[0] ?? '';
   const label = labelled(data.tires.find((tire) => tire.id === dual)).width_label_mm.join('/');
-  assert.ok(entry.includes(`<th scope="row">${label} mm</th><td>—</td>`), 'the size table shows the literal label without an ETRTO');
+  assert.ok(entry.includes(`/tires/details/${dual}/`));
+  assert.ok(detailHtml(data.tires.find((tire) => tire.id === dual)).includes(`<th scope="row">${label} mm</th><td>—</td>`), 'the size table shows the literal label without an ETRTO');
 });
 
 test('tire detail headings are translated in every interface language', () => {
@@ -166,7 +169,9 @@ test('the tire table renders one row per record with origin, evidence and price 
     // A tire without a lab test shows the quiet unknown dash, never an invented figure.
     if (!tire.tests.length) assert.match(entry, /<td data-label="Lab test" data-column="tests" data-unknown><strong>—<\/strong>/, tire.id);
     if (!tire.price_observations.length) assert.match(entry, /<td data-label="Price" data-column="price" data-unknown><strong>—<\/strong>/, tire.id);
-    for (const observation of tire.price_observations) assert.ok(entry.includes(observation.conditions.replaceAll("'", '&#039;')), `${tire.id} keeps price conditions`);
+    assert.ok(entry.includes(`/tires/details/${tire.id}/`));
+    const detail = detailHtml(tire);
+    for (const observation of tire.price_observations) assert.ok(detail.includes(observation.conditions.replaceAll("'", '&#039;')), `${tire.id} keeps price conditions`);
   }
   assert.match(html, /<details class="reference-guide tire-coverage" id="coverage"><summary>Coverage: \d+ candidates from \d+ brands, as of \d{4}-\d{2}-\d{2}<\/summary>/);
   assert.match(html, /tire-disposition-unresolved/);
@@ -214,10 +219,11 @@ test('tire rows show a lazy exact photo with credit and source, and coverage lis
     // The thumbnail sits in the row identity, loads lazily and sends no referrer; it is not a link.
     assert.ok(entry.includes(`<div class="groupset-identity has-image"><span class="product-image groupset-image tire-image"><img src="${src}"`), tire.id);
     assert.match(entry, /loading="lazy" decoding="async" referrerpolicy="no-referrer" data-product-image>/, tire.id);
-    const figure = entry.match(/<figure class="tire-photo">[\s\S]*?<\/figure>/)?.[0] ?? '';
+    const detail = detailHtml(tire);
+    const figure = detail.match(/<figure class="tire-photo">[\s\S]*?<\/figure>/)?.[0] ?? '';
     assert.ok(figure.includes({ official: 'Maker photo', retailer: 'Retailer photo', 'public-post': 'Photo from an XHS post' }[image.kind]), tire.id);
     assert.ok(figure.includes(`href="${sourcesById.get(image.source_id).url.replaceAll('&', '&amp;')}" rel="noreferrer">Original source</a>`), tire.id);
-    assert.match(entry, /<span class="groupset-image-credit"><span>Photo<\/span> /, tire.id);
+    assert.match(detail, /<span class="groupset-image-credit"><span>Photo<\/span> /, tire.id);
   }
   const ledger = [...data.tireImages].sort((a, b) => b.as_of.localeCompare(a.as_of))[0];
   const count = (status) => ledger.entries.filter((entry) => entry.status === status).length;
@@ -306,14 +312,15 @@ test('the Owners column and row details show ratings, counts and unknowns honest
     // Only tires with counted owners carry an owner count for sorting; others sort last.
     if (summary.owners) assert.match(entry, new RegExp(`data-owners="${summary.owners}"`), tire.id);
     else assert.doesNotMatch(entry, /data-owners=/, tire.id);
-    assert.match(entry, /<section class="tire-owner-ratings"><h3>Owner ratings<\/h3>/, tire.id);
-    assert.match(entry, /not star ratings given by owners\. An aspect is rated only when at least 5 owners describe it; 5 is an entry threshold, not proof\./, tire.id);
+    const detail = detailHtml(tire);
+    assert.match(detail, /<section class="tire-owner-ratings"><h3>Owner ratings<\/h3>/, tire.id);
+    assert.match(detail, /not star ratings given by owners\. An aspect is rated only when at least 5 owners describe it; 5 is an entry threshold, not proof\./, tire.id);
     // A checked tire without a counted owner shows its ledger, not an empty aspect table.
-    if (!summary.owners) assert.doesNotMatch(entry, /tire-owner-table/, tire.id);
+    if (!summary.owners) assert.doesNotMatch(detail, /tire-owner-table/, tire.id);
     for (const aspect of summary.owners ? OWNER_ASPECTS : []) {
       const { n, rating } = summary.aspects[aspect];
       // Too few owners show a count without a rating; no report stays unknown, never zero.
-      if (!rating) assert.match(entry, n ? /<span>Not rated<\/span><\/td><td>\d+ owners? <span>/ : /<span>No owner report<\/span><\/td><td>—<\/td>/, `${tire.id} ${aspect}`);
+      if (!rating) assert.match(detail, n ? /<span>Not rated<\/span><\/td><td>\d+ owners? <span>/ : /<span>No owner report<\/span><\/td><td>—<\/td>/, `${tire.id} ${aspect}`);
     }
     if (summary.rated.length) assert.match(cell, /<strong>(Favourable|Mostly favourable|Mixed|Mostly unfavourable|Unfavourable)<\/strong><span>[^<]+ · \d+ owners/, tire.id);
     else assert.match(cell, /<strong>Not rated yet<\/strong>/, tire.id);

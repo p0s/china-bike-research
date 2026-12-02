@@ -31,8 +31,8 @@ test('all nine foreign supplier and owner reference types stay out of planner pu
   assert.match(renderCandidateModel(ctx,entry('lightcarbon-lcr014-d')),/minimum order 10 sets/);
 });
 
-test('seven genuine conditional observations retain their amounts and visible structured qualifier', () => {
-  for (const id of ['qingsha-carbon-folding','java-vittoria-er7-2026','upland-r70','camp-gx700','cinelli-pressure','laget-discovery-one-flagship']) {
+test('current conditional observations retain their amounts and visible structured qualifier', () => {
+  for (const id of ['qingsha-carbon-folding','java-vittoria-er7-2026','upland-r70','camp-gx700','cinelli-pressure']) {
     assert.equal(summary(id).chinaPrice.conditional,true,id);
     assert.match(summary(id).priceState,/conditional/i,id);
   }
@@ -100,8 +100,8 @@ test('Voyager starting floor cannot satisfy a strict maximum or provide a known 
   assert.equal(chinaPriceBasis([{amount_cny:8000,currency:'CNY',observed_at:'2026-10-03'}]).high,8000);
 });
 
-test('all seven conditional observations require buyer-entered eligible planner quotes in every locale',()=>{
- const ids=['candidate-qingsha-carbon-folding','candidate-java-vittoria-er7-2026','candidate-upland-r70','candidate-camp-gx700','candidate-cinelli-pressure','candidate-laget-discovery-one-flagship','tfsa-jh37-frameset'];
+test('current conditional observations require buyer-entered eligible planner quotes in every locale',()=>{
+ const ids=['candidate-qingsha-carbon-folding','candidate-java-vittoria-er7-2026','candidate-upland-r70','candidate-camp-gx700','candidate-cinelli-pressure','tfsa-jh37-frameset'];
  for(const locale of ['en','zh-Hans','de']){
   const payload=JSON.parse(renderBikeBuilder({...ctx,locale}).match(/id="build-configurator-data">([\s\S]*?)<\/script>/)[1]);
   for(const id of ids){
@@ -112,6 +112,19 @@ test('all seven conditional observations require buyer-entered eligible planner 
  }
  assert.match(builder.bases.find(x=>x.id==='candidate-qingsha-carbon-folding').priceNote,/First-order offer.*3,599/);
  assert.equal(priceEvidence({amount_cny:3599,conditional:true}).purchaseEligible,false);
+});
+test('a dated mainland list price retains the earlier coupon and still requires a purchase quote', () => {
+  const id = 'laget-discovery-one-flagship';
+  const profile = entry(id);
+  assert.equal(profile.priceKind, 'official');
+  assert.equal(profile.price.observed_at, '2026-12-02');
+  assert.equal(profile.price.amount_cny, 25900);
+  assert.equal(profile.price.purchase_total_complete, false);
+  assert.ok(profile.sources.some(source => profile.price.source_ids.includes(source.id)));
+  assert.equal(base(id).priceHigh, null);
+  const earlier = profile.previousPrices.find(price => price.conditional);
+  assert.equal(earlier.observed_at, '2026-08-27');
+  assert.ok(renderCandidateModel(ctx, profile).includes(earlier.price_basis));
 });
 test('the exact-source CFR707 gravel classification permits a quote-only gravel planner while MTB exclusions stay intact',()=>{
  const c=entry('carbonda-cfr707');assert.equal(c.category,'adventure-gravel');

@@ -9,7 +9,7 @@
     "country": null,
     "basis": "The Schwalbe product pages do not state where the tire is made."
   },
-  "hookless": "not-stated",
+  "hookless": "approved",
   "weight_claim_type": "official",
   "weight_basis": "Schwalbe product-page weight per size.",
   "tests": [],
@@ -35,13 +35,13 @@
       "etrto": "28-622",
       "weight_g": 270,
       "max_psi": 95,
-      "max_bar": 6.5
+      "max_bar": 6.5,
+      "note": "Hookless maximum 5 bar, subject to the wheel limit."
     }
   ],
   "caveats": [
     "Rear-wheel tire designed to pair with the Pro One Aero Front.",
-    "No lab result for the rear tire is recorded here.",
-    "Schwalbe states no hookless approval on these product pages."
+    "No lab result for the rear tire is recorded here."
   ],
   "price_observations": [
     {
@@ -60,10 +60,11 @@
   "source_ids": [
     "schwalbe-pro-one-aero-rear-official-2026-11-01",
     "schwalbe-north-america-road-tires-2026-11-01",
-    "schwalbe-legal-notice-2026-11-01"
+    "schwalbe-legal-notice-2026-11-01",
+    "schwalbe-hookless-road-requirements-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "owner_evidence": {
     "coded_at": "2026-11-04",
     "screening_note": "Coded on 2026-11-04 from a fixed source set: the written reviews on the Sigma Sports and bike-components product pages, read in full through each page's own review list (the newest 15 per page when more exist), every reader comment on Bicycle Rolling Resistance's test pages for this tire, and owner comments in coded Xiaohongshu threads. Counted only owners who describe their own riding; star-only ratings, reviews without riding detail, mounting-only impressions and repeats were left out. Comments on one construction's test page count for that construction unless the owner names the other.",
@@ -85,5 +86,6 @@
         "note": "4 comments, none first-hand"
       }
     ]
-  }
+  },
+  "hookless_note": "Schwalbe permits the TLE/TLR-marked version on a hookless rim approved for that tire width. Use the lower applicable tire or rim pressure limit."
 }

@@ -14,7 +14,7 @@
   "use": "endurance",
   "positioning": "Protection-first tubeless tire for long distances and mixed surfaces, with a reinforced 60 TPI casing.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "60 TPI TechWALL+ Road",
   "compound": "SmartNET Silica",
   "protection": "TechWALL+ Road reinforced casing",
@@ -22,7 +22,8 @@
     {
       "width_mm": 26,
       "etrto": "26-622",
-      "weight_g": 305
+      "weight_g": 305,
+      "note": "Hooked rim required."
     },
     {
       "width_mm": 28,
@@ -42,7 +43,7 @@
   ],
   "weight_claim_type": "official",
   "weight_basis": "Pirelli claims per size.",
-  "pressure_note": "The product page gives no maximum pressure; use the figure printed on the tire.",
+  "pressure_note": "For hookless rims, check the SS/TSS maximum on the exact tire sidewall and follow the lower tire or rim limit.",
   "tests": [],
   "wet_notes": [
     {
@@ -60,15 +61,15 @@
   },
   "price_observations": [],
   "caveats": [
-    "Bicycle Rolling Resistance's results for the earlier Cinturato Velo are not applied to this model.",
-    "Hookless compatibility and maximum pressure are not stated on the product page."
+    "Bicycle Rolling Resistance's results for the earlier Cinturato Velo are not applied to this model."
   ],
   "source_ids": [
     "pirelli-cinturato-road-tlr-official-2026-11-01",
-    "pirelli-road-range-gb-2026-11-01"
+    "pirelli-road-range-gb-2026-11-01",
+    "pirelli-cinturato-road-tlr-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "pirelli-cinturato-road-tlr-official-2026-11-01",
@@ -114,5 +115,6 @@
         "note": "Only the earlier Cinturato Velo was tested"
       }
     ]
-  }
+  },
+  "hookless_note": "Pirelli approves the listed sizes above 26 mm on compatible hookless rims. Sizes 26-622 and smaller require hooked rims. Follow the SS/TSS maximum marked on the tire and the wheel limit."
 }

@@ -9,7 +9,7 @@
     "country": null,
     "basis": "The Schwalbe product pages do not state where the tire is made."
   },
-  "hookless": "not-stated",
+  "hookless": "approved",
   "weight_claim_type": "official",
   "weight_basis": "Schwalbe product-page weight per size.",
   "tests": [],
@@ -38,32 +38,35 @@
       "etrto": "25-622",
       "weight_g": 310,
       "max_psi": 110,
-      "max_bar": 7.5
+      "max_bar": 7.5,
+      "note": "Hookless maximum 5 bar, subject to the wheel limit."
     },
     {
       "width_mm": 28,
       "etrto": "28-622",
       "weight_g": 330,
       "max_psi": 95,
-      "max_bar": 6.5
+      "max_bar": 6.5,
+      "note": "Hookless maximum 5 bar, subject to the wheel limit."
     },
     {
       "width_mm": 30,
       "etrto": "30-622",
       "weight_g": 345,
       "max_psi": 80,
-      "max_bar": 5.5
+      "max_bar": 5.5,
+      "note": "Hookless maximum 4.5 bar, subject to the wheel limit."
     },
     {
       "width_mm": 32,
       "etrto": "32-622",
       "weight_g": 380,
       "max_psi": 70,
-      "max_bar": 5
+      "max_bar": 5,
+      "note": "Hookless maximum 4.5 bar, subject to the wheel limit."
     }
   ],
   "caveats": [
-    "Schwalbe states no hookless approval on these product pages.",
     "Bicycle Rolling Resistance's 2020 test of the black 25 mm One TLE Performance is not applied to the sizes listed here."
   ],
   "price_observations": [
@@ -86,10 +89,11 @@
     "schwalbe-legal-notice-2026-11-01",
     "velomine-schwalbe-one-tlr-2026-11-02",
     "sigma-sports-schwalbe-one-tle-reviews",
-    "bike-components-schwalbe-one-tle-reviews"
+    "bike-components-schwalbe-one-tle-reviews",
+    "schwalbe-hookless-road-requirements-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "retailer",
     "source_id": "velomine-schwalbe-one-tlr-2026-11-02",
@@ -281,5 +285,6 @@
         "note": "2020 test page of the black version; 3 comments, none first-hand"
       }
     ]
-  }
+  },
+  "hookless_note": "Schwalbe permits the TLE/TLR-marked version on a hookless rim approved for that tire width. Use the lower applicable tire or rim pressure limit."
 }

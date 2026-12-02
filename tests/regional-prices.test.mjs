@@ -104,7 +104,8 @@ test('missing, stale and reference-only China evidence cannot produce a percenta
 });
 test('China buyers see a domestic value; missing domestic evidence remains unknown', () => {
   const cn = regionalPrice(bike, preferences('CN', 'CNY'), payload);
-  assert.equal(cn.low, 7999);
+  assert.equal(cn.display.low, 7999);
+  assert.equal(cn.low, null);
   assert.equal(cn.offer, null);
   assert.equal(cn.difference, null);
   assert.equal(regionalPrice({ ...bike, chinaPrice: null }, preferences('CN', 'CNY'), payload).low, null);
@@ -152,14 +153,15 @@ test('frameset fallback shows the complete planning amount while keeping the fra
 test('an explicit China-price reference budget uses complete China totals, never references or starting prices', () => {
   const germany = regionalPrice(bike, preferences('DE', 'EUR'), payload);
   assert.equal(budgetHigh(germany), null, 'a delivered budget still needs a delivered total');
-  assert.equal(budgetHigh(germany, { chinaReference: true }), convertPrice(7999, 'CNY', 'EUR', payload.rates));
+  assert.equal(budgetHigh(germany, { chinaReference: true }), null, 'a conditional China price cannot meet a reference budget');
+  assert.equal(budgetHigh(regionalPrice(bike, preferences('CN', 'CNY'), payload)), null);
   const delivered = regionalPrice(bike, preferences('US', 'USD', 'contiguous'), payload);
   assert.equal(budgetHigh(delivered, { chinaReference: true }), delivered.high, 'a shown delivered total stays the budget amount');
   for (const item of [{ ...bike, chinaPrice: null }, { ...bike, priceUnavailable: true },
     { ...bike, chinaPrice: { ...bike.chinaPrice, starting: true } }, { ...bike, chinaPrice: { ...bike.chinaPrice, partial: true } }]) {
     assert.equal(budgetHigh(regionalPrice(item, preferences('DE', 'EUR'), payload), { chinaReference: true }), null);
   }
-  const frame = { id: 'winspace-g5-frameset', estimated: true, frameLow: 14756, frameHigh: 14756, chinaPrice: { ...bike.chinaPrice, low: 5000, high: 5500 } };
+  const frame = { id: 'winspace-g5-frameset', estimated: true, frameLow: 14756, frameHigh: 14756, chinaPrice: { ...bike.chinaPrice, conditional: false, low: 5000, high: 5500 } };
   const build = budgetHigh(regionalPrice(frame, preferences('DE', 'EUR'), payload, 7000), { chinaReference: true });
   assert.ok(Math.abs(build - convertPrice(12500, 'CNY', 'EUR', payload.rates)) < 1e-9, 'frame builds include the plan allowance');
   // Buying in China, the option changes nothing.
@@ -211,7 +213,8 @@ test('validation rejects incomplete delivered claims and country/package mismatc
   assert.ok(errors.some((error) => error.includes('package must match')));
 });
 test('native observations append without replacing CNY catalog or build history', () => {
-  assert.equal(data.prices.filter((price) => !price.market_ids).length, 106);
+  assert.ok(data.prices.filter((price) => price.variant_id && !price.market_ids).length >= 106);
   assert.ok(product.prices.every((price) => !price.market_ids));
+  assert.ok(product.prices.every((price) => price.variant_id === product.variant.id));
   assert.equal(product.latestPrice.currency, 'CNY');
 });

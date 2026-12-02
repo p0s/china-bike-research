@@ -232,6 +232,16 @@ export function categoryMetric(platform) {
   };
 }
 
+const filenamesByRecord = new Map();
+export function recordFilename(directory, id) {
+  return filenamesByRecord.get(`${directory}/${id}`) ?? `data/${directory}/${id}.json`;
+}
+
+export function hasCatalogPhoto(image) {
+  return Boolean(image?.hosting?.local_path && image.hosting.mode === 'local'
+    && image.media_type !== 'project-placeholder' && image.buyer_visibility !== 'omit');
+}
+
 /** @param {string} directory */
 export function loadDirectory(directory) {
   const absolute = path.join(root, 'data', directory);
@@ -242,7 +252,9 @@ export function loadDirectory(directory) {
     .map((name) => {
       const file = path.join(absolute, name);
       try {
-        return JSON.parse(fs.readFileSync(file, 'utf8'));
+        const record = JSON.parse(fs.readFileSync(file, 'utf8'));
+        filenamesByRecord.set(`${directory}/${record.id}`, path.relative(root, file));
+        return record;
       } catch (error) {
         throw new Error(`${path.relative(root, file)}: ${error.message}`);
       }
@@ -737,9 +749,12 @@ export function validateDataset(data = loadDataset()) {
   }
 
   for (const price of data.prices) {
-    requireFields('price', price, ['variant_id', 'observed_at', 'price_type', 'currency', 'channel', 'status', 'conditions', 'source_ids']);
+    requireFields('price', price, ['observed_at', 'price_type', 'currency', 'channel', 'status', 'conditions', 'source_ids']);
+    if (price.candidate_id !== undefined) {
+      if (!candidateIds.has(price.candidate_id)) errors.push(`price ${price.id}: missing candidate ${price.candidate_id}`);
+      if (price.variant_id !== undefined || price.market_ids !== undefined || price.price_type !== 'official-retail') errors.push(`price ${price.id}: candidate price must be a domestic official-retail observation with one target`);
+    } else if (!variantIds.has(price.variant_id)) errors.push(`price ${price.id}: missing variant ${price.variant_id}`);
     if (price.market_ids !== undefined) continue; // Native regional offers have their own numeric contract below.
-    if (!variantIds.has(price.variant_id)) errors.push(`price ${price.id}: missing variant ${price.variant_id}`);
     if (!isDate(price.observed_at)) errors.push(`price ${price.id}: invalid observed_at`);
     if (price.currency !== 'CNY') errors.push(`price ${price.id}: currency must be CNY`);
     if (price.amount_cny === undefined && price.low_cny === undefined) errors.push(`price ${price.id}: needs amount_cny or low_cny`);
@@ -1528,7 +1543,8 @@ export function joinCatalogCandidates(data = loadDataset()) {
     .map((candidate) => {
       const categories = categoryMemberships(candidate);
       const observedPrice = candidate.observed_price ?? null;
-      const officialPrice = candidate.official_price ?? null;
+      const datedPrices = (data.prices ?? []).filter((record) => record.candidate_id === candidate.id);
+      const officialPrice = [candidate.official_price, ...datedPrices].filter(Boolean).sort(latestPriceFirst)[0] ?? null;
       const currentObservedPrice = candidate.current_observed_price ?? null;
       const preferredPrice = candidate.reference_price_kind === 'official'
         ? officialPrice
@@ -1539,7 +1555,7 @@ export function joinCatalogCandidates(data = loadDataset()) {
         .filter(Boolean)
         .sort((a, b) => String(b.observed_at ?? '').localeCompare(String(a.observed_at ?? '')))[0] ?? null;
       const priceKind = price === observedPrice || price === currentObservedPrice ? 'observed' : price === officialPrice ? 'official' : '';
-      const sourceIds = candidate.source_ids ?? [];
+      const sourceIds = [...new Set([...(candidate.source_ids ?? []), ...datedPrices.flatMap((record) => record.source_ids)])];
       const candidateSources = sourceIds.map((id) => sources.get(id)).filter(Boolean);
       const source = candidateSources.find((item) => item?.url) ?? null;
       const candidateImages = data.images.filter((item) => item.candidate_id === candidate.id && item.buyer_visibility !== 'omit');
@@ -1565,6 +1581,8 @@ export function joinCatalogCandidates(data = loadDataset()) {
         kind: ['complete-bike', 'frameset'].includes(candidate.type) ? candidate.type : '',
         price,
         priceKind,
+        previousPrices: datedPrices.length ? [...datedPrices, candidate.current_observed_price, observedPrice, candidate.official_price]
+          .filter((record) => record && record !== price).sort(latestPriceFirst) : [],
         priceMidpoint: candidate.comparison_eligibility?.price === false ? Number.POSITIVE_INFINITY : priceMidpoint(price) ?? Number.POSITIVE_INFINITY,
         source,
         sources: candidateSources,

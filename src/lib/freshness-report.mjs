@@ -17,7 +17,7 @@ const observationAmount = (item) => Number.isFinite(item.amount)
 export function freshnessReport(data, now = new Date()) {
   const dated = (area, id, label, date, value) => ({ area, id, label, date: date ?? '', value, freshness: freshness(date, now) });
   const catalogPrices = data.prices.filter((price) => !price.market_ids)
-    .map((price) => dated('Catalog price', price.variant_id, price.id, price.observed_at, formatPrice(price)));
+    .map((price) => dated('Catalog price', price.variant_id ?? price.candidate_id, price.id, price.observed_at, formatPrice(price)));
   const candidatePrices = joinCatalogCandidates(data).filter((entry) => entry.price)
     .map((entry) => dated('Research-profile price', entry.candidate.id, entry.candidate.name, entry.price.observed_at ?? entry.candidate.observed_at, formatPrice(entry.price)));
   const componentPrices = [['Groupset price', data.groupsets], ['Wheelset price', data.wheelsets], ['Tire price', data.tires]]

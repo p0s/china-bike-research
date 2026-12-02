@@ -118,7 +118,7 @@ export function regionalPrice(item, { country, currency, area = '' }, { rates, o
   // China references support a separately labelled reference sort. Overseas
   // budgets and delivered-price sorts still require a complete delivered total.
   const buildAllowance = frame ? convertPrice(allowance, 'CNY', currency, rates) : 0;
-  const incomplete = item.priceUnavailable || china?.starting || china?.partial;
+  const incomplete = item.priceUnavailable || china?.starting || china?.partial || china?.conditional;
   const chinaTotal = {
     low: incomplete || chinaLow === null ? null : chinaLow + buildAllowance,
     high: incomplete || chinaHigh === null ? null : chinaHigh + buildAllowance

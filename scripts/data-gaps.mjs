@@ -1,4 +1,4 @@
-import { freshness, joinCatalogCandidates, joinProducts, loadDataset } from '../src/lib/data.mjs';
+import { hasCatalogPhoto, recordFilename, freshness, joinCatalogCandidates, joinProducts, loadDataset } from '../src/lib/data.mjs';
 import { latestResearchAttemptIndex } from '../src/lib/research-attempts.mjs';
 import { imageHealthIsFreshAndHealthy } from '../src/lib/image-health.mjs';
 
@@ -60,8 +60,8 @@ function productGaps(product, asOf) {
 
   latestPriceGap(gaps, product, asOf);
 
-  if (!image) addGap(gaps, 'image-missing', 'No primary image record', 24);
-  else {
+  if (!hasCatalogPhoto(image)) addGap(gaps, 'image-missing', 'No catalog photo available to buyers', 24);
+  if (image) {
     if (image.subject_accuracy !== 'exact-variant') {
       addGap(gaps, 'image-exactness', `Primary image is ${image.subject_accuracy}`, 18, { image_id: image.id });
     }
@@ -129,11 +129,11 @@ function productGaps(product, asOf) {
     } : null,
     source_ids: sourceIds,
     files: [
-      `data/variants/${variant.id}.json`,
-      `data/platforms/${platform.id}.json`,
-      ...product.prices.map((price) => `data/prices/${price.id}.json`),
-      ...(image ? [`data/images/${platform.id}.json`] : []),
-      ...sourceIds.map((sourceId) => `data/sources/${sourceId}.json`)
+      recordFilename('variants', variant.id),
+      recordFilename('platforms', platform.id),
+      ...product.prices.map((price) => recordFilename('prices', price.id)),
+      ...(image ? [recordFilename('images', image.id)] : []),
+      ...sourceIds.map((sourceId) => recordFilename('sources', sourceId))
     ]
   };
 }
@@ -149,9 +149,11 @@ function candidateGaps(entry) {
     research_priority: candidate.research_priority ?? 'unspecified',
     missing: candidate.missing
   });
+  if (!hasCatalogPhoto(entry.image)) addGap(gaps, 'image-missing', 'No catalog photo available to buyers', 24);
+  const observedPrice = candidate.current_observed_price ?? candidate.observed_price;
   if (!entry.price) addGap(gaps, 'price-missing', 'No dated candidate price evidence', 20);
-  else if (!candidate.observed_price) addGap(gaps, 'price-not-observed', 'Candidate has no mainland observed checkout value', 12, { price_kind: entry.priceKind });
-  else if (unresolved(candidate.observed_price.price_basis)) addGap(gaps, 'price-basis-missing', 'Observed selected-build price basis is missing', 8);
+  else if (!observedPrice) addGap(gaps, 'price-not-observed', 'Candidate has no mainland observed checkout value', 12, { price_kind: entry.priceKind });
+  else if (unresolved(observedPrice.price_basis)) addGap(gaps, 'price-basis-missing', 'Observed selected-build price basis is missing', 8);
   if (isFrameset) {
     if (!Number.isFinite(facts.frame_weight_g)) addGap(gaps, 'frame-weight-missing', 'No frameset weight', 16);
     else if (unresolved(facts.frame_weight_basis)) addGap(gaps, 'frame-weight-basis-missing', 'Frameset weight basis is missing', 7);
@@ -175,8 +177,9 @@ function candidateGaps(entry) {
     gaps,
     source_ids: candidate.source_ids ?? [],
     files: [
-      `data/candidates/${candidate.id}.json`,
-      ...(candidate.source_ids ?? []).map((sourceId) => `data/sources/${sourceId}.json`)
+      recordFilename('candidates', candidate.id),
+      ...(entry.image ? [recordFilename('images', entry.image.id)] : []),
+      ...(candidate.source_ids ?? []).map((sourceId) => recordFilename('sources', sourceId))
     ]
   };
 }

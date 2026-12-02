@@ -52,6 +52,8 @@ test('every catalog row carries one shifting class and frames stay frame-only', 
   }
   // "Wireless" in a published label means the reviewed system is fully wireless.
   for (const summary of summaries.filter((item) => /fully wireless/.test(item.drivetrainSubline ?? ''))) {
-    assert.match(summary.drivetrain, /WheelTop/, summary.id);
+    const trim = data.variants.find((variant) => variant.id === summary.id);
+    if (trim) assert.equal(trim.drivetrain.shifting, 'electronic-wireless', summary.id);
+    else assert.match(summary.drivetrain, /WheelTop/, summary.id);
   }
 });

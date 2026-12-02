@@ -915,7 +915,7 @@ const deliveryPreferenceStorageKey = 'china-bikes-delivery-preference-v1';
       if (target.origin === location.origin && (target.pathname === expectedRoot || interfaceLocale)) {
         validatedReturnTarget = target;
         catalogBack.href = `${target.pathname}${target.search}${target.hash || '#catalog'}`;
-        catalogBack.textContent = '← Back to filtered catalog';
+        catalogBack.textContent = translate('← Back to filtered catalog', locale);
         if (interfaceLocale) {
           const note = Object.assign(document.createElement('p'), { className: 'language-scope-note', lang: interfaceLocale, textContent: interfaceNotes[interfaceLocale] });
           catalogBack.closest('.breadcrumbs')?.after(note);
@@ -1040,6 +1040,11 @@ const deliveryPreferenceStorageKey = 'china-bikes-delivery-preference-v1';
     if (largest) imagePreviewSources.set(item.id, largest.source);
   });
   const productList = catalogRoot.querySelector('[data-product-list]');
+  // Exact alternatives are kept out of the first-paint catalog. Their escaped,
+  // localized rows come from the same versioned static payload as the comparison.
+  for (const item of products) {
+    if (item.groupedRow) productList.insertAdjacentHTML('beforeend', item.groupedRow);
+  }
   const rows = [...catalogRoot.querySelectorAll('[data-product-row]')];
   rows.forEach((row) => {
     const item = byId.get(row.dataset.id);
@@ -1368,7 +1373,7 @@ const deliveryPreferenceStorageKey = 'china-bikes-delivery-preference-v1';
       row.dataset.priceSort = Number.isFinite(projection.display.low) ? String(projection.display.low) : '';
       row.dataset.priceSortHigh = Number.isFinite(projection.display.high) ? String(projection.display.high) : '';
       row.dataset.priceFilter = String(budgetHigh(projection, { chinaReference: reference }) ?? '');
-      row.dataset.hasListing = String(Boolean(offer));
+      row.dataset.hasListing = String(Boolean(offer) && state !== 'unavailable');
       const shown = priceDisplay(projection, {
         currency, allowance: currentBuildAllowance, locale, today, translate,
         referenceLabel: item.referenceLabel,
@@ -1493,7 +1498,9 @@ const deliveryPreferenceStorageKey = 'china-bikes-delivery-preference-v1';
       const high = frameHigh + currentBuildAllowance;
       row.dataset.priceSort = String(low);
       row.dataset.priceSortHigh = String(high);
-      row.dataset.priceFilter = String(high);
+      const item = byId.get(row.dataset.id);
+      const domestic = item && regionalPrice(item, { country: 'CN', currency: 'CNY' }, {}, currentBuildAllowance);
+      row.dataset.priceFilter = String(domestic?.high ?? '');
       const priceLabel = row.querySelector('[data-calculated-price]');
       if (priceLabel) priceLabel.textContent = formatEstimatedRange(low, high);
     });
@@ -1687,6 +1694,7 @@ const deliveryPreferenceStorageKey = 'china-bikes-delivery-preference-v1';
   }
 
   function rowInScope(row) {
+    if (row.hasAttribute('data-grouped-trim')) return Boolean(listingFilter?.checked);
     const query = search?.value.trim() ?? '';
     return row.dataset.stage !== 'candidate' || row.dataset.defaultVisible === 'true' || allModelsVisible || Boolean(query);
   }
@@ -2041,7 +2049,7 @@ const deliveryPreferenceStorageKey = 'china-bikes-delivery-preference-v1';
     if (reset) reset.hidden = !hasFilters();
     if (showAllModels instanceof HTMLButtonElement) {
       // Offer only the hidden models that would match the current filters; hide the offer when none would.
-      const hiddenMatching = allModelsVisible ? 0 : rows.filter((row) => !rowInScope(row) && matchesQuery(row) && matchesPrimaryContext(row) && matchesTypedFilters(row)).length;
+      const hiddenMatching = allModelsVisible ? 0 : rows.filter((row) => row.dataset.stage === 'candidate' && !rowInScope(row) && matchesQuery(row) && matchesPrimaryContext(row) && matchesTypedFilters(row)).length;
       showAllModels.setAttribute('aria-pressed', String(allModelsVisible));
       showAllModels.hidden = !allModelsVisible && hiddenMatching === 0;
       showAllModels.textContent = translate(allModelsVisible ? 'Show the focused list' : `Show ${hiddenMatching} more ${hiddenMatching === 1 ? 'model' : 'models'}`, locale);

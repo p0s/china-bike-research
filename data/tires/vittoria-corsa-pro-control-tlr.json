@@ -17,45 +17,52 @@
   "use": "race",
   "positioning": "Corsa PRO race tire with a tougher build for rough roads, cobbles and wet race days.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
-  "casing": null,
-  "compound": null,
-  "protection": null,
+  "hookless": "approved",
+  "casing": "320 TPI cotton blend",
+  "compound": "Graphene and silica",
+  "protection": "Bead Shield and under-tread anti-puncture belt",
   "sizes": [
     {
       "width_mm": 26,
       "etrto": "26-622",
-      "weight_g": 285
+      "weight_g": 285,
+      "note": "Hooked rim required."
     },
     {
       "width_mm": 28,
       "etrto": "28-622",
-      "weight_g": 310
+      "weight_g": 310,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 30,
       "etrto": "30-622",
-      "weight_g": 325
+      "weight_g": 325,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 32,
       "etrto": "32-622",
-      "weight_g": 350
+      "weight_g": 350,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 34,
       "etrto": "34-622",
-      "weight_g": 360
+      "weight_g": 360,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 38,
       "etrto": "38-622",
-      "weight_g": 420
+      "weight_g": 420,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     },
     {
       "width_mm": 42,
       "etrto": "42-622",
-      "weight_g": 480
+      "weight_g": 480,
+      "note": "Hookless approved for the listed tire and compatible rim width."
     }
   ],
   "weight_claim_type": "official",
@@ -117,8 +124,7 @@
     }
   ],
   "caveats": [
-    "Measured wet grip (73) was close to the regular Corsa PRO (74) despite the wet-weather positioning.",
-    "Hookless compatibility and maximum pressure are not stated."
+    "Measured wet grip (73) was close to the regular Corsa PRO (74) despite the wet-weather positioning."
   ],
   "source_ids": [
     "vittoria-corsa-pro-control-tubeless-ready-official-2026-11-01",
@@ -128,10 +134,11 @@
     "bike-components-corsa-pro-control-tlr-reviews",
     "brr-comments-vittoria-corsa-pro-control-tlr",
     "brr-comments-vittoria-corsa-pro-control-34",
-    "brr-comments-vittoria-corsa-pro-tlr"
+    "brr-comments-vittoria-corsa-pro-tlr",
+    "vittoria-corsa-pro-control-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "vittoria-corsa-pro-control-tubeless-ready-official-2026-11-01",
@@ -314,5 +321,6 @@
         "note": "28 mm road and 34, 38 and 42 mm gravel test pages"
       }
     ]
-  }
+  },
+  "hookless_note": "Vittoria approves 28, 30, 32, 34, 38, 42 mm for compatible hookless rims. The 26 mm size requires a hooked rim."
 }

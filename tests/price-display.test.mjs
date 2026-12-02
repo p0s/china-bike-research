@@ -13,7 +13,8 @@ test('China references remain sortable separately without becoming overseas budg
   const result = regionalPrice(item, { country: 'HK', currency: 'USD' }, payload);
   assert.equal(result.low, null);
   assert.equal(result.high, null);
-  assert.equal(result.chinaTotal.low, 3199.25 / 8 * 1.2);
+  assert.equal(result.chinaTotal.low, null);
+  assert.equal(result.display.low, 3199.25 / 8 * 1.2);
   assert.equal(result.display.basis, 'china');
   for (const locale of ['en', 'zh-Hans', 'de']) {
     const shown = priceDisplay(result, { currency: 'USD', locale, translate });

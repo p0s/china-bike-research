@@ -1,4 +1,5 @@
 import test from 'node:test';
+import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { buildGapReport } from '../scripts/data-gaps.mjs';
 import { loadDataset } from '../src/lib/data.mjs';
@@ -14,6 +15,15 @@ test('gap report ranks actionable published and candidate records without mutati
   assert.ok(report.records.every((record) => record.files.length > 0));
   for (let index = 1; index < report.records.length; index += 1) {
     assert.ok(report.records[index - 1].priority_score >= report.records[index].priority_score);
+  }
+});
+
+test('catalog photo gaps follow visible media and every record path resolves', () => {
+  const records = buildGapReport(loadDataset(), '2026-12-02').records;
+  assert.ok(records.find((record) => record.id === 'lightcarbon-speedz-complete').gaps.some((gap) => gap.code === 'image-missing'));
+  assert.ok(records.some((record) => record.record_type === 'candidate' && record.gaps.some((gap) => gap.code === 'image-missing')));
+  for (const record of records) for (const file of record.files) {
+    assert.ok(fs.existsSync(new URL('../' + file, import.meta.url)), file);
   }
 });
 

@@ -17,7 +17,7 @@ export function localePath(route = '/', locale = 'en') {
 // The languages in which one unprefixed route is published.
 export function localesForRoute(route = '/') {
   const pathname = String(route).split(/[?#]/)[0];
-  return INTERFACE_ROUTES.includes(pathname) ? ALL_LOCALES : LOCALES;
+  return (INTERFACE_ROUTES.includes(pathname) || /^\/tires\/details\/[a-z0-9-]+\/$/.test(pathname)) ? ALL_LOCALES : LOCALES;
 }
 // A localized link only when that language publishes the route; otherwise English.
 export function availableLocalePath(route = '/', locale = 'en') {

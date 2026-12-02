@@ -17,7 +17,7 @@
   "use": "all-season",
   "positioning": "Year-round tubeless racing tire with the SmartNET Silica compound for wet grip and mileage.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "120 TPI SpeedCORE",
   "compound": "SmartNET Silica",
   "protection": null,
@@ -40,7 +40,7 @@
   ],
   "weight_claim_type": "official",
   "weight_basis": "Pirelli claims per size.",
-  "pressure_note": "The product page gives no maximum pressure; use the figure printed on the tire.",
+  "pressure_note": "For hookless rims, check the SS/TSS maximum on the exact tire sidewall and follow the lower tire or rim limit.",
   "tests": [
     {
       "protocol": "brr-road",
@@ -72,8 +72,7 @@
   },
   "price_observations": [],
   "caveats": [
-    "Heavier and slower-rolling than the standard P ZERO Race TLR in the same lab; measured wet grip was similar (76 versus 75 at 28 mm).",
-    "Hookless compatibility and maximum pressure are not stated on the product page."
+    "Heavier and slower-rolling than the standard P ZERO Race TLR in the same lab; measured wet grip was similar (76 versus 75 at 28 mm)."
   ],
   "source_ids": [
     "pirelli-p-zero-race-tlr-4s-official-2026-11-01",
@@ -82,10 +81,11 @@
     "sigma-sports-pirelli-p-zero-race-tlr-4s-reviews",
     "brr-comments-pirelli-p-zero-race-tlr-4s",
     "brr-comments-pirelli-p-zero-race-tlr-28",
-    "brr-comments-pirelli-p-zero-race-tlr-4s-32"
+    "brr-comments-pirelli-p-zero-race-tlr-4s-32",
+    "pirelli-p-zero-race-tlr-4s-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "pirelli-p-zero-race-tlr-4s-official-2026-11-01",
@@ -207,5 +207,6 @@
         "note": "28 and 32 mm test pages plus an owner on the P ZERO Race TLR test"
       }
     ]
-  }
+  },
+  "hookless_note": "Pirelli approves every listed size of this model on compatible hookless rims. Follow the SS/TSS maximum marked on the tire and the wheel limit."
 }

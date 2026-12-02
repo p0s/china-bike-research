@@ -9,7 +9,7 @@
     "country": null,
     "basis": "The Schwalbe product pages do not state where the tire is made."
   },
-  "hookless": "not-stated",
+  "hookless": "approved",
   "weight_claim_type": "official",
   "weight_basis": "Schwalbe product-page weight per size.",
   "tests": [],
@@ -35,26 +35,28 @@
       "etrto": "30-622",
       "weight_g": 340,
       "max_psi": 65,
-      "max_bar": 4.5
+      "max_bar": 4.5,
+      "note": "Hookless maximum 4.5 bar, subject to the wheel limit."
     },
     {
       "width_mm": 35,
       "etrto": "35-622",
       "weight_g": 425,
       "max_psi": 65,
-      "max_bar": 4.5
+      "max_bar": 4.5,
+      "note": "Hookless maximum 4 bar, subject to the wheel limit."
     },
     {
       "width_mm": 40,
       "etrto": "40-622",
       "weight_g": 465,
       "max_psi": 65,
-      "max_bar": 4.5
+      "max_bar": 4.5,
+      "note": "Hookless maximum 3.5 bar, subject to the wheel limit."
     }
   ],
   "caveats": [
-    "Maximum pressure is 4.5 bar (65 psi) in every size.",
-    "Schwalbe states no hookless approval on these product pages."
+    "Maximum pressure is 4.5 bar (65 psi) in every size."
   ],
   "price_observations": [
     {
@@ -73,10 +75,11 @@
   "source_ids": [
     "schwalbe-pro-one-allroad-official-2026-11-01",
     "schwalbe-north-america-road-tires-2026-11-01",
-    "schwalbe-legal-notice-2026-11-01"
+    "schwalbe-legal-notice-2026-11-01",
+    "schwalbe-hookless-road-requirements-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "owner_evidence": {
     "coded_at": "2026-11-03",
     "screening_note": "Coded on 2026-11-03 from a fixed source set: the written reviews on the Sigma Sports and bike-components product pages, read in full through each page's own review list in a browser (the newest 15 per page when more exist), every reader comment on Bicycle Rolling Resistance's test pages for this tire, and owner comments in coded Xiaohongshu threads. Counted only owners who describe their own riding; star-only ratings, mounting-only impressions and repeats were left out.",
@@ -98,5 +101,6 @@
         "note": "Gravel test page with 7 comments, none first-hand"
       }
     ]
-  }
+  },
+  "hookless_note": "Schwalbe permits the TLE/TLR-marked version on a hookless rim approved for that tire width. Use the lower applicable tire or rim pressure limit."
 }

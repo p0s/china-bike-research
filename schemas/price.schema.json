@@ -6,13 +6,13 @@
   "additionalProperties": true,
   "required": [
     "id",
-    "variant_id",
     "observed_at",
     "price_type",
     "currency",
     "source_ids"
   ],
   "properties": {
+    "candidate_id": { "type": "string", "minLength": 1 },
     "id": {
       "type": "string"
     },
@@ -70,6 +70,10 @@
       }
     }
   },
+  "oneOf": [
+    { "required": ["variant_id"], "not": { "required": ["candidate_id"] } },
+    { "required": ["candidate_id"], "properties": { "price_type": { "const": "official-retail" } }, "not": { "anyOf": [{ "required": ["variant_id"] }, { "required": ["market_ids"] }] } }
+  ],
   "if": { "required": ["market_ids"] },
   "then": {
     "required": ["amount", "package_kind", "package_label", "conditions", "channel", "status"],

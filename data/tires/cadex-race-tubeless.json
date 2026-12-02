@@ -17,7 +17,7 @@
   "use": "race",
   "positioning": "CADEX's tubeless race tire with the silica RR-S compound, a 170 TPI single-layer casing and Race Shield protection.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "170 TPI Supple Race Casing (single layer)",
   "compound": "RR-S",
   "protection": "Race Shield (Kevlar)",
@@ -71,16 +71,16 @@
   ],
   "caveats": [
     "Only the 25 mm size was offered in the US store on 2026-11-01.",
-    "The lab test dates from 2022.",
-    "CADEX says its tires work with Giant wheelsystems; no general hookless approval or hookless pressure limit is stated."
+    "The lab test dates from 2022."
   ],
   "source_ids": [
     "cadex-race-25-tubeless-official-2026-11-01",
     "bikeradar-giant-founder-2026-02-17",
-    "bicycle-rolling-resistance-road-table-2026-11-01"
+    "bicycle-rolling-resistance-road-table-2026-11-01",
+    "cadex-hookless-wheelsystem-tire-matrix-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "cadex-race-25-tubeless-official-2026-11-01",
@@ -131,5 +131,6 @@
         "note": "One comment, not first-hand"
       }
     ]
-  }
+  },
+  "hookless_note": "CADEX lists the 700C 23, 25 and 28 mm sizes for its hookless WheelSystems. Check the approved rim width and the lower tire or rim pressure limit."
 }

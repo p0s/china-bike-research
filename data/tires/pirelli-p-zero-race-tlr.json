@@ -18,7 +18,7 @@
   "use": "all-round",
   "positioning": "Pirelli's SpeedCORE tubeless road tire for racing and high-intensity long rides, with SmartEVO compound.",
   "construction": "tubeless-ready",
-  "hookless": "not-stated",
+  "hookless": "approved",
   "casing": "120 TPI SpeedCORE (aramid-infused inner layer)",
   "compound": "SmartEVO",
   "protection": null,
@@ -26,7 +26,8 @@
     {
       "width_mm": 26,
       "etrto": "26-622",
-      "weight_g": 290
+      "weight_g": 290,
+      "note": "Hooked rim required."
     },
     {
       "width_mm": 28,
@@ -56,7 +57,7 @@
   ],
   "weight_claim_type": "official",
   "weight_basis": "Pirelli black-sidewall claims per size; Classic and Retro editions differ slightly.",
-  "pressure_note": "The product page gives no maximum pressure; use the figure printed on the tire.",
+  "pressure_note": "For hookless rims, check the SS/TSS maximum on the exact tire sidewall and follow the lower tire or rim limit.",
   "tests": [
     {
       "protocol": "brr-road",
@@ -114,7 +115,6 @@
     }
   ],
   "caveats": [
-    "Hookless compatibility and maximum pressure are not stated on the product page; follow the rim maker.",
     "About 35 g heavier than the 5000 S TR at 28 mm, with more measured tread protection."
   ],
   "source_ids": [
@@ -127,10 +127,11 @@
     "brr-comments-pirelli-p-zero-race-tlr-32",
     "brr-comments-pirelli-p-zero-race-tlr-35",
     "brr-comments-pirelli-p-zero-race-tlr-4s-32",
-    "brr-comments-goodyear-eagle-f1-r"
+    "brr-comments-goodyear-eagle-f1-r",
+    "pirelli-p-zero-race-tlr-hookless-2026-12-02"
   ],
   "status": "current",
-  "reviewed_at": "2026-11-01",
+  "reviewed_at": "2026-12-02",
   "image": {
     "kind": "official",
     "source_id": "pirelli-p-zero-race-tlr-official-2026-11-01",
@@ -304,5 +305,6 @@
         "note": "28, 30, 32, 35 and 40 mm test pages plus owners on the Aero 111, TLR 4S and Eagle F1 R tests"
       }
     ]
-  }
+  },
+  "hookless_note": "Pirelli approves the listed sizes above 26 mm on compatible hookless rims. Sizes 26-622 and smaller require hooked rims. Follow the SS/TSS maximum marked on the tire and the wheel limit."
 }
